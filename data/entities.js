@@ -2,152 +2,158 @@
 (window.newsData=window.newsData||{}).entities={
   "ORG": [
     {
-      "name": "Trump Administration’S",
-      "count": 25,
-      "url": "https://www.theguardian.com/us-news/2026/nov/25/2030-census-changes",
-      "source": "The Guardian"
+      "name": "Ai",
+      "count": 22,
+      "url": "https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/",
+      "source": "Washington Post"
     },
     {
-      "name": "Google Ai",
-      "count": 24,
-      "url": "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
-      "source": "LA Times"
+      "name": "Trump Administration'S",
+      "count": 20,
+      "url": "https://thehill.com/opinion/technology/6245399-us-air-traffic-reform/",
+      "source": "The Hill"
     },
     {
       "name": "Macy",
-      "count": 16,
-      "url": "https://www.nytimes.com/2026/11/27/nyregion/rescheduled-macys-thanksgiving-parade.html",
+      "count": 15,
+      "url": "https://www.nytimes.com/2026/11/25/podcasts/the-daily/dont-let-go-my-balloon-training-for-the-macys-thanksgiving-day-parade.html",
       "source": "NY Times"
     },
     {
-      "name": "The State Senate",
-      "count": 11,
-      "url": "https://www.nytimes.com/2026/11/27/us/andrea-stewart-cousins-dead.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Nba Cup",
-      "count": 10,
-      "url": "https://www.theguardian.com/sport/2026/nov/27/luka-doncic-los-angeles-lakers-san-antonio-spurs-nba",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Apple Tv",
-      "count": 8,
-      "url": "https://www.latimes.com/entertainment-arts/business/story/2026-11-25/disney-hulu-apple-tv-peacock-offer-black-friday-deals-but-netflix-sits-it-out",
-      "source": "LA Times"
-    },
-    {
-      "name": "Nbc News’",
-      "count": 8,
-      "url": "https://www.nbcnews.com/nightly-news/video/cyber-attack-on-u-s-air-force-cloud-based-platform-274285637711",
-      "source": "NBC News"
-    },
-    {
-      "name": "Netflix",
-      "count": 7,
-      "url": "https://www.theguardian.com/tv-and-radio/2026/nov/28/trinity-jed-mercurios-nuclear-thriller-is-a-phallus-slapping-freudian-nightmare-youll-be-hooked",
-      "source": "The Guardian"
+      "name": "Gop",
+      "count": 9,
+      "url": "https://www.foxnews.com/politics/gop-lawmaker-who-defied-blue-wave-reveals-roadmap-win-back-gen-z",
+      "source": "Fox News"
     },
     {
       "name": "Guardian Europe",
-      "count": 7,
+      "count": 8,
       "url": "https://www.theguardian.com/commentisfree/2026/nov/28/grand-theft-anthropic-gta-fightback-against-ai",
       "source": "The Guardian"
     },
     {
-      "name": "Gop",
+      "name": "Netflix",
       "count": 7,
-      "url": "https://www.politico.com/news/2026/11/21/republican-chairs-know-stuck-with-trump-2028-01179393",
-      "source": "Politico"
+      "url": "https://www.theguardian.com/global/commentisfree/2026/nov/28/naughty-lesbians-ruined-donald-trump-jrs-thanksgiving",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Nba Cup",
+      "count": 7,
+      "url": "https://www.theguardian.com/sport/2026/nov/28/spurs-lakers-nba-cup-luka-doncic-fan-shove",
+      "source": "The Guardian"
+    },
+    {
+      "name": "The Filter Us",
+      "count": 7,
+      "url": "https://www.theguardian.com/global/2025/sep/09/sign-up-to-the-filter-us-our-newsletter-guide-to-buying-fewer-better-products",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Congress",
+      "count": 6,
+      "url": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Senate",
+      "count": 6,
+      "url": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
+      "source": "The Guardian"
     }
   ],
   "EVENT": [
     {
-      "name": "Black Friday Deals",
-      "count": 42,
-      "url": "https://www.nytimes.com/2026/11/27/business/influencers-black-friday-deals-holiday-shopping.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Thanksgiving Day Parade",
-      "count": 15,
-      "url": "https://www.theguardian.com/artanddesign/gallery/2026/nov/26/thanksgiving-day-parade-pictures-between-the-balloons",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Olympic",
-      "count": 3,
-      "url": "https://www.nytimes.com/2026/11/27/sports/anita-defrantz-dead.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Post-Thanksgiving",
-      "count": 2,
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/27/black-friday-in-real-life",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Olympics    The United States",
-      "count": 2,
-      "url": "https://www.theguardian.com/football/2026/nov/27/uswnt-el-salvador-womens-world-cup-qualifier",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Watergate",
-      "count": 2,
-      "url": "https://www.theguardian.com/books/2026/nov/25/secrets-by-bob-woodward-with-claire-mcmullen-review-the-worlds-most-famous-reporter-reveals-all",
-      "source": "The Guardian"
-    },
-    {
       "name": "Black Friday 2026",
-      "count": 2,
+      "count": 35,
       "url": "https://www.nbcnews.com/select/shopping/best-black-friday-deals-11-27-2026-rcna611358",
       "source": "NBC News"
     },
     {
+      "name": "Thanksgiving Day Parade",
+      "count": 12,
+      "url": "https://www.nytimes.com/2026/11/25/podcasts/the-daily/dont-let-go-my-balloon-training-for-the-macys-thanksgiving-day-parade.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Olympic",
+      "count": 2,
+      "url": "https://www.washingtonpost.com/obituaries/2026/11/26/anita-defrantz-outstanding-advocate-olympic-values-dies-74/",
+      "source": "Washington Post"
+    },
+    {
       "name": "World Cup",
+      "count": 2,
+      "url": "https://www.theguardian.com/sport/2026/nov/28/mikaela-shiffrin-killington-return-giant-slalom-alice-robinson",
+      "source": "The Guardian"
+    },
+    {
+      "name": "World War Ii",
+      "count": 2,
+      "url": "https://www.cbsnews.com/video/the-mosquito-bowl-explores-a-historic-football-game-during-world-war-ii/",
+      "source": "CBS News"
+    },
+    {
+      "name": "Game 3",
+      "count": 1,
+      "url": "https://www.theguardian.com/sport/2026/nov/28/world-chess-championship-game-4-gukesh-sindarov-draw",
+      "source": "The Guardian"
+    },
+    {
+      "name": "The Nba Cup Quarter",
+      "count": 1,
+      "url": "https://www.theguardian.com/sport/2026/nov/28/spurs-lakers-nba-cup-luka-doncic-fan-shove",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Olympics    The United States",
       "count": 1,
       "url": "https://www.theguardian.com/football/2026/nov/27/uswnt-el-salvador-womens-world-cup-qualifier",
       "source": "The Guardian"
     },
     {
-      "name": "Game 2",
+      "name": "The Industrial Revolution’S",
       "count": 1,
-      "url": "https://www.theguardian.com/football/2026/nov/27/inter-miami-columbus-crew-mls-playoffs-lionel-messi",
+      "url": "https://www.theguardian.com/music/2026/nov/27/jennifer-reid-interview-folk-singer-working-class-industrial-revolution-broadsides",
       "source": "The Guardian"
     },
     {
-      "name": "A Super Bowl",
+      "name": "The Industrial Revolution",
       "count": 1,
-      "url": "https://www.theguardian.com/sport/2026/nov/27/dallas-cowboys-jerry-jones-brian-schottenheimer",
+      "url": "https://www.theguardian.com/music/2026/nov/27/jennifer-reid-interview-folk-singer-working-class-industrial-revolution-broadsides",
       "source": "The Guardian"
     }
   ],
   "PERSON": [
     {
-      "name": "Melania Trump",
+      "name": "Mondo Cozmo",
       "count": 9,
+      "url": "https://www.cbsnews.com/video/saturday-sessions-mondo-cozmo-performs-white-roses/",
+      "source": "CBS News"
+    },
+    {
+      "name": "Melania Trump",
+      "count": 8,
       "url": "https://www.washingtonpost.com/business/2026/11/27/trump-administration-has-escalated-denials-einstein-visa/",
       "source": "Washington Post"
     },
     {
-      "name": "Vladimir Putin",
-      "count": 8,
-      "url": "https://www.theguardian.com/world/2026/nov/27/ukraine-war-briefing-kyiv-launched-more-long-range-strikes-in-2026-than-rest-of-war-combined-data-shows",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Aaron Rodgers",
+      "name": "Donald Trump Jr’S",
       "count": 7,
-      "url": "https://www.theguardian.com/sport/2026/nov/27/aaron-rodgers-texts-into-amazon-broadcast-to-defend-himself-as-steelers-beat-broncos",
+      "url": "https://www.theguardian.com/global/commentisfree/2026/nov/28/naughty-lesbians-ruined-donald-trump-jrs-thanksgiving",
       "source": "The Guardian"
     },
     {
-      "name": "Deb Fischer",
+      "name": "Vladimir Putin",
       "count": 6,
-      "url": "https://www.cbsnews.com/news/sen-deb-fischer-husband-bruce-suicide/",
+      "url": "https://www.cbsnews.com/video/trump-faces-scrutiny-over-support-for-jensen-huang-putin-g20-invite/",
       "source": "CBS News"
+    },
+    {
+      "name": "Achilles",
+      "count": 5,
+      "url": "https://www.washingtonpost.com/nation/2026/11/28/new-york-mayor-mamdani-underwent-surgery-repair-torn-achilles-tendon/",
+      "source": "Washington Post"
     },
     {
       "name": "Bill Clinton",
@@ -156,15 +162,15 @@
       "source": "The Guardian"
     },
     {
-      "name": "Donald Trump",
-      "count": 5,
-      "url": "https://www.theguardian.com/us-news/2026/nov/27/jared-kushner-interview-peril-putin-corporate-rival",
-      "source": "The Guardian"
-    },
-    {
       "name": "Maddie Ziegler",
       "count": 5,
       "url": "https://www.theguardian.com/film/2026/nov/27/netflix-christmas-holiday-movies",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Jennifer Reid",
+      "count": 5,
+      "url": "https://www.theguardian.com/music/2026/nov/27/jennifer-reid-interview-folk-singer-working-class-industrial-revolution-broadsides",
       "source": "The Guardian"
     },
     {
@@ -178,75 +184,69 @@
       "count": 5,
       "url": "https://www.latimes.com/entertainment-arts/business/story/2026-11-25/catherine-herridge-supreme-court-confidential-source",
       "source": "LA Times"
-    },
-    {
-      "name": "Jason Allen",
-      "count": 5,
-      "url": "https://www.cbsnews.com/video/pittsburgh-steelers-take-the-field-for-first-game-since-star-quarterback-rodgers-release/",
-      "source": "CBS News"
     }
   ],
   "GPE": [
     {
       "name": "Us",
-      "count": 44,
-      "url": "https://www.theguardian.com/thefilter-us/2026/nov/27/black-friday-deals-best-holiday-gifts",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Russia",
-      "count": 17,
-      "url": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Ukraine",
-      "count": 16,
-      "url": "https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine",
+      "count": 36,
+      "url": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
       "source": "The Guardian"
     },
     {
       "name": "New York City",
-      "count": 15,
+      "count": 19,
       "url": "https://www.washingtonpost.com/nation/2026/11/26/powerful-thanksgiving-storm-threatens-east-coast-with-floods-damaging-winds/",
       "source": "Washington Post"
     },
     {
       "name": "U.S.",
-      "count": 12,
-      "url": "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d",
-      "source": "Wall St. Journal"
-    },
-    {
-      "name": "Florida",
-      "count": 12,
-      "url": "https://www.theguardian.com/us-news/2026/nov/27/thanksgiving-meal-florida-mass-casualty-food-poisoning",
-      "source": "The Guardian"
+      "count": 18,
+      "url": "https://www.nytimes.com/2026/11/23/opinion/national-popular-vote.html",
+      "source": "NY Times"
     },
     {
       "name": "California",
-      "count": 11,
-      "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
+      "count": 14,
+      "url": "https://www.theguardian.com/us-news/2026/nov/28/california-panther-beach-danger",
       "source": "The Guardian"
     },
     {
-      "name": "Iran",
-      "count": 10,
-      "url": "https://www.washingtonpost.com/nation/2026/11/26/asked-about-iran-contra-reagan-joked-about-pardoning-turkey-tradition-followed/",
-      "source": "Washington Post"
+      "name": "Israel",
+      "count": 13,
+      "url": "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db",
+      "source": "Wall St. Journal"
+    },
+    {
+      "name": "L.A. County'S",
+      "count": 13,
+      "url": "https://www.latimes.com/business/story/2026-11-25/how-one-developer-plans-to-build-big-data-center-in-la-county-where-nimbys-wont-notice",
+      "source": "LA Times"
     },
     {
       "name": "Uk",
-      "count": 10,
+      "count": 12,
       "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
       "source": "The Guardian"
     },
     {
+      "name": "Los Angeles County-Orange County",
+      "count": 12,
+      "url": "https://www.latimes.com/california/story/2026-11-28/la-me-quake-so-cal",
+      "source": "LA Times"
+    },
+    {
       "name": "Iowa",
+      "count": 11,
+      "url": "https://www.washingtonpost.com/nation/2026/11/28/initial-tests-show-no-lead-drinking-water-near-iowa-detonation-site-epa-says/",
+      "source": "Washington Post"
+    },
+    {
+      "name": "Ukraine",
       "count": 10,
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/27/army-lead-poison-bomb-iowa",
-      "source": "The Guardian"
+      "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+      "source": "NY Times"
     }
   ],
-  "updated": "2026-11-28T08:45:23Z"
+  "updated": "2026-11-28T20:48:41Z"
 };
