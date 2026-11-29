@@ -2,208 +2,158 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "deals",
-    81,
-    "https://www.theguardian.com/thefilter-us/2026/nov/28/best-black-friday-pajama-deals"
-  ],
-  [
-    "thanksgiving",
-    45,
-    "https://www.washingtonpost.com/nation/2026/11/28/macy-thanksgiving-day-parade-once-featured-live-elephants/"
-  ],
-  [
-    "black",
-    39,
-    "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html"
+    89,
+    "https://www.theguardian.com/thefilter-us/2026/nov/29/dyson-black-friday-deals"
   ],
   [
     "trump",
+    45,
+    "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html"
+  ],
+  [
+    "love",
+    40,
+    "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html"
+  ],
+  [
+    "black",
     37,
-    "https://www.nytimes.com/2026/11/28/opinion/trump-icc-hague-duerte-garganta.html"
+    "https://www.theguardian.com/thefilter-us/2026/nov/29/dyson-black-friday-deals"
   ],
   [
-    "power",
-    28,
-    "https://www.nytimes.com/2026/11/21/world/europe/spain-sanchez-interview-election-basketball.html"
+    "beach",
+    29,
+    "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html"
   ],
   [
-    "california",
+    "president",
     28,
-    "https://www.nytimes.com/2026/11/28/weather/rain-storm-southern-california.html"
+    "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html"
   ],
   [
     "holiday",
     28,
-    "https://www.theguardian.com/thefilter-us/2026/nov/28/best-black-friday-pajama-deals"
+    "https://www.theguardian.com/thefilter-us/2026/nov/29/dyson-black-friday-deals"
   ],
   [
-    "war",
+    "nation",
     26,
-    "https://www.nytimes.com/2026/11/28/opinion/trump-icc-hague-duerte-garganta.html"
+    "https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html"
   ],
   [
-    "president",
+    "thanksgiving",
+    26,
+    "https://www.washingtonpost.com/nation/2026/11/28/macy-thanksgiving-day-parade-once-featured-live-elephants/"
+  ],
+  [
+    "california",
     25,
-    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
-  ],
-  [
-    "lead",
-    24,
-    "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html"
-  ],
-  [
-    "fire",
-    24,
-    "https://www.washingtonpost.com/nation/2026/11/28/hundreds-died-cocoanut-grove-fire-what-doctors-learned-saved-many-more/"
-  ],
-  [
-    "christmas",
-    24,
-    "https://www.theguardian.com/food/2026/nov/29/goose-mostly-fat-bird-costume-grace-dent-christmas-dinner"
-  ],
-  [
-    "game",
-    24,
-    "https://www.theguardian.com/commentisfree/2026/nov/28/grand-theft-anthropic-gta-fightback-against-ai"
-  ],
-  [
-    "beach",
-    23,
-    "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html"
-  ],
-  [
-    "york",
-    23,
-    "https://www.washingtonpost.com/nation/2026/11/28/new-york-mayor-mamdani-underwent-surgery-repair-torn-achilles-tendon/"
-  ],
-  [
-    "love",
-    22,
-    "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html"
-  ],
-  [
-    "country",
-    21,
-    "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d"
-  ],
-  [
-    "american",
-    21,
-    "https://www.theguardian.com/uk-news/2026/nov/28/please-can-i-have-one-more-picture-the-us-airmen-accused-of-child-sexual-abuse-in-uk-who-avoided-british-trial"
-  ],
-  [
-    "earthquake",
-    20,
-    "https://www.washingtonpost.com/nation/2026/11/28/50-magnitude-earthquake-shakes-southern-california/"
-  ],
-  [
-    "water",
-    20,
-    "https://www.washingtonpost.com/nation/2026/11/28/initial-tests-show-no-lead-drinking-water-near-iowa-detonation-site-epa-says/"
-  ],
-  [
-    "ukraine",
-    20,
-    "https://www.theguardian.com/us-news/2026/nov/27/jared-kushner-interview-peril-putin-corporate-rival"
-  ],
-  [
-    "season",
-    19,
-    "https://www.nytimes.com/2026/11/28/weather/rain-storm-southern-california.html"
-  ],
-  [
-    "magnitude",
-    19,
-    "https://www.washingtonpost.com/nation/2026/11/28/50-magnitude-earthquake-shakes-southern-california/"
-  ],
-  [
-    "los",
-    19,
-    "https://www.washingtonpost.com/nation/2026/11/28/50-magnitude-earthquake-shakes-southern-california/"
-  ],
-  [
-    "angeles",
-    19,
-    "https://www.washingtonpost.com/nation/2026/11/28/50-magnitude-earthquake-shakes-southern-california/"
-  ],
-  [
-    "died",
-    19,
-    "https://www.washingtonpost.com/nation/2026/11/28/hundreds-died-cocoanut-grove-fire-what-doctors-learned-saved-many-more/"
-  ],
-  [
-    "food",
-    19,
-    "https://www.theguardian.com/food/2026/nov/29/goose-mostly-fat-bird-costume-grace-dent-christmas-dinner"
+    "https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html"
   ],
   [
     "mike",
-    18,
-    "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html"
-  ],
-  [
-    "government",
-    18,
-    "https://www.nytimes.com/2026/11/27/world/europe/santiago-abascal-vox-spain-far-right.html"
-  ],
-  [
-    "southern",
-    18,
-    "https://www.nytimes.com/2026/11/28/weather/rain-storm-southern-california.html"
-  ],
-  [
-    "art",
-    18,
-    "https://www.theguardian.com/culture/2026/nov/29/10-chaotic-questions-john-green-author"
-  ],
-  [
-    "parade",
-    17,
-    "https://www.washingtonpost.com/nation/2026/11/28/what-it-was-like-keep-410-person-band-nyc-rescheduled-macys-parade/"
-  ],
-  [
-    "early",
-    17,
-    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
-  ],
-  [
-    "least",
-    17,
-    "https://www.wsj.com/articles/hamas-hostages-israel-gaza-41432124"
-  ],
-  [
-    "don",
-    17,
-    "https://www.theguardian.com/culture/2026/nov/29/10-chaotic-questions-john-green-author"
-  ],
-  [
-    "russian",
-    17,
-    "https://www.theguardian.com/us-news/2026/nov/27/jared-kushner-interview-peril-putin-corporate-rival"
+    25,
+    "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html"
   ],
   [
     "boys",
-    16,
-    "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html"
+    24,
+    "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html"
   ],
   [
-    "leader",
-    16,
-    "https://www.nytimes.com/2026/11/21/world/europe/spain-sanchez-interview-election-basketball.html"
+    "christmas",
+    23,
+    "https://www.theguardian.com/film/2026/nov/27/netflix-christmas-holiday-movies"
   ],
   [
-    "far",
-    16,
-    "https://www.nytimes.com/2026/11/27/world/europe/santiago-abascal-vox-spain-far-right.html"
+    "following",
+    22,
+    "https://www.washingtonpost.com/nation/2026/11/28/initial-tests-show-no-lead-drinking-water-near-iowa-detonation-site-epa-says/"
   ],
   [
-    "party",
-    16,
-    "https://www.nytimes.com/2026/11/27/world/europe/santiago-abascal-vox-spain-far-right.html"
+    "lead",
+    21,
+    "https://www.washingtonpost.com/nation/2026/11/28/initial-tests-show-no-lead-drinking-water-near-iowa-detonation-site-epa-says/"
   ],
   [
-    "star",
+    "democrats",
+    21,
+    "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+  ],
+  [
+    "nvidia",
+    20,
+    "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+  ],
+  [
+    "game",
+    20,
+    "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report"
+  ],
+  [
+    "margaret",
+    20,
+    "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds"
+  ],
+  [
+    "fire",
+    19,
+    "https://www.washingtonpost.com/nation/2026/11/28/hundreds-died-cocoanut-grove-fire-what-doctors-learned-saved-many-more/"
+  ],
+  [
+    "american",
+    19,
+    "https://www.theguardian.com/us-news/2026/nov/29/from-nixons-ping-pong-paddle-to-obamas-blackberry-a-history-of-the-us-presidency-in-20-objects"
+  ],
+  [
+    "america",
+    18,
+    "https://www.theguardian.com/music/2026/nov/29/mike-love-hard-to-love-influence-beach-boys-r-and-b-undeniable"
+  ],
+  [
+    "food",
+    18,
+    "https://www.theguardian.com/thefilter-us/2026/nov/21/thanksgiving-turkey-guide"
+  ],
+  [
+    "rep",
+    18,
+    "https://www.foxnews.com/politics/returning-house-republican-shares-minority-survival-playbook-questions-petro-friends-gas-drop"
+  ],
+  [
+    "brennan",
+    18,
+    "https://www.cbsnews.com/news/face-the-nation-full-transcript-11-29-2026/"
+  ],
+  [
+    "country",
+    17,
+    "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d"
+  ],
+  [
+    "jensen",
+    17,
+    "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+  ],
+  [
+    "huang",
+    17,
+    "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+  ],
+  [
+    "ceo",
+    17,
+    "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+  ],
+  [
+    "return",
     16,
-    "https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html"
+    "https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html"
+  ],
+  [
+    "york",
+    16,
+    "https://www.nytimes.com/2026/11/29/nyregion/new-york-state-senate-majority-leader.html"
   ],
   [
     "hollywood",
@@ -211,168 +161,218 @@
     "https://www.wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de"
   ],
   [
-    "democratic",
-    16,
-    "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny"
-  ],
-  [
-    "gaza",
-    15,
-    "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html"
-  ],
-  [
-    "killed",
-    15,
-    "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html"
-  ],
-  [
-    "powerful",
-    15,
-    "https://www.nytimes.com/2026/11/28/weather/rain-storm-southern-california.html"
-  ],
-  [
-    "sleep",
-    15,
-    "https://www.washingtonpost.com/health/2026/11/27/poorer-americans-are-more-likely-have-poor-sleep-study-shows/"
-  ],
-  [
     "family",
+    16,
+    "https://www.theguardian.com/thefilter-us/2026/nov/28/aritzia-super-puff-black-friday-sale"
+  ],
+  [
+    "khanna",
+    16,
+    "https://www.nbcnews.com/meet-the-press/video/ro-khanna-says-of-course-there-s-a-lane-for-him-in-2028-if-aoc-runs-274314309818"
+  ],
+  [
+    "leader",
     15,
-    "https://www.theguardian.com/money/2026/nov/29/vinted-shopping-am-i-addicted"
+    "https://www.nytimes.com/2026/11/29/nyregion/new-york-state-senate-majority-leader.html"
   ],
   [
-    "local",
-    14,
-    "https://www.washingtonpost.com/nation/2026/11/28/new-york-mayor-mamdani-underwent-surgery-repair-torn-achilles-tendon/"
+    "earthquake",
+    15,
+    "https://www.washingtonpost.com/nation/2026/11/28/50-magnitude-earthquake-shakes-southern-california/"
   ],
   [
-    "iowa",
+    "van",
+    15,
+    "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election"
+  ],
+  [
+    "political",
     14,
+    "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html"
+  ],
+  [
+    "close",
+    14,
+    "https://www.washingtonpost.com/obituaries/2026/11/29/mike-love-beach-boys-founder-who-kept-surf-vibes-alive-decades-dies-85/"
+  ],
+  [
+    "early",
+    14,
+    "https://www.washingtonpost.com/business/2026/11/28/hardship-withdrawals-401ks-are-rise-amid-affordability-crunch/"
+  ],
+  [
+    "died",
+    14,
+    "https://www.washingtonpost.com/nation/2026/11/28/hundreds-died-cocoanut-grove-fire-what-doctors-learned-saved-many-more/"
+  ],
+  [
+    "hollen",
+    14,
+    "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election"
+  ],
+  [
+    "interview",
+    14,
+    "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election"
+  ],
+  [
+    "united",
+    14,
+    "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized"
+  ],
+  [
+    "season",
+    14,
+    "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report"
+  ],
+  [
+    "art",
+    14,
+    "https://www.theguardian.com/culture/2026/nov/29/10-chaotic-questions-john-green-author"
+  ],
+  [
+    "states",
+    13,
+    "https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html"
+  ],
+  [
+    "power",
+    13,
+    "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html"
+  ],
+  [
+    "senate",
+    13,
+    "https://www.nytimes.com/2026/11/29/nyregion/new-york-state-senate-majority-leader.html"
+  ],
+  [
+    "los",
+    13,
+    "https://www.washingtonpost.com/nation/2026/11/28/50-magnitude-earthquake-shakes-southern-california/"
+  ],
+  [
+    "angeles",
+    13,
+    "https://www.washingtonpost.com/nation/2026/11/28/50-magnitude-earthquake-shakes-southern-california/"
+  ],
+  [
+    "water",
+    13,
     "https://www.washingtonpost.com/nation/2026/11/28/initial-tests-show-no-lead-drinking-water-near-iowa-detonation-site-epa-says/"
   ],
   [
-    "because",
-    14,
-    "https://www.theguardian.com/world/2026/nov/29/spain-bellwether-election-big-repercussions-europe-world"
+    "director",
+    13,
+    "https://www.washingtonpost.com/nation/2026/11/28/what-it-was-like-keep-410-person-band-nyc-rescheduled-macys-parade/"
   ],
   [
-    "having",
-    14,
-    "https://www.theguardian.com/uk-news/2026/nov/28/please-can-i-have-one-more-picture-the-us-airmen-accused-of-child-sexual-abuse-in-uk-who-avoided-british-trial"
+    "night",
+    13,
+    "https://www.theguardian.com/us-news/2026/nov/29/washington-dc-dating-politics-desert-5"
   ],
   [
     "name",
-    14,
-    "https://www.theguardian.com/us-news/2026/nov/28/minnesota-somali-uber-driver-death-cair"
-  ],
-  [
-    "russia",
-    14,
-    "https://www.theguardian.com/us-news/2026/nov/27/jared-kushner-interview-peril-putin-corporate-rival"
-  ],
-  [
-    "film",
-    14,
-    "https://www.theguardian.com/global-development/2026/nov/29/nigeria-kaduna-zaria-paged-girls-education-child-brides-film"
-  ],
-  [
-    "attack",
     13,
-    "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html"
-  ],
-  [
-    "past",
-    13,
-    "https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html"
-  ],
-  [
-    "something",
-    13,
-    "https://www.washingtonpost.com/health/2026/11/28/dementia-warning-signs-here-are-3-red-flags-you-should-look-out/"
-  ],
-  [
-    "east",
-    13,
-    "https://www.washingtonpost.com/nation/2026/11/27/power-outages-heavy-rain-continue-east-coast-after-thanksgiving-day-storm/"
-  ],
-  [
-    "sex",
-    13,
-    "https://www.theguardian.com/uk-news/2026/nov/28/please-can-i-have-one-more-picture-the-us-airmen-accused-of-child-sexual-abuse-in-uk-who-avoided-british-trial"
-  ],
-  [
-    "south",
-    13,
-    "https://www.theguardian.com/us-news/2026/nov/28/minnesota-somali-uber-driver-death-cair"
-  ],
-  [
-    "travel",
-    12,
-    "https://www.nytimes.com/2026/11/28/us/travel-worries-thanksgiving-weekend.html"
-  ],
-  [
-    "military",
-    12,
-    "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
-  ],
-  [
-    "morning",
-    12,
-    "https://www.theguardian.com/money/2026/nov/29/vinted-shopping-am-i-addicted"
-  ],
-  [
-    "winter",
-    12,
-    "https://www.theguardian.com/thefilter-us/2026/nov/28/best-black-friday-pajama-deals"
-  ],
-  [
-    "fashion",
-    12,
-    "https://www.theguardian.com/thefilter-us/2026/nov/28/best-black-friday-pajama-deals"
-  ],
-  [
-    "gift",
-    12,
-    "https://www.theguardian.com/thefilter-us/2026/nov/28/best-black-friday-pajama-deals"
+    "https://www.theguardian.com/us-news/2026/nov/29/washington-dc-dating-politics-desert-5"
   ],
   [
     "guide",
-    12,
-    "https://www.theguardian.com/thefilter-us/2026/nov/28/best-black-friday-pajama-deals"
+    13,
+    "https://www.theguardian.com/thefilter-us/2026/nov/29/dyson-black-friday-deals"
   ],
   [
-    "enough",
-    12,
-    "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse"
+    "father",
+    13,
+    "https://www.theguardian.com/music/2026/nov/29/mike-love-hard-to-love-influence-beach-boys-r-and-b-undeniable"
   ],
   [
-    "center",
-    12,
-    "https://www.theguardian.com/us-news/2026/nov/28/minnesota-somali-uber-driver-death-cair"
+    "democratic",
+    13,
+    "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
   ],
   [
-    "west",
-    12,
-    "https://www.theguardian.com/us-news/2026/nov/28/minnesota-somali-uber-driver-death-cair"
+    "weather",
+    13,
+    "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend"
   ],
   [
-    "history",
-    12,
-    "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york"
+    "travel",
+    13,
+    "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend"
   ],
   [
-    "death",
+    "government",
+    13,
+    "https://www.theguardian.com/commentisfree/2026/nov/29/jensen-huang-trump-crony-capitalism"
+  ],
+  [
+    "prices",
     12,
-    "https://www.theguardian.com/culture/2026/nov/29/beach-boys-co-founder-and-singer-mike-love-dies-aged-85"
+    "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html"
+  ],
+  [
+    "band",
+    12,
+    "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html"
+  ],
+  [
+    "dies",
+    12,
+    "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html"
+  ],
+  [
+    "americans",
+    12,
+    "https://www.nytimes.com/2026/11/22/business/retirement-millennials-gen-z.html"
+  ],
+  [
+    "southern",
+    12,
+    "https://www.washingtonpost.com/nation/2026/11/28/50-magnitude-earthquake-shakes-southern-california/"
+  ],
+  [
+    "led",
+    12,
+    "https://www.washingtonpost.com/nation/2026/11/28/armed-man-patrolling-next-elementary-school-tests-montanas-gun-tolerance/"
+  ],
+  [
+    "questions",
+    12,
+    "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863"
+  ],
+  [
+    "war",
+    12,
+    "https://www.wsj.com/articles/trump-says-he-wants-to-clean-out-gaza-send-refugees-to-egypt-and-jordan-d90beccc"
+  ],
+  [
+    "place",
+    12,
+    "https://www.theguardian.com/us-news/2026/nov/29/washington-dc-dating-politics-desert-5"
+  ],
+  [
+    "nfl",
+    12,
+    "https://www.theguardian.com/sport/2026/nov/29/aaron-rodgers-pittsburgh-steelers-nfl"
+  ],
+  [
+    "because",
+    12,
+    "https://www.theguardian.com/commentisfree/2026/nov/29/less-sex-clubbing-entertaining-what-happened-to-guilt-free-pleasure"
+  ],
+  [
+    "chris",
+    12,
+    "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election"
+  ],
+  [
+    "south",
+    12,
+    "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend"
   ],
   [
     "son",
     12,
     "https://www.theguardian.com/us-news/2026/nov/27/jared-kushner-interview-peril-putin-corporate-rival"
-  ],
-  [
-    "americans",
-    12,
-    "https://www.theguardian.com/global/2026/nov/27/trump-medicaid-cuts-vulnerable-americans"
   ]
 ];
