@@ -2,101 +2,175 @@
 (window.newsData=window.newsData||{}).entities={
   "ORG": [
     {
-      "name": "Ai",
-      "count": 28,
-      "url": "https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/",
-      "source": "Washington Post"
-    },
-    {
       "name": "Target For Trump",
-      "count": 20,
+      "count": 29,
       "url": "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863",
       "source": "Wall St. Journal"
     },
     {
-      "name": "Nvidia",
-      "count": 19,
-      "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+      "name": "Ai",
+      "count": 26,
+      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
       "source": "The Guardian"
     },
     {
-      "name": "Senate",
-      "count": 12,
-      "url": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election",
+      "name": "The White House",
+      "count": 23,
+      "url": "https://www.nytimes.com/2026/11/30/us/politics/melania-trump-white-house-christmas.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "The Us Senate",
+      "count": 18,
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters",
       "source": "The Guardian"
     },
     {
-      "name": "The Guardian Us     Apple",
+      "name": "Apple Tv",
+      "count": 13,
+      "url": "https://www.latimes.com/entertainment-arts/business/story/2026-11-25/disney-hulu-apple-tv-peacock-offer-black-friday-deals-but-netflix-sits-it-out",
+      "source": "LA Times"
+    },
+    {
+      "name": "Congress",
       "count": 12,
-      "url": "https://www.theguardian.com/thefilter-us/2026/nov/29/black-friday-deals-apple",
+      "url": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Amazon",
+      "count": 9,
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
+      "source": "The Guardian"
+    },
+    {
+      "name": "El Niño",
+      "count": 9,
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
       "source": "The Guardian"
     },
     {
       "name": "Gop",
-      "count": 10,
-      "url": "https://www.cbsnews.com/news/brian-fitzpatrick-ai-guardrails-face-the-nation-interview/",
+      "count": 9,
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
+      "source": "NPR"
+    },
+    {
+      "name": "The Supreme Court",
+      "count": 8,
+      "url": "https://www.washingtonpost.com/politics/2026/11/29/how-pilot-ken-jouppi-beer-dispute-landed-before-supreme-court/",
+      "source": "Washington Post"
+    }
+  ],
+  "PERSON": [
+    {
+      "name": "Mike Love",
+      "count": 14,
+      "url": "https://www.washingtonpost.com/obituaries/2026/11/29/mike-love-beach-boys-founder-who-kept-surf-vibes-alive-decades-dies-85/",
+      "source": "Washington Post"
+    },
+    {
+      "name": "Jensen Huang",
+      "count": 13,
+      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/",
       "source": "CBS News"
     },
     {
-      "name": "Guardian Us",
-      "count": 9,
+      "name": "Donald J Trump",
+      "count": 12,
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/from-nixons-ping-pong-paddle-to-obamas-blackberry-a-history-of-the-us-presidency-in-20-objects",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Dyson",
+      "count": 6,
       "url": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals",
       "source": "The Guardian"
     },
     {
-      "name": "Congress",
-      "count": 9,
-      "url": "https://www.cbsnews.com/video/jensen-huang-return-60-minutes-video-2026-11-29/",
-      "source": "CBS News"
+      "name": "Jd Vance",
+      "count": 6,
+      "url": "https://www.nbcnews.com/politics/congress/jd-vance-abdul-el-sayed-meet-clashing-midterm-campaign-trail-rcna612101",
+      "source": "NBC News"
     },
     {
-      "name": "Democratic House",
-      "count": 8,
-      "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+      "name": "Kim Jong-Un",
+      "count": 5,
+      "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Cozy",
+      "count": 5,
+      "url": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals",
       "source": "The Guardian"
     },
     {
-      "name": "Vox Party Gains",
-      "count": 6,
-      "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
-      "source": "NY Times"
+      "name": "Polly Bennett",
+      "count": 5,
+      "url": "https://www.theguardian.com/stage/2026/nov/30/movement-director-polly-bennett-saltburn-bohemian-rhapsody-elvis-beatles",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Ro Khanna",
+      "count": 5,
+      "url": "https://www.politico.com/news/2026/11/26/cenk-uygur-goes-all-in-on-ro-khanna-for-2028-01184321",
+      "source": "Politico"
+    },
+    {
+      "name": "Donald Trump",
+      "count": 4,
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/trump-silence-media",
+      "source": "The Guardian"
     }
   ],
   "EVENT": [
     {
-      "name": "Black Friday",
-      "count": 19,
-      "url": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Thanksgiving Day Parade",
+      "name": "This Black Friday",
       "count": 5,
-      "url": "https://www.foxnews.com/media/rocky-horror-star-mocks-maga-outrage-spiral-after-thanksgiving-parade-performance",
-      "source": "Fox News"
+      "url": "https://www.washingtonpost.com/business/2026/11/30/americans-spent-big-stocking-up-necessities-this-black-friday/",
+      "source": "Washington Post"
     },
     {
-      "name": "World Cup",
-      "count": 2,
-      "url": "https://www.theguardian.com/sport/2026/nov/29/mikaela-shiffrin-100th-world-cup-slalom-podium-camille-rast-killington",
+      "name": "Watergate",
+      "count": 3,
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/democrats-energy-prices-climate-crisis",
       "source": "The Guardian"
     },
     {
-      "name": "The French Culture War That Became A Food Fight",
+      "name": "Post-Franco Era",
+      "count": 2,
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/spain-elections-ending-eight-years-of-progress-pedro-sanchez",
+      "source": "The Guardian"
+    },
+    {
+      "name": "The Super Bowl",
+      "count": 2,
+      "url": "https://www.theguardian.com/sport/2026/nov/30/why-kyle-shanahan-is-the-greatest-offensive-architect-of-his-era",
+      "source": "The Guardian"
+    },
+    {
+      "name": "The Gyökeres Incident",
       "count": 1,
-      "url": "https://www.nytimes.com/2026/11/30/opinion/france-far-right.html",
-      "source": "NY Times"
+      "url": "https://www.theguardian.com/football/2026/nov/30/var-is-not-going-to-go-away-and-it-may-have-just-done-manchester-city-a-favour",
+      "source": "The Guardian"
     },
     {
       "name": "Game 6",
       "count": 1,
-      "url": "https://www.theguardian.com/sport/2026/nov/29/world-chess-championship-game-5-gukesh-sindarov-draw",
+      "url": "https://www.theguardian.com/sport/2026/nov/30/world-chess-championship-game-6-gukesh-sindarov-win",
       "source": "The Guardian"
     },
     {
-      "name": "World Athletics",
+      "name": "A Super Bowl",
       "count": 1,
-      "url": "https://www.theguardian.com/sport/2026/nov/29/sabastian-sawe-london-marathon-josh-kerr-masai-russell-world-athletics-awards",
+      "url": "https://www.theguardian.com/sport/2026/nov/30/why-kyle-shanahan-is-the-greatest-offensive-architect-of-his-era",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Penguin International Writers",
+      "count": 1,
+      "url": "https://www.theguardian.com/books/2026/nov/30/five-of-the-best-translated-fiction-of-2026",
       "source": "The Guardian"
     },
     {
@@ -106,147 +180,73 @@
       "source": "The Guardian"
     },
     {
-      "name": "Satan",
-      "count": 1,
-      "url": "https://www.theguardian.com/music/2026/nov/27/we-had-a-drug-dealer-called-satan-on-our-tour-bus-britpop-stars-echobelly-on-debauchery-being-pals-with-oasis-and-their-spiritual-return",
-      "source": "The Guardian"
-    },
-    {
       "name": "Post-Thanksgiving",
       "count": 1,
       "url": "https://www.latimes.com/entertainment-arts/music/story/2026-11-17/must-see-los-angeles-concerts-holiday-preview-2026",
       "source": "LA Times"
-    },
-    {
-      "name": "Thanksgiving Parade",
-      "count": 1,
-      "url": "https://www.foxnews.com/media/rocky-horror-star-mocks-maga-outrage-spiral-after-thanksgiving-parade-performance",
-      "source": "Fox News"
     }
   ],
   "GPE": [
     {
-      "name": "Us Africa",
-      "count": 42,
-      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+      "name": "Us",
+      "count": 50,
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/trump-silence-media",
       "source": "The Guardian"
     },
     {
-      "name": "California",
-      "count": 21,
-      "url": "https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html",
+      "name": "New California",
+      "count": 23,
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/california-insurance-commissioner-wildfire-insurance",
+      "source": "The Guardian"
+    },
+    {
+      "name": "China",
+      "count": 19,
+      "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
       "source": "NY Times"
     },
     {
       "name": "L.A. County'S",
-      "count": 17,
+      "count": 19,
       "url": "https://www.latimes.com/california/story/2026-11-22/california-earthquake-magnitude-3-3-quake-rumbles-near-el-segundo",
       "source": "LA Times"
     },
     {
-      "name": "China",
-      "count": 15,
-      "url": "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d",
-      "source": "Wall St. Journal"
+      "name": "Texas",
+      "count": 14,
+      "url": "https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html",
+      "source": "NY Times"
     },
     {
       "name": "Spain",
       "count": 13,
-      "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Ukraine",
-      "count": 11,
-      "url": "https://www.theguardian.com/us-news/2026/nov/27/jared-kushner-interview-peril-putin-corporate-rival",
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/spain-elections-ending-eight-years-of-progress-pedro-sanchez",
       "source": "The Guardian"
     },
     {
-      "name": "Los Angeles County",
-      "count": 11,
-      "url": "https://www.latimes.com/california/story/2026-11-28/topanga-arson-suspect-caught-hiding-in-attic-of-la-county-home",
-      "source": "LA Times"
-    },
-    {
-      "name": "Texas",
+      "name": "U.S.",
       "count": 10,
-      "url": "https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html",
+      "url": "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
       "source": "NY Times"
     },
     {
-      "name": "Israel",
+      "name": "Uk",
       "count": 10,
-      "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
-      "source": "NY Times"
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/trump-silence-media",
+      "source": "The Guardian"
     },
     {
       "name": "Iran",
       "count": 10,
-      "url": "https://www.theguardian.com/media/ng-interactive/2026/nov/28/bob-woodward-memoir-secrets",
-      "source": "The Guardian"
-    }
-  ],
-  "PERSON": [
-    {
-      "name": "Mike Love Hated",
-      "count": 18,
-      "url": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Jensen Huang '",
-      "count": 17,
-      "url": "https://thehill.com/policy/technology/6247818-trump-calls-jensen-huang-brilliant-guy-compares-him-to-babe-ruth/",
-      "source": "The Hill"
-    },
-    {
-      "name": "Seattle Seahawks",
-      "count": 12,
-      "url": "https://www.foxnews.com/outkick-sports/seahawks-49ers-face-off-middle-field-seahawks-signal-qb-battle-darnold-lock",
-      "source": "Fox News"
-    },
-    {
-      "name": "Chris Van Hollen",
-      "count": 11,
-      "url": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election",
+      "url": "https://www.theguardian.com/books/2026/nov/30/five-of-the-best-translated-fiction-of-2026",
       "source": "The Guardian"
     },
     {
-      "name": "Ro Khanna",
-      "count": 11,
-      "url": "https://www.nbcnews.com/news/us-news/weekend-rundown-november-29-rcna611671",
-      "source": "NBC News"
-    },
-    {
-      "name": "Benjamin Netanyahu",
-      "count": 10,
-      "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Kyle Juszczyk",
+      "name": "Los Angeles Rain Isn’T Rare",
       "count": 9,
-      "url": "https://www.foxnews.com/outkick-sports/49ers-fullback-kyle-juszczyk-details-vulgarity-seahawks-players-directed-wife-caused-postgame-argument",
-      "source": "Fox News"
-    },
-    {
-      "name": "Nick Emmanwori",
-      "count": 8,
-      "url": "https://www.theguardian.com/sport/2026/nov/29/kyle-juszczyk-nick-emmanwori-comments-49ers-seahawks-nfl",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Jensen Huang",
-      "count": 8,
-      "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Cozy",
-      "count": 7,
-      "url": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals",
-      "source": "The Guardian"
+      "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html",
+      "source": "NY Times"
     }
   ],
-  "updated": "2026-11-30T09:37:47Z"
+  "updated": "2026-12-01T03:40:26Z"
 };

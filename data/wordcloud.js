@@ -2,377 +2,377 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "deals",
-    109,
+    105,
     "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
-  ],
-  [
-    "love",
-    38,
-    "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html"
   ],
   [
     "trump",
-    35,
-    "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html"
-  ],
-  [
-    "beach",
-    30,
-    "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html"
+    45,
+    "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html"
   ],
   [
     "cyber",
-    30,
+    44,
     "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
+  ],
+  [
+    "sale",
+    32,
+    "https://www.washingtonpost.com/education/2026/11/30/hbcu-sells-painting-harriet-tubman-record-145-million/"
+  ],
+  [
+    "love",
+    31,
+    "https://www.washingtonpost.com/obituaries/2026/11/29/mike-love-beach-boys-founder-who-kept-surf-vibes-alive-decades-dies-85/"
   ],
   [
     "california",
-    29,
-    "https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html"
-  ],
-  [
-    "thanksgiving",
-    29,
-    "https://www.washingtonpost.com/nation/2026/11/28/macy-thanksgiving-day-parade-once-featured-live-elephants/"
+    30,
+    "https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html"
   ],
   [
     "holiday",
-    28,
-    "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
+    24,
+    "https://www.nytimes.com/2026/11/30/arts/dance/rockettes-branam-radio-city-dolan.html"
+  ],
+  [
+    "president",
+    22,
+    "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html"
   ],
   [
     "mike",
-    27,
-    "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html"
+    22,
+    "https://www.washingtonpost.com/obituaries/2026/11/29/mike-love-beach-boys-founder-who-kept-surf-vibes-alive-decades-dies-85/"
   ],
   [
-    "black",
-    26,
-    "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
-  ],
-  [
-    "huang",
-    25,
-    "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+    "film",
+    22,
+    "https://www.theguardian.com/film/2026/nov/30/uncut-gems-safdie-brothers-feelgood-movie"
   ],
   [
     "government",
     22,
-    "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html"
+    "https://www.theguardian.com/commentisfree/2026/nov/30/trump-silence-media"
   ],
   [
-    "boys",
+    "food",
+    22,
+    "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/emt-life-experience"
+  ],
+  [
+    "china",
     21,
-    "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html"
+    "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html"
   ],
   [
-    "following",
+    "senate",
     20,
-    "https://www.washingtonpost.com/nation/2026/11/28/initial-tests-show-no-lead-drinking-water-near-iowa-detonation-site-epa-says/"
+    "https://www.nytimes.com/2026/11/30/us/politics/schumer-van-hollen-senate-democrats.html"
   ],
   [
-    "jensen",
+    "beach",
     20,
-    "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+    "https://www.washingtonpost.com/obituaries/2026/11/29/mike-love-beach-boys-founder-who-kept-surf-vibes-alive-decades-dies-85/"
   ],
   [
-    "nvidia",
+    "beauty",
     20,
-    "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+    "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
   ],
   [
-    "leader",
+    "lead",
+    20,
+    "https://www.theguardian.com/science/video/2026/nov/30/this-toxin-is-the-leading-suspect-in-the-rise-of-colorectal-cancer-among-under-50s-video"
+  ],
+  [
+    "democrats",
     19,
-    "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html"
+    "https://www.nytimes.com/2026/11/30/us/politics/schumer-van-hollen-senate-democrats.html"
   ],
   [
-    "president",
+    "expected",
     19,
-    "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html"
+    "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work"
   ],
   [
-    "earthquake",
+    "far",
+    19,
+    "https://www.theguardian.com/commentisfree/2026/nov/30/spain-elections-ending-eight-years-of-progress-pedro-sanchez"
+  ],
+  [
+    "early",
     18,
-    "https://www.washingtonpost.com/nation/2026/11/28/50-magnitude-earthquake-shakes-southern-california/"
+    "https://www.nytimes.com/2026/11/30/arts/dance/rockettes-branam-radio-city-dolan.html"
   ],
   [
     "country",
     18,
-    "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d"
-  ],
-  [
-    "film",
-    18,
-    "https://www.theguardian.com/tv-and-radio/2026/nov/29/heal-with-the-princess-of-wales-review-meghan-harry-must-be-wailing-weeping"
+    "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html"
   ],
   [
     "american",
     18,
-    "https://www.theguardian.com/us-news/2026/nov/29/from-nixons-ping-pong-paddle-to-obamas-blackberry-a-history-of-the-us-presidency-in-20-objects"
+    "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html"
   ],
   [
-    "food",
+    "season",
+    18,
+    "https://www.washingtonpost.com/business/2026/11/30/americans-spent-big-stocking-up-necessities-this-black-friday/"
+  ],
+  [
+    "court",
     17,
-    "https://www.nytimes.com/2026/11/30/opinion/france-far-right.html"
+    "https://www.washingtonpost.com/politics/interactive/2026/11/30/supreme-courts-biggest-cases-2026-2027-term/"
   ],
   [
-    "fire",
+    "latest",
     17,
-    "https://www.washingtonpost.com/nation/2026/11/28/hundreds-died-cocoanut-grove-fire-what-doctors-learned-saved-many-more/"
+    "https://www.wsj.com/articles/the-next-hostages-to-be-freed-women-whose-hamas-warnings-were-ignored-f17682a0"
   ],
   [
-    "ers",
+    "future",
     17,
-    "https://www.theguardian.com/sport/2026/nov/29/nfl-roundup-sunday-football-scores"
+    "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
   ],
   [
-    "far",
+    "family",
     16,
-    "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html"
+    "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html"
   ],
   [
-    "political",
+    "party",
     16,
-    "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html"
+    "https://www.nytimes.com/2026/11/30/us/politics/schumer-van-hollen-senate-democrats.html"
   ],
   [
     "travel",
     16,
-    "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
+    "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html"
   ],
   [
-    "ceo",
-    16,
-    "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
-  ],
-  [
-    "democratic",
-    16,
-    "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
-  ],
-  [
-    "christmas",
-    16,
-    "https://www.theguardian.com/film/2026/nov/27/netflix-christmas-holiday-movies"
-  ],
-  [
-    "party",
+    "storm",
     15,
-    "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html"
+    "https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html"
   ],
   [
-    "war",
+    "health",
     15,
-    "https://www.nytimes.com/2026/11/30/opinion/france-far-right.html"
+    "https://www.nytimes.com/2026/11/30/opinion/health-care-affordability-crisis.html"
   ],
   [
-    "past",
+    "powerful",
     15,
-    "https://www.washingtonpost.com/obituaries/2026/11/28/frightened-fawn-bambi-decorated-marine-vietnam-vet/"
+    "https://www.wsj.com/articles/cocaine-funded-gangs-shake-colombia-years-after-peace-pact-a45a28da"
   ],
   [
-    "china",
+    "air",
     15,
-    "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863"
+    "https://www.wsj.com/articles/italy-supports-saudi-arabia-joining-gcap-fighter-jet-program-pm-meloni-says-bbd9cec1"
   ],
   [
-    "million",
+    "weekend",
     15,
-    "https://www.wsj.com/articles/rwanda-backed-rebels-enter-congo-safe-haven-city-aid-hub-09fdccb8"
-  ],
-  [
-    "beauty",
-    15,
-    "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
-  ],
-  [
-    "south",
-    15,
-    "https://www.theguardian.com/music/2026/nov/30/history-mustang-sally-wilson-pickett-commitments-mack-rice-music-soul"
-  ],
-  [
-    "seahawks",
-    15,
-    "https://www.theguardian.com/sport/2026/nov/29/nfl-roundup-sunday-football-scores"
-  ],
-  [
-    "democrats",
-    14,
-    "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html"
-  ],
-  [
-    "southern",
-    14,
-    "https://www.washingtonpost.com/nation/2026/11/28/50-magnitude-earthquake-shakes-southern-california/"
-  ],
-  [
-    "water",
-    14,
-    "https://www.washingtonpost.com/nation/2026/11/28/initial-tests-show-no-lead-drinking-water-near-iowa-detonation-site-epa-says/"
-  ],
-  [
-    "apple",
-    14,
-    "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
-  ],
-  [
-    "korean",
-    14,
-    "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
-  ],
-  [
-    "guide",
-    14,
     "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
   ],
   [
     "office",
+    15,
+    "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+  ],
+  [
+    "police",
+    15,
+    "https://www.theguardian.com/us-news/2026/nov/30/north-carolina-police-video-woman-dragged"
+  ],
+  [
+    "texas",
     14,
-    "https://www.theguardian.com/lifeandstyle/2026/nov/30/jess-asato-mp-interview-nudification-technology-suing-grok-elon-musk"
+    "https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html"
   ],
   [
-    "children",
+    "election",
     14,
-    "https://www.theguardian.com/music/2026/nov/30/history-mustang-sally-wilson-pickett-commitments-mack-rice-music-soul"
+    "https://www.nytimes.com/2026/11/30/us/politics/los-angeles-mayor-karen-bass.html"
   ],
   [
-    "night",
+    "military",
     14,
-    "https://www.theguardian.com/commentisfree/2026/nov/29/never-mind-romantic-partnerships-can-friendships-ever-recover-from-the-ick"
+    "https://www.washingtonpost.com/politics/2026/11/30/judge-halts-fort-hood-shooters-execution-three-days-before-firing-squad/"
   ],
   [
-    "weather",
+    "boys",
     14,
-    "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend"
+    "https://www.washingtonpost.com/obituaries/2026/11/29/mike-love-beach-boys-founder-who-kept-surf-vibes-alive-decades-dies-85/"
   ],
   [
-    "art",
+    "post",
     14,
-    "https://www.theguardian.com/culture/2026/nov/29/10-chaotic-questions-john-green-author"
+    "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/emt-life-experience"
   ],
   [
-    "rep",
+    "star",
     14,
-    "https://www.cbsnews.com/news/brian-fitzpatrick-ai-guardrails-face-the-nation-interview/"
+    "https://www.theguardian.com/us-news/2026/nov/30/driver-new-jersey-johnny-gaudreau-crash-guilty"
   ],
   [
-    "favorite",
+    "judge",
     13,
-    "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html"
+    "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html"
   ],
   [
-    "states",
+    "fort",
     13,
-    "https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html"
+    "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html"
   ],
   [
-    "market",
-    13,
-    "https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html"
-  ],
-  [
-    "early",
-    13,
-    "https://www.washingtonpost.com/business/2026/11/28/hardship-withdrawals-401ks-are-rise-amid-affordability-crunch/"
-  ],
-  [
-    "school",
-    13,
-    "https://www.washingtonpost.com/nation/2026/11/28/armed-man-patrolling-next-elementary-school-tests-montanas-gun-tolerance/"
-  ],
-  [
-    "hollywood",
-    13,
-    "https://www.wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de"
-  ],
-  [
-    "winter",
+    "streaming",
     13,
     "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
   ],
   [
-    "place",
+    "plastic",
     13,
-    "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
+    "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
   ],
   [
-    "human",
+    "buy",
     13,
-    "https://www.theguardian.com/global-development/2026/nov/30/assault-on-womens-rights-has-reached-fever-pitch-leaders-warn"
+    "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
   ],
   [
-    "tech",
+    "guide",
     13,
-    "https://www.theguardian.com/commentisfree/2026/nov/30/tech-companies-london-driverless-cars-automated-taxis"
+    "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
   ],
   [
-    "wife",
+    "death",
     13,
-    "https://www.theguardian.com/sport/2026/nov/29/kyle-juszczyk-nick-emmanwori-comments-49ers-seahawks-nfl"
+    "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/emt-life-experience"
   ],
   [
-    "season",
+    "body",
     13,
-    "https://www.theguardian.com/sport/2026/nov/29/kimi-antonelli-wins-10th-race-of-season-f1-qatar-grand-prix-george-russell-rues-bad-luck"
+    "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/emt-life-experience"
   ],
   [
-    "expected",
-    12,
-    "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html"
+    "died",
+    13,
+    "https://www.theguardian.com/us-news/2026/nov/30/thomas-noguchi-coroner-dies-marilyn-monroe-rfk"
   ],
   [
-    "return",
-    12,
-    "https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html"
+    "political",
+    13,
+    "https://www.theguardian.com/us-news/2026/nov/30/democrats-propose-prediction-market-ban-on-officials"
   ],
   [
-    "latest",
-    12,
-    "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html"
+    "recent",
+    13,
+    "https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters"
   ],
   [
-    "stock",
-    12,
-    "https://www.washingtonpost.com/business/2026/11/28/hardship-withdrawals-401ks-are-rise-amid-affordability-crunch/"
+    "politics",
+    13,
+    "https://www.theguardian.com/commentisfree/2026/nov/30/iowa-lead-bomb-politics-opinion"
   ],
   [
-    "magnitude",
+    "washington",
+    13,
+    "https://www.theguardian.com/sport/2026/nov/30/knicks-reportedly-skipping-white-house-visit-despite-owner-dolans-desire-to-accept-invite"
+  ],
+  [
+    "hood",
     12,
-    "https://www.washingtonpost.com/nation/2026/11/28/50-magnitude-earthquake-shakes-southern-california/"
+    "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html"
+  ],
+  [
+    "firing",
+    12,
+    "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html"
   ],
   [
     "los",
     12,
-    "https://www.washingtonpost.com/nation/2026/11/28/50-magnitude-earthquake-shakes-southern-california/"
+    "https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html"
   ],
   [
     "angeles",
     12,
-    "https://www.washingtonpost.com/nation/2026/11/28/50-magnitude-earthquake-shakes-southern-california/"
+    "https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html"
   ],
   [
-    "died",
+    "residents",
     12,
-    "https://www.washingtonpost.com/nation/2026/11/28/hundreds-died-cocoanut-grove-fire-what-doctors-learned-saved-many-more/"
+    "https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html"
   ],
   [
-    "lead",
+    "leader",
     12,
-    "https://www.washingtonpost.com/nation/2026/11/28/initial-tests-show-no-lead-drinking-water-near-iowa-detonation-site-epa-says/"
+    "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html"
   ],
   [
-    "led",
+    "already",
     12,
-    "https://www.washingtonpost.com/nation/2026/11/28/armed-man-patrolling-next-elementary-school-tests-montanas-gun-tolerance/"
+    "https://www.nytimes.com/2026/11/30/opinion/health-care-affordability-crisis.html"
   ],
   [
-    "air",
+    "shopping",
     12,
-    "https://www.wsj.com/articles/italy-supports-saudi-arabia-joining-gcap-fighter-jet-program-pm-meloni-says-bbd9cec1"
+    "https://www.washingtonpost.com/business/2026/11/30/americans-spent-big-stocking-up-necessities-this-black-friday/"
   ],
   [
-    "fear",
+    "board",
     12,
-    "https://www.wsj.com/articles/shippers-wary-of-red-sea-routes-despite-houthi-pledge-to-end-targeting-4dde35c2"
+    "https://www.washingtonpost.com/education/2026/11/30/students-taking-sat-this-week-must-update-accounts-after-hack-college-board-says/"
+  ],
+  [
+    "market",
+    12,
+    "https://www.washingtonpost.com/business/2026/11/28/hardship-withdrawals-401ks-are-rise-amid-affordability-crunch/"
+  ],
+  [
+    "team",
+    12,
+    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
+  ],
+  [
+    "drug",
+    12,
+    "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863"
+  ],
+  [
+    "winter",
+    12,
+    "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
+  ],
+  [
+    "products",
+    12,
+    "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
+  ],
+  [
+    "apple",
+    12,
+    "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
+  ],
+  [
+    "john",
+    12,
+    "https://www.theguardian.com/us-news/2026/nov/30/jfk-cia-lee-harvey-oswald-cover-up-report"
+  ],
+  [
+    "video",
+    12,
+    "https://www.theguardian.com/science/video/2026/nov/30/this-toxin-is-the-leading-suspect-in-the-rise-of-colorectal-cancer-among-under-50s-video"
+  ],
+  [
+    "wellness",
+    12,
+    "https://www.theguardian.com/wellness/2026/nov/30/bogus-viral-wellness-claims"
+  ],
+  [
+    "band",
+    12,
+    "https://www.theguardian.com/music/2026/nov/30/history-mustang-sally-wilson-pickett-commitments-mack-rice-music-soul"
   ]
 ];
