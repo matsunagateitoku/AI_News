@@ -2,377 +2,377 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "trump",
-    69,
-    "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"
-  ],
-  [
-    "nvidia",
-    37,
-    "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html"
-  ],
-  [
-    "john",
-    36,
-    "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html"
+    89,
+    "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
   ],
   [
     "huang",
-    35,
-    "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html"
+    47,
+    "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
   ],
   [
     "president",
-    33,
-    "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"
+    45,
+    "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
   ],
   [
     "gifts",
-    33,
+    39,
     "https://www.theguardian.com/thefilter-us/2026/dec/04/best-gifts-moms-caretakers"
   ],
   [
-    "court",
-    30,
-    "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
-  ],
-  [
-    "security",
-    28,
-    "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html"
-  ],
-  [
-    "bolton",
-    27,
-    "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html"
-  ],
-  [
-    "judge",
-    25,
-    "https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html"
-  ],
-  [
-    "center",
-    24,
-    "https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html"
-  ],
-  [
-    "political",
-    22,
-    "https://www.theguardian.com/us-news/2026/dec/04/john-bolton-sentence"
-  ],
-  [
-    "execution",
-    21,
-    "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
-  ],
-  [
-    "food",
-    21,
-    "https://www.washingtonpost.com/nation/2026/12/03/jews-eating-chinese-food-christmas-is-more-than-stereotype-survey-finds/"
-  ],
-  [
-    "christmas",
-    21,
-    "https://www.washingtonpost.com/nation/2026/12/03/jews-eating-chinese-food-christmas-is-more-than-stereotype-survey-finds/"
-  ],
-  [
-    "administration",
-    20,
-    "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html"
-  ],
-  [
-    "kennedy",
-    20,
-    "https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html"
-  ],
-  [
-    "texas",
-    20,
-    "https://www.washingtonpost.com/politics/2026/12/04/supreme-court-declines-halt-fort-hood-shooters-execution-by-firing-squad/"
-  ],
-  [
-    "tech",
-    20,
-    "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai"
-  ],
-  [
-    "gift",
-    20,
-    "https://www.theguardian.com/thefilter-us/2026/dec/04/best-gifts-moms-caretakers"
-  ],
-  [
-    "love",
-    20,
-    "https://www.theguardian.com/thefilter-us/2026/dec/04/ui-self-heating-ceramic-mug-sale"
-  ],
-  [
-    "country",
-    19,
-    "https://www.washingtonpost.com/business/2026/12/04/us-economy-loses-6000-jobs-november-pointing-stagnant-labor-market/"
-  ],
-  [
-    "military",
-    19,
-    "https://www.washingtonpost.com/politics/2026/12/02/appeals-court-clears-way-fort-hood-shooters-execution-by-firing-squad/"
-  ],
-  [
-    "ceo",
-    19,
-    "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai"
-  ],
-  [
-    "game",
-    19,
-    "https://www.theguardian.com/sport/2026/dec/04/nikola-jokic-nuggets-nba"
+    "nvidia",
+    34,
+    "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
   ],
   [
     "jensen",
-    18,
-    "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html"
+    32,
+    "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
   ],
   [
-    "sentenced",
-    18,
+    "secretary",
+    31,
+    "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html"
+  ],
+  [
+    "political",
+    25,
+    "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html"
+  ],
+  [
+    "security",
+    24,
+    "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html"
+  ],
+  [
+    "john",
+    24,
     "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html"
-  ],
-  [
-    "prison",
-    18,
-    "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html"
-  ],
-  [
-    "supreme",
-    18,
-    "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
-  ],
-  [
-    "fort",
-    18,
-    "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
-  ],
-  [
-    "hood",
-    18,
-    "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
   ],
   [
     "holiday",
-    18,
-    "https://www.washingtonpost.com/nation/2026/12/03/jews-eating-chinese-food-christmas-is-more-than-stereotype-survey-finds/"
-  ],
-  [
-    "government",
-    18,
-    "https://www.washingtonpost.com/education/2026/12/03/state-school-voucher-programs-balloon-feds-find-misspending-abuse/"
-  ],
-  [
-    "night",
-    18,
-    "https://www.theguardian.com/sport/2026/dec/04/nikola-jokic-nuggets-nba"
-  ],
-  [
-    "because",
-    18,
-    "https://www.theguardian.com/politics/video/2026/dec/04/trump-faces-the-epstein-files-again-politics-weekly-america"
-  ],
-  [
-    "chinese",
-    17,
+    23,
     "https://www.washingtonpost.com/nation/2026/12/03/jews-eating-chinese-food-christmas-is-more-than-stereotype-survey-finds/"
   ],
   [
     "health",
-    17,
+    23,
     "https://www.washingtonpost.com/health/2026/12/03/how-cortisol-actually-works-according-scientists/"
   ],
   [
-    "cbs",
-    17,
-    "https://www.cbsnews.com/video/ex-trump-adviser-john-bolton-sentenced-to-6-months-in-prison-for-mishandling-classified-docs/"
-  ],
-  [
-    "information",
-    16,
-    "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html"
-  ],
-  [
-    "hasan",
-    16,
+    "execution",
+    22,
     "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
   ],
   [
-    "senate",
-    16,
-    "https://www.nytimes.com/2026/12/03/opinion/jensen-huang-nvidia-testimony-hearing.html"
+    "food",
+    22,
+    "https://www.nytimes.com/2026/12/04/opinion/ultraprocessed-foods-maha-rfk-jr.html"
   ],
   [
-    "sports",
-    16,
-    "https://www.washingtonpost.com/nation/2026/12/04/court-blocks-washington-initiative-638-trans-athletes-taking-effect/"
+    "government",
+    22,
+    "https://www.washingtonpost.com/education/2026/12/03/state-school-voucher-programs-balloon-feds-find-misspending-abuse/"
   ],
   [
-    "something",
-    16,
+    "waltz",
+    21,
+    "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html"
+  ],
+  [
+    "country",
+    21,
+    "https://www.washingtonpost.com/business/2026/12/04/us-economy-loses-6000-jobs-november-pointing-stagnant-labor-market/"
+  ],
+  [
+    "ceo",
+    21,
     "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai"
   ],
   [
-    "london",
-    16,
-    "https://www.theguardian.com/artanddesign/2026/dec/04/disclaimer-about-gaza-film-hayward-gallery-nan-goldin-southbank-centre"
+    "united",
+    20,
+    "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html"
   ],
   [
-    "adviser",
-    15,
-    "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html"
+    "fort",
+    20,
+    "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
   ],
   [
-    "congress",
-    15,
-    "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html"
-  ],
-  [
-    "latest",
-    15,
-    "https://www.washingtonpost.com/health/2026/12/03/how-cortisol-actually-works-according-scientists/"
-  ],
-  [
-    "became",
-    15,
-    "https://www.theguardian.com/us-news/2026/dec/04/john-bolton-sentence"
+    "hood",
+    20,
+    "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
   ],
   [
     "film",
-    15,
-    "https://www.theguardian.com/film/2026/dec/04/star-wars-ryan-gosling-starfighter-lucasfilm-project-hail-mary"
+    20,
+    "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html"
+  ],
+  [
+    "california",
+    20,
+    "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html"
   ],
   [
     "china",
-    14,
-    "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html"
+    19,
+    "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
   ],
   [
-    "classified",
+    "press",
+    19,
+    "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html"
+  ],
+  [
+    "senate",
+    19,
+    "https://www.washingtonpost.com/politics/2026/12/03/first-time-black-women-will-serve-us-senate-leadership/"
+  ],
+  [
+    "late",
+    19,
+    "https://www.washingtonpost.com/nation/2026/12/03/hear-some-911-calls-when-help-arrived-too-late/"
+  ],
+  [
+    "gift",
+    19,
+    "https://www.theguardian.com/thefilter-us/2026/dec/04/best-gifts-moms-caretakers"
+  ],
+  [
+    "london",
+    19,
+    "https://www.theguardian.com/football/live/2026/dec/05/pochettino-faces-must-win-manchester-united-clash-premier-league-buildup-matchday-live"
+  ],
+  [
+    "war",
+    18,
+    "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html"
+  ],
+  [
+    "party",
+    18,
+    "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html"
+  ],
+  [
+    "texas",
+    18,
+    "https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html"
+  ],
+  [
+    "family",
+    18,
+    "https://www.nytimes.com/2026/12/04/nyregion/subway-attack-death.html"
+  ],
+  [
+    "donald",
+    18,
+    "https://www.washingtonpost.com/business/2026/12/04/us-economy-loses-6000-jobs-november-pointing-stagnant-labor-market/"
+  ],
+  [
+    "love",
+    18,
+    "https://www.theguardian.com/thefilter-us/2026/dec/04/ui-self-heating-ceramic-mug-sale"
+  ],
+  [
+    "ambassador",
+    17,
+    "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html"
+  ],
+  [
+    "court",
+    17,
+    "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
+  ],
+  [
+    "pilot",
+    17,
+    "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html"
+  ],
+  [
+    "christmas",
+    17,
+    "https://www.washingtonpost.com/nation/2026/12/03/jews-eating-chinese-food-christmas-is-more-than-stereotype-survey-finds/"
+  ],
+  [
+    "don",
+    17,
+    "https://www.washingtonpost.com/nation/2026/12/03/jews-eating-chinese-food-christmas-is-more-than-stereotype-survey-finds/"
+  ],
+  [
+    "night",
+    17,
+    "https://www.theguardian.com/sport/2026/dec/04/nikola-jokic-nuggets-nba"
+  ],
+  [
+    "game",
+    17,
+    "https://www.theguardian.com/sport/2026/dec/04/nikola-jokic-nuggets-nba"
+  ],
+  [
+    "military",
+    16,
+    "https://www.washingtonpost.com/politics/2026/12/02/appeals-court-clears-way-fort-hood-shooters-execution-by-firing-squad/"
+  ],
+  [
+    "mike",
+    16,
+    "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary"
+  ],
+  [
+    "wayne",
+    15,
+    "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html"
+  ],
+  [
+    "point",
+    15,
+    "https://www.theguardian.com/us-news/2026/dec/04/chuck-schumer-re-election-senate-majority-leader-democratic-reader-responses"
+  ],
+  [
+    "forest",
+    15,
+    "https://www.theguardian.com/world/2026/dec/05/who-killed-robert-boulin-50-years-on-family-hopes-to-find-out"
+  ],
+  [
+    "ukraine",
+    15,
+    "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours"
+  ],
+  [
+    "closed",
+    14,
+    "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
+  ],
+  [
+    "chinese",
+    14,
+    "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
+  ],
+  [
+    "released",
+    14,
+    "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html"
+  ],
+  [
+    "administration",
     14,
     "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html"
   ],
   [
-    "nidal",
+    "star",
     14,
+    "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html"
+  ],
+  [
+    "rescued",
+    14,
+    "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html"
+  ],
+  [
+    "strait",
+    14,
+    "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html"
+  ],
+  [
+    "hormuz",
+    14,
+    "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html"
+  ],
+  [
+    "full",
+    14,
+    "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html"
+  ],
+  [
+    "ice",
+    14,
+    "https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html"
+  ],
+  [
+    "san",
+    14,
+    "https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html"
+  ],
+  [
+    "near",
+    14,
+    "https://www.washingtonpost.com/business/2026/12/03/theyre-five-friends-their-20s-theyre-trying-buy-big-house-together/"
+  ],
+  [
+    "minister",
+    14,
+    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
+  ],
+  [
+    "tech",
+    14,
+    "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai"
+  ],
+  [
+    "something",
+    14,
+    "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai"
+  ],
+  [
+    "players",
+    14,
+    "https://www.theguardian.com/sport/2026/dec/04/nikola-jokic-nuggets-nba"
+  ],
+  [
+    "season",
+    14,
+    "https://www.theguardian.com/sport/2026/dec/04/nikola-jokic-nuggets-nba"
+  ],
+  [
+    "lawmakers",
+    14,
+    "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released"
+  ],
+  [
+    "york",
+    14,
+    "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack"
+  ],
+  [
+    "testimony",
+    13,
+    "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html"
+  ],
+  [
+    "because",
+    13,
+    "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html"
+  ],
+  [
+    "company",
+    13,
+    "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html"
+  ],
+  [
+    "michael",
+    13,
+    "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html"
+  ],
+  [
+    "nations",
+    13,
+    "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html"
+  ],
+  [
+    "supreme",
+    13,
     "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
   ],
   [
     "death",
-    14,
-    "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
-  ],
-  [
-    "family",
-    14,
-    "https://www.nytimes.com/2026/12/04/us/bus-driver-shot-culver-city-los-angeles.html"
-  ],
-  [
-    "actor",
-    14,
-    "https://www.washingtonpost.com/nation/2026/12/04/john-wayne-name-still-used-by-faa-after-orange-county-renamed-airport/"
-  ],
-  [
-    "don",
-    14,
-    "https://www.washingtonpost.com/nation/2026/12/03/jews-eating-chinese-food-christmas-is-more-than-stereotype-survey-finds/"
-  ],
-  [
-    "director",
-    14,
-    "https://www.washingtonpost.com/health/2026/12/03/cdc-director-says-us-may-need-years-regain-measles-elimination/"
-  ],
-  [
-    "school",
-    14,
-    "https://www.washingtonpost.com/education/2026/12/03/state-school-voucher-programs-balloon-feds-find-misspending-abuse/"
-  ],
-  [
-    "point",
-    14,
-    "https://www.theguardian.com/us-news/2026/dec/04/chuck-schumer-re-election-senate-majority-leader-democratic-reader-responses"
-  ],
-  [
-    "nfl",
-    14,
-    "https://www.theguardian.com/sport/2026/dec/04/nfl-investigate-philadelphia-agles-handling-jalen-hurts-blood-clot-diagnosis"
-  ],
-  [
-    "act",
-    13,
-    "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html"
-  ],
-  [
-    "shooter",
     13,
     "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
   ],
   [
-    "jobs",
+    "likely",
     13,
-    "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html"
-  ],
-  [
-    "science",
-    13,
-    "https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html"
-  ],
-  [
-    "name",
-    13,
-    "https://www.washingtonpost.com/nation/2026/12/04/john-wayne-name-still-used-by-faa-after-orange-county-renamed-airport/"
-  ],
-  [
-    "firing",
-    13,
-    "https://www.washingtonpost.com/politics/2026/12/04/supreme-court-declines-halt-fort-hood-shooters-execution-by-firing-squad/"
-  ],
-  [
-    "black",
-    13,
-    "https://www.washingtonpost.com/nation/2026/12/04/three-men-face-federal-charges-nc-over-abuse-killing-black-bears/"
-  ],
-  [
-    "america",
-    13,
-    "https://www.washingtonpost.com/investigations/2026/12/03/us-anglican-church-clears-archbishop-sexual-immorality/"
-  ],
-  [
-    "already",
-    13,
-    "https://www.wsj.com/articles/italy-supports-saudi-arabia-joining-gcap-fighter-jet-program-pm-meloni-says-bbd9cec1"
-  ],
-  [
-    "university",
-    13,
-    "https://www.theguardian.com/wellness/2026/dec/04/women-autoimmune-conditions-misdiagnoses"
-  ],
-  [
-    "season",
-    13,
-    "https://www.theguardian.com/sport/2026/dec/04/nikola-jokic-nuggets-nba"
-  ],
-  [
-    "plastic",
-    13,
-    "https://www.theguardian.com/thefilter-us/2026/dec/03/stasher-stretch-lids-deal"
-  ],
-  [
-    "games",
-    13,
-    "https://www.theguardian.com/sport/2026/dec/04/world-chess-championship-2026-game-9-gukesh-sindarov-draw"
-  ],
-  [
-    "championship",
-    13,
-    "https://www.theguardian.com/sport/2026/dec/04/world-chess-championship-2026-game-9-gukesh-sindarov-draw"
-  ],
-  [
-    "conference",
-    13,
-    "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm"
+    "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html"
   ]
 ];
