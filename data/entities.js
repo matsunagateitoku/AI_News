@@ -2,231 +2,157 @@
 (window.newsData=window.newsData||{}).entities={
   "ORG": [
     {
-      "name": "Trump Administration Vows",
-      "count": 46,
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
-      "source": "NY Times"
+      "name": "Target For Trump",
+      "count": 32,
+      "url": "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863",
+      "source": "Wall St. Journal"
+    },
+    {
+      "name": "Ai &Quot;Might",
+      "count": 30,
+      "url": "https://www.foxnews.com/tech/british-spy-chief-warns-potentially-catastrophic-risks-ai-calls-crisis-hotlines-china",
+      "source": "Fox News"
     },
     {
       "name": "Nvidia",
-      "count": 27,
+      "count": 13,
       "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
       "source": "NY Times"
     },
     {
-      "name": "Ai",
-      "count": 25,
-      "url": "https://www.washingtonpost.com/education/2026/12/03/homework-once-childhood-staple-is-increasingly-vanishing-classrooms/",
-      "source": "Washington Post"
-    },
-    {
-      "name": "House Intelligence Committee",
-      "count": 19,
-      "url": "https://www.cbsnews.com/video/lawmakers-consider-subpoena-for-nvidia-board-after-huangs-contentious-testimony/",
-      "source": "CBS News"
-    },
-    {
-      "name": "Senate",
-      "count": 16,
-      "url": "https://www.washingtonpost.com/politics/2026/12/03/first-time-black-women-will-serve-us-senate-leadership/",
-      "source": "Washington Post"
-    },
-    {
       "name": "The White House",
-      "count": 16,
-      "url": "https://www.nbcnews.com/politics/politics-news/republicans-seek-rare-distance-trump-jensen-huang-politics-desk-rcna612894",
-      "source": "NBC News"
-    },
-    {
-      "name": "The United Nations",
-      "count": 10,
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Immigration And Customs Enforcement ( Ice",
-      "count": 10,
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-detention-hunger-strike-wisconsin",
+      "count": 11,
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
       "source": "The Guardian"
     },
     {
-      "name": "Supreme Court Allows Execution",
-      "count": 8,
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Nato",
-      "count": 8,
-      "url": "https://www.wsj.com/articles/suspected-sabotage-of-deep-sea-cable-triggers-first-nato-led-response-337119ba",
-      "source": "Wall St. Journal"
-    }
-  ],
-  "PERSON": [
-    {
-      "name": "Donald Trump",
-      "count": 39,
-      "url": "https://www.washingtonpost.com/business/2026/12/04/us-economy-loses-6000-jobs-november-pointing-stagnant-labor-market/",
+      "name": "House Intelligence Committee",
+      "count": 11,
+      "url": "https://www.washingtonpost.com/nation/2026/12/05/jensen-huang-will-testify-house-intelligence-committee-thursday/",
       "source": "Washington Post"
     },
     {
-      "name": "Jensen Huang ’S",
-      "count": 21,
+      "name": "Congress     Late-Night",
+      "count": 9,
       "url": "https://www.theguardian.com/culture/2026/dec/04/late-night-roundup-jimmy-kimmel-jensen-huang-senate-hearing",
       "source": "The Guardian"
     },
     {
-      "name": "Jensen Huang",
-      "count": 21,
-      "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Mike Waltz",
-      "count": 14,
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Darcy",
-      "count": 12,
-      "url": "https://www.theguardian.com/news/video/2026/dec/04/sexless-and-shy-why-pride-and-prejudice-reboot-will-divide-viewers-the-latest",
-      "source": "The Guardian"
-    },
-    {
-      "name": "John Bolton",
-      "count": 9,
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Jokić",
-      "count": 9,
-      "url": "https://www.theguardian.com/sport/2026/dec/04/nikola-jokic-nuggets-nba",
-      "source": "The Guardian"
-    },
-    {
-      "name": "John Wayne Airport'S",
-      "count": 8,
-      "url": "https://www.latimes.com/california/story/2026-12-04/federal-government-fights-back-against-john-wayne-airport-renaming",
-      "source": "LA Times"
-    },
-    {
-      "name": "Michael Waltz",
+      "name": "Army",
       "count": 7,
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
       "source": "NY Times"
     },
     {
-      "name": "Nidal Hasan",
+      "name": "Gop",
       "count": 7,
-      "url": "https://www.washingtonpost.com/politics/2026/12/02/appeals-court-clears-way-fort-hood-shooters-execution-by-firing-squad/",
-      "source": "Washington Post"
+      "url": "https://www.foxnews.com/outkick-sports/nancy-mace-calls-impeachment-washington-gop-urges-judges-removal-girls-sports-ruling",
+      "source": "Fox News"
+    },
+    {
+      "name": "The Supreme Court",
+      "count": 7,
+      "url": "https://thehill.com/homenews/administration/6260650-nidal-hasan-executed-fort-hood/",
+      "source": "The Hill"
+    },
+    {
+      "name": "Un",
+      "count": 6,
+      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "source": "The Guardian"
     }
   ],
   "GPE": [
     {
       "name": "Us",
-      "count": 48,
-      "url": "https://www.theguardian.com/wellness/2026/dec/04/women-autoimmune-conditions-misdiagnoses",
+      "count": 35,
+      "url": "https://www.theguardian.com/thefilter-us/2026/dec/05/best-serving-bowls-platters-dishes",
       "source": "The Guardian"
     },
     {
       "name": "U.S.",
-      "count": 33,
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
-      "source": "NY Times"
+      "count": 21,
+      "url": "https://www.washingtonpost.com/business/2026/12/04/us-economy-loses-6000-jobs-november-pointing-stagnant-labor-market/",
+      "source": "Washington Post"
     },
     {
-      "name": "China",
-      "count": 18,
-      "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
-      "source": "NY Times"
+      "name": "West London",
+      "count": 17,
+      "url": "https://www.theguardian.com/food/2026/dec/04/london-restaurant-endo-sushi-bookings",
+      "source": "The Guardian"
     },
     {
       "name": "Texas",
-      "count": 17,
-      "url": "https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "North London",
-      "count": 16,
-      "url": "https://www.theguardian.com/football/live/2026/dec/05/pochettino-faces-must-win-manchester-united-clash-premier-league-buildup-matchday-live",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Ukraine",
-      "count": 14,
-      "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Uk",
       "count": 13,
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai",
-      "source": "The Guardian"
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+      "source": "NY Times"
     },
     {
       "name": "California",
-      "count": 12,
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
-      "source": "NY Times"
+      "count": 13,
+      "url": "https://www.washingtonpost.com/nation/2026/12/03/calif-ag-says-racial-disparities-make-states-death-penalty-unconstitutional/",
+      "source": "Washington Post"
+    },
+    {
+      "name": "L.A. County",
+      "count": 13,
+      "url": "https://www.latimes.com/california/story/2026-12-05/anti-immigrant-crimes-increased-sharply-in-la-county-last-year",
+      "source": "LA Times"
     },
     {
       "name": "Florida",
-      "count": 12,
-      "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+      "count": 11,
+      "url": "https://www.washingtonpost.com/nation/2026/12/05/floridas-annual-bear-hunt-begins-amid-fierce-opposition-environmentalists/",
+      "source": "Washington Post"
+    },
+    {
+      "name": "New York City",
+      "count": 11,
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/palantir-security-guard-brooklyn-party-assault",
       "source": "The Guardian"
     },
     {
-      "name": "L.A.",
-      "count": 11,
-      "url": "https://www.latimes.com/california/story/2026-12-02/lafd-rebukes-la-river-rafter-after-rescue-effort-amid-storm",
+      "name": "Hollywood Hills",
+      "count": 9,
+      "url": "https://www.latimes.com/lifestyle/story/2026-11-25/la-home-playboy-casting-agent-recording-studio-stylish-rental-hollywood-hills-west",
       "source": "LA Times"
+    },
+    {
+      "name": "China",
+      "count": 8,
+      "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+      "source": "NY Times"
     }
   ],
   "EVENT": [
     {
-      "name": "Super Bowl",
+      "name": "World War Ii",
       "count": 2,
-      "url": "https://www.latimes.com/sports/rams/story/2026-12-04/rams-only-have-themselves-to-blame-for-season-of-broken-dreams",
+      "url": "https://www.washingtonpost.com/nation/interactive/2026/12/04/was-fanta-really-invented-nazi-germany-test-your-history-knowledge-with-our-quiz/",
+      "source": "Washington Post"
+    },
+    {
+      "name": "Golden Globe",
+      "count": 2,
+      "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-12-04/golden-globes-nominations-2027-how-to-watch-livestream",
       "source": "LA Times"
     },
     {
-      "name": "Iran War’S Political Toll",
+      "name": "Prohibition",
       "count": 1,
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "The Iran War",
-      "count": 1,
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "World War Ii",
-      "count": 1,
-      "url": "https://www.washingtonpost.com/nation/interactive/2026/12/04/was-fanta-really-invented-nazi-germany-test-your-history-knowledge-with-our-quiz/",
+      "url": "https://www.washingtonpost.com/nation/2026/12/05/how-utah-utah-ended-prohibition/",
       "source": "Washington Post"
+    },
+    {
+      "name": "Wimbledon",
+      "count": 1,
+      "url": "https://www.theguardian.com/sport/2026/dec/05/elina-svitolina-gael-monfils-divorce-interview-ukraine-war",
+      "source": "The Guardian"
     },
     {
       "name": "Game 9",
       "count": 1,
       "url": "https://www.theguardian.com/sport/2026/dec/04/world-chess-championship-2026-game-9-gukesh-sindarov-draw",
-      "source": "The Guardian"
-    },
-    {
-      "name": "The Ukraine War",
-      "count": 1,
-      "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Benjamin Day 20",
-      "count": 1,
-      "url": "https://www.theguardian.com/uk-news/2026/dec/04/student-jailed-for-at-least-25-years-over-kill-room-of-woman",
       "source": "The Guardian"
     },
     {
@@ -236,17 +162,91 @@
       "source": "The Guardian"
     },
     {
+      "name": "Christmas Jumper Day",
+      "count": 1,
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/05/erin-oconnor-model-fashion-save-the-children-ambassador",
+      "source": "The Guardian"
+    },
+    {
       "name": "The Davis Cup",
       "count": 1,
       "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/04/week-around-the-world-in-20-pictures",
       "source": "The Guardian"
     },
     {
-      "name": "Thanksgiving",
+      "name": "Olympics",
       "count": 1,
-      "url": "https://www.latimes.com/entertainment-arts/story/2026-12-04/kennedy-center-closure-renovations-judge-approval",
+      "url": "https://www.latimes.com/politics/story/2026-12-05/california-lawmakers-urge-congress-to-provide-1-5-billion-for-la-olympics",
+      "source": "LA Times"
+    },
+    {
+      "name": "Super Bowl",
+      "count": 1,
+      "url": "https://www.latimes.com/sports/rams/story/2026-12-04/rams-only-have-themselves-to-blame-for-season-of-broken-dreams",
       "source": "LA Times"
     }
   ],
-  "updated": "2026-12-05T08:53:28Z"
+  "PERSON": [
+    {
+      "name": "Donald Trump",
+      "count": 22,
+      "url": "https://www.washingtonpost.com/business/2026/12/04/us-economy-loses-6000-jobs-november-pointing-stagnant-labor-market/",
+      "source": "Washington Post"
+    },
+    {
+      "name": "Nidal Hasan",
+      "count": 16,
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Jensen Huang ’S",
+      "count": 14,
+      "url": "https://www.theguardian.com/culture/2026/dec/04/late-night-roundup-jimmy-kimmel-jensen-huang-senate-hearing",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Jensen Huang",
+      "count": 11,
+      "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Mike Waltz",
+      "count": 8,
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Nidal Malik Hasan",
+      "count": 7,
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Luigi Mangione",
+      "count": 6,
+      "url": "https://www.nytimes.com/2026/12/05/nyregion/luigi-mangione-sentence-unitedhealthcare-ceo-killing.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Gifts",
+      "count": 6,
+      "url": "https://www.theguardian.com/thefilter-us/2026/nov/14/best-holiday-gifts-ideas-guide",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Law Roach",
+      "count": 6,
+      "url": "https://www.theguardian.com/fashion/2026/dec/02/zendaya-unhinged-stylist-law-roach-fame-burnout-red-carpet",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Brian Thompson",
+      "count": 5,
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/luigi-mangione-unitedhealthcare-ceo-killing-sentence",
+      "source": "The Guardian"
+    }
+  ],
+  "updated": "2026-12-05T21:12:34Z"
 };
