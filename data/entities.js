@@ -4,14 +4,20 @@
     {
       "name": "The Iran War",
       "count": 4,
-      "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
       "source": "The Guardian"
     },
     {
-      "name": "Golden Globe",
+      "name": "World War Ii",
+      "count": 3,
+      "url": "https://www.nytimes.com/2026/12/07/obituaries/thomas-begay-dead.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "The Tokyo Olympics",
       "count": 2,
-      "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-12-04/golden-globes-nominations-2027-how-to-watch-livestream",
-      "source": "LA Times"
+      "url": "https://www.theguardian.com/sport/2026/dec/07/how-hyrox-is-breaking-down-athletics-barriers-olympics",
+      "source": "The Guardian"
     },
     {
       "name": "The Sun Bowl",
@@ -20,10 +26,16 @@
       "source": "LA Times"
     },
     {
-      "name": "A Cold War",
-      "count": 1,
-      "url": "https://www.nytimes.com/2026/12/06/opinion/supreme-court-packing-blumenthal-gorsuch.html",
-      "source": "NY Times"
+      "name": "Golden Globe",
+      "count": 2,
+      "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-12-04/golden-globes-nominations-2027-how-to-watch-livestream",
+      "source": "LA Times"
+    },
+    {
+      "name": "This Super Bowl",
+      "count": 2,
+      "url": "https://www.nbcnews.com/sports/nfl/buffalo-bills-new-england-patriots-nfl-result-josh-allen-rcna613202",
+      "source": "NBC News"
     },
     {
       "name": "Prohibition",
@@ -38,27 +50,15 @@
       "source": "The Guardian"
     },
     {
-      "name": "El Niño",
+      "name": "English Heritage",
       "count": 1,
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/california-el-nino-storms-pacifica",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/07/stonehenge-english-heritage-couples-marry-weddings",
       "source": "The Guardian"
     },
     {
-      "name": "Wimbledon",
+      "name": "Open Ai",
       "count": 1,
-      "url": "https://www.theguardian.com/sport/2026/dec/05/elina-svitolina-gael-monfils-divorce-interview-ukraine-war",
-      "source": "The Guardian"
-    },
-    {
-      "name": "The Ukraine War",
-      "count": 1,
-      "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Rockstar Games",
-      "count": 1,
-      "url": "https://www.theguardian.com/games/2026/nov/29/over-40s-gamers-struggling-to-enjoy-gta-vi-world-of-crime",
+      "url": "https://www.theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear",
       "source": "The Guardian"
     }
   ],
@@ -66,167 +66,149 @@
     {
       "name": "Us",
       "count": 39,
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/sacramento-river-salmon",
-      "source": "The Guardian"
-    },
-    {
-      "name": "New York City",
-      "count": 22,
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/new-york-child-punched-mall-manhunt",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/07/un-uae-uk-lana-nusseibeh",
       "source": "The Guardian"
     },
     {
       "name": "Israel",
-      "count": 18,
-      "url": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html",
+      "count": 19,
+      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
       "source": "NY Times"
     },
     {
       "name": "U.S.",
-      "count": 17,
-      "url": "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d",
-      "source": "Wall St. Journal"
-    },
-    {
-      "name": "L.A. County",
-      "count": 12,
-      "url": "https://www.latimes.com/california/story/2026-12-05/former-deputy-gets-9-years-for-hiding-heroin-in-pringles-cans",
-      "source": "LA Times"
-    },
-    {
-      "name": "Los Angeles County",
-      "count": 12,
-      "url": "https://www.latimes.com/california/story/2026-12-04/sea-turtle-spotted-laying-eggs-on-torrance-beach-in-first-for-los-angeles-county",
-      "source": "LA Times"
-    },
-    {
-      "name": "California",
-      "count": 11,
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/sacramento-river-salmon",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Texas",
-      "count": 10,
-      "url": "https://www.washingtonpost.com/politics/2026/12/04/supreme-court-declines-halt-fort-hood-shooters-execution-by-firing-squad/",
-      "source": "Washington Post"
-    },
-    {
-      "name": "Iran",
-      "count": 10,
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-lebanon-the-devastation-of-israels-spring-attacks-persists-and-fresh-threats-loom",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Florida",
-      "count": 9,
-      "url": "https://www.washingtonpost.com/nation/2026/12/05/floridas-annual-bear-hunt-begins-amid-fierce-opposition-environmentalists/",
-      "source": "Washington Post"
-    }
-  ],
-  "ORG": [
-    {
-      "name": "Trump Waived The Pollution Rules",
-      "count": 26,
-      "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Nvidia",
-      "count": 21,
-      "url": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Senate",
-      "count": 19,
-      "url": "https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Ai",
       "count": 18,
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+      "url": "https://www.washingtonpost.com/nation/2026/12/06/howard-lutnick-draws-growing-scrutiny-nvidia-probe/",
+      "source": "Washington Post"
+    },
+    {
+      "name": "New York City",
+      "count": 16,
+      "url": "https://www.theguardian.com/music/2026/dec/07/la-monte-young-death-radical-artist-gave-music-a-divine-power",
       "source": "The Guardian"
     },
     {
-      "name": "The White House",
-      "count": 8,
-      "url": "https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Gop",
-      "count": 8,
+      "name": "China",
+      "count": 13,
       "url": "https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html",
       "source": "NY Times"
     },
     {
-      "name": "Congress",
-      "count": 8,
-      "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
+      "name": "California",
+      "count": 13,
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/california-el-nino-storms-pacifica",
+      "source": "The Guardian"
+    },
+    {
+      "name": "L.A. County",
+      "count": 13,
+      "url": "https://www.latimes.com/california/story/2026-12-05/former-deputy-gets-9-years-for-hiding-heroin-in-pringles-cans",
+      "source": "LA Times"
+    },
+    {
+      "name": "Iran",
+      "count": 12,
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Northern Gaza",
+      "count": 10,
+      "url": "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db",
+      "source": "Wall St. Journal"
+    },
+    {
+      "name": "Arkansas",
+      "count": 9,
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
+      "source": "The Guardian"
+    }
+  ],
+  "ORG": [
+    {
+      "name": "Trump Posts Renderings",
+      "count": 30,
+      "url": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
       "source": "NY Times"
     },
     {
-      "name": "Guardian",
-      "count": 8,
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/ice-detention-hunger-strike-alleged-retaliation",
-      "source": "The Guardian"
-    },
-    {
-      "name": "The College Football Playoff",
-      "count": 8,
-      "url": "https://www.theguardian.com/sport/2026/dec/06/college-football-playoff-georgia-utah-notre-dame-and-wake-forest-earn-byes-as-alabama-and-usc-miss-out",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Ice",
-      "count": 6,
-      "url": "https://www.washingtonpost.com/immigration/2026/12/05/ice-officer-san-antonio-fired-immigrant-fleeing-foot-witnesses-say/",
+      "name": "Ai",
+      "count": 20,
+      "url": "https://www.washingtonpost.com/nation/2026/12/06/howard-lutnick-draws-growing-scrutiny-nvidia-probe/",
       "source": "Washington Post"
+    },
+    {
+      "name": "Senate",
+      "count": 15,
+      "url": "https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Nvidia",
+      "count": 15,
+      "url": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Hamas",
+      "count": 8,
+      "url": "https://www.wsj.com/articles/israel-hamas-four-hostages-release-gaza-3ffd66f6",
+      "source": "Wall St. Journal"
+    },
+    {
+      "name": "Guardian",
+      "count": 7,
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/07/un-uae-uk-lana-nusseibeh",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Gop",
+      "count": 6,
+      "url": "https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Un",
+      "count": 6,
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/07/un-uae-uk-lana-nusseibeh",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Centcom",
+      "count": 6,
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+      "source": "The Guardian"
+    },
+    {
+      "name": "The Us Army",
+      "count": 6,
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/06/americas-execution-by-firing-squad-reveals-a-nation-high-on-bloodlust",
+      "source": "The Guardian"
     }
   ],
   "PERSON": [
     {
+      "name": "Nvidia Jensen Huang",
+      "count": 24,
+      "url": "https://thehill.com/policy/technology/6262733-hugging-face-ceo-jensen-huang-scandal/",
+      "source": "The Hill"
+    },
+    {
       "name": "Chuck Schumer",
-      "count": 39,
-      "url": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Jensen Huang",
       "count": 20,
-      "url": "https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html",
+      "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html",
       "source": "NY Times"
-    },
-    {
-      "name": "Margaret Brennan",
-      "count": 17,
-      "url": "https://www.cbsnews.com/news/clement-delangue-hugging-face-ceo-face-the-nation-transcript-12-06-2026/",
-      "source": "CBS News"
     },
     {
       "name": "Donald Trump",
-      "count": 14,
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/06/snl-amanda-seyfried",
+      "count": 18,
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-senate-retirement",
       "source": "The Guardian"
-    },
-    {
-      "name": "Todd Blanche",
-      "count": 13,
-      "url": "https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html",
-      "source": "NY Times"
     },
     {
       "name": "Benjamin Netanyahu",
-      "count": 11,
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-lebanon-the-devastation-of-israels-spring-attacks-persists-and-fresh-threats-loom",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Huang Underscores",
-      "count": 9,
-      "url": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html",
+      "count": 13,
+      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
       "source": "NY Times"
     },
     {
@@ -236,17 +218,35 @@
       "source": "The Guardian"
     },
     {
-      "name": "Chris Van Hollen",
-      "count": 9,
-      "url": "https://www.nbcnews.com/meet-the-press/video/chris-van-hollen-says-the-heart-of-nvidia-scrutiny-is-political-corruption-in-the-white-house-274735685992",
-      "source": "NBC News"
+      "name": "Michael Caine",
+      "count": 7,
+      "url": "https://www.theguardian.com/film/2026/dec/05/michael-caine-muppets-christmas-carol-fans-tribute",
+      "source": "The Guardian"
     },
     {
-      "name": "Mark Warner",
-      "count": 8,
-      "url": "https://www.cbsnews.com/news/mark-warner-virginia-democrat-face-the-nation-transcript-12-06-2026/",
-      "source": "CBS News"
+      "name": "Gadi Eisenkot",
+      "count": 6,
+      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Law Roach",
+      "count": 6,
+      "url": "https://www.theguardian.com/fashion/2026/dec/02/zendaya-unhinged-stylist-law-roach-fame-burnout-red-carpet",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Nidal Malik Hasan",
+      "count": 5,
+      "url": "https://www.washingtonpost.com/nation/2026/12/05/fort-hood-shooting-survivors-describe-finding-closure-justice-after-execution/",
+      "source": "Washington Post"
+    },
+    {
+      "name": "Martyn Goodacre",
+      "count": 5,
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/07/martyn-goodacre-rock-photographer-nme-90s-kurt-cobain",
+      "source": "The Guardian"
     }
   ],
-  "updated": "2026-12-06T21:09:11Z"
+  "updated": "2026-12-07T09:36:49Z"
 };
