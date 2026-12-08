@@ -2,253 +2,218 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "trump",
-    70,
-    "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html"
-  ],
-  [
-    "gifts",
-    40,
-    "https://www.theguardian.com/thefilter-us/2026/dec/07/best-sleep-holiday-gift-ideas"
-  ],
-  [
-    "president",
     39,
-    "https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html"
+    "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html"
   ],
   [
-    "york",
-    29,
-    "https://www.nytimes.com/2026/12/07/nyregion/chuck-schumer-policies.html"
-  ],
-  [
-    "christmas",
-    29,
-    "https://www.washingtonpost.com/nation/2026/12/07/sailors-uss-west-virginia-survived-pearl-harbor-rescue-was-impossible/"
-  ],
-  [
-    "gift",
-    28,
-    "https://www.washingtonpost.com/obituaries/2026/12/06/she-loved-shimmer-fish-water-other-lives-weve-lost/"
-  ],
-  [
-    "nvidia",
-    25,
-    "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html"
-  ],
-  [
-    "california",
-    25,
-    "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff"
-  ],
-  [
-    "million",
-    23,
-    "https://www.nytimes.com/2026/12/07/us/politics/trump-fund-raising-secret-donors.html"
-  ],
-  [
-    "ukraine",
-    21,
-    "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html"
+    "death",
+    37,
+    "https://www.washingtonpost.com/nation/2026/12/08/100-more-police-officers-patrol-ny-subway-after-man-beaten-death/"
   ],
   [
     "government",
-    21,
-    "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html"
+    33,
+    "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html"
   ],
   [
-    "court",
-    21,
-    "https://www.nytimes.com/2026/12/07/us/arkansas-lawyers-bar-exam-scores-tampering-licenses.html"
+    "york",
+    32,
+    "https://www.nytimes.com/2026/12/08/style/tina-brown-son-autism.html"
   ],
   [
-    "released",
-    21,
-    "https://www.washingtonpost.com/immigration/2026/12/07/da-launch-independent-investigation-ice-shooting-san-antonio/"
+    "president",
+    30,
+    "https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html"
   ],
   [
-    "food",
-    21,
-    "https://www.washingtonpost.com/nation/2026/12/07/famed-la-soul-food-chain-roscoes-house-chicken-n-waffles-abruptly-closes/"
+    "christmas",
+    28,
+    "https://www.washingtonpost.com/nation/2026/12/07/sailors-uss-west-virginia-survived-pearl-harbor-rescue-was-impossible/"
   ],
   [
-    "huang",
-    20,
-    "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html"
+    "gifts",
+    28,
+    "https://www.theguardian.com/thefilter-us/2026/dec/06/best-gift-ideas-tweens-teens"
   ],
   [
     "senate",
-    20,
-    "https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html"
+    27,
+    "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates"
   ],
   [
-    "lawmakers",
-    19,
-    "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html"
+    "nvidia",
+    26,
+    "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html"
+  ],
+  [
+    "court",
+    24,
+    "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html"
   ],
   [
     "country",
-    19,
-    "https://www.nytimes.com/2026/12/07/arts/music/gram-parsons-lost-album-daughter-polly.html"
+    24,
+    "https://www.washingtonpost.com/health/2026/12/07/air-pollution-data-centers-power-use-linked-premature-deaths/"
+  ],
+  [
+    "china",
+    23,
+    "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html"
+  ],
+  [
+    "party",
+    23,
+    "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html"
   ],
   [
     "love",
-    19,
+    21,
     "https://www.washingtonpost.com/nation/2026/12/07/she-went-viral-marry-lisa-billboards-year-later-shes-love/"
+  ],
+  [
+    "latest",
+    20,
+    "https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html"
+  ],
+  [
+    "shutdown",
+    20,
+    "https://www.theguardian.com/science/video/2026/dec/08/100-experts-wargamed-climate-breakdown-heres-what-happened"
+  ],
+  [
+    "law",
+    19,
+    "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html"
+  ],
+  [
+    "far",
+    19,
+    "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html"
+  ],
+  [
+    "died",
+    19,
+    "https://www.washingtonpost.com/obituaries/2026/12/07/one-last-navajo-code-talkers-has-died-thomas-begay-was-101/"
+  ],
+  [
+    "political",
+    19,
+    "https://www.theguardian.com/commentisfree/2026/dec/08/meghan-duchess-of-sussex-loathing-uk-care"
+  ],
+  [
+    "democrats",
+    19,
+    "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates"
   ],
   [
     "holiday",
     19,
-    "https://www.theguardian.com/thefilter-us/2026/dec/07/best-sleep-holiday-gift-ideas"
+    "https://www.theguardian.com/thefilter-us/2026/dec/06/best-gift-ideas-tweens-teens"
   ],
   [
-    "full",
-    19,
-    "https://www.theguardian.com/thefilter-us/2026/dec/07/best-sleep-holiday-gift-ideas"
+    "don",
+    18,
+    "https://www.nytimes.com/2026/12/08/opinion/howard-lutnick-ai-race.html"
+  ],
+  [
+    "released",
+    18,
+    "https://www.washingtonpost.com/immigration/2026/12/07/da-launch-independent-investigation-ice-shooting-san-antonio/"
+  ],
+  [
+    "gift",
+    18,
+    "https://www.theguardian.com/thefilter-us/2026/dec/06/best-gift-ideas-tweens-teens"
+  ],
+  [
+    "center",
+    17,
+    "https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html"
+  ],
+  [
+    "power",
+    17,
+    "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html"
   ],
   [
     "war",
-    18,
-    "https://www.washingtonpost.com/obituaries/2026/12/07/one-last-navajo-code-talkers-has-died-thomas-begay-was-101/"
-  ],
-  [
-    "music",
-    18,
-    "https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026"
-  ],
-  [
-    "democrats",
-    18,
-    "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities"
-  ],
-  [
-    "political",
     17,
-    "https://www.nytimes.com/2026/12/07/us/politics/trump-fund-raising-secret-donors.html"
+    "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html"
   ],
   [
-    "death",
+    "case",
     17,
-    "https://www.nytimes.com/2026/12/07/health/diane-rehm-npr-medically-assisted-death.html"
+    "https://www.washingtonpost.com/politics/2026/12/07/supreme-court-wrestles-with-parents-right-challenge-law-involving-runaway-trans-minors/"
   ],
   [
-    "hours",
-    17,
-    "https://www.theguardian.com/thefilter-us/2026/dec/07/best-sleep-holiday-gift-ideas"
+    "huang",
+    16,
+    "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html"
   ],
   [
-    "black",
-    17,
-    "https://www.theguardian.com/science/2026/dec/07/nasa-first-images-nancy-grace-roman-telescope"
+    "chinese",
+    16,
+    "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
   ],
   [
-    "young",
-    17,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/07/gen-z-walking-trend"
-  ],
-  [
-    "tiktok",
-    17,
-    "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services"
+    "eisenkot",
+    16,
+    "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html"
   ],
   [
     "american",
     16,
-    "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html"
+    "https://www.nytimes.com/2026/12/08/technology/ai-farming.html"
   ],
   [
-    "america",
+    "announced",
     16,
-    "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html"
+    "https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html"
   ],
   [
-    "schumer",
+    "school",
     16,
-    "https://www.nytimes.com/2026/12/07/nyregion/chuck-schumer-policies.html"
+    "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb"
   ],
   [
-    "attack",
-    16,
-    "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e"
-  ],
-  [
-    "something",
-    16,
-    "https://www.theguardian.com/artanddesign/2026/dec/07/black-brilliance-exhibition-new-york"
-  ],
-  [
-    "game",
-    16,
-    "https://www.theguardian.com/sport/2026/dec/07/donald-trump-new-york-knicks-championship-ring-james-dolan"
-  ],
-  [
-    "media",
+    "term",
     15,
-    "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html"
+    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
   ],
   [
-    "money",
+    "congress",
     15,
-    "https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html"
-  ],
-  [
-    "album",
-    15,
-    "https://www.nytimes.com/2026/12/07/arts/music/gram-parsons-lost-album-daughter-polly.html"
-  ],
-  [
-    "latest",
-    15,
-    "https://www.wsj.com/articles/the-next-hostages-to-be-freed-women-whose-hamas-warnings-were-ignored-f17682a0"
-  ],
-  [
-    "ring",
-    15,
-    "https://www.theguardian.com/thefilter-us/2026/dec/07/best-sleep-holiday-gift-ideas"
-  ],
-  [
-    "far",
-    15,
-    "https://www.theguardian.com/science/2026/dec/07/nasa-first-images-nancy-grace-roman-telescope"
-  ],
-  [
-    "owner",
-    15,
-    "https://www.theguardian.com/thefilter-us/2026/nov/14/best-holiday-gifts-ideas-guide"
+    "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
   ],
   [
     "season",
     15,
-    "https://www.theguardian.com/film/2026/dec/07/christopher-nolans-the-odyssey-awards-season-nominations-golden-globes-surge"
+    "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus"
   ],
   [
-    "settlement",
+    "book",
     15,
-    "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money"
+    "https://www.theguardian.com/commentisfree/2026/dec/08/germany-afd-nazi-past-far-right-party-europe"
   ],
   [
-    "chinese",
+    "supreme",
     14,
-    "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html"
+    "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html"
   ],
   [
-    "team",
+    "german",
     14,
-    "https://www.nytimes.com/2026/12/07/us/politics/trump-fund-raising-secret-donors.html"
+    "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html"
   ],
   [
-    "died",
+    "israel",
     14,
-    "https://www.nytimes.com/2026/12/07/arts/music/gram-parsons-lost-album-daughter-polly.html"
+    "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html"
   ],
   [
-    "law",
+    "air",
     14,
-    "https://www.washingtonpost.com/politics/2026/12/07/supreme-court-wrestles-with-parents-right-challenge-law-involving-runaway-trans-minors/"
-  ],
-  [
-    "subway",
-    14,
-    "https://www.washingtonpost.com/nation/2026/12/07/17-year-old-indicted-murder-charge-new-york-beating-death-chinese-chef/"
+    "https://www.washingtonpost.com/health/2026/12/07/air-pollution-data-centers-power-use-linked-premature-deaths/"
   ],
   [
     "health",
@@ -256,123 +221,158 @@
     "https://www.washingtonpost.com/health/2026/12/07/air-pollution-data-centers-power-use-linked-premature-deaths/"
   ],
   [
-    "start",
+    "family",
     14,
+    "https://www.theguardian.com/tv-and-radio/2026/dec/08/pride-and-prejudice-just-got-given-a-new-ending-and-it-changes-everything"
+  ],
+  [
+    "ocasio",
+    14,
+    "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates"
+  ],
+  [
+    "cortez",
+    14,
+    "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates"
+  ],
+  [
+    "night",
+    14,
+    "https://www.theguardian.com/culture/2026/dec/08/jon-stewart-jensen-huang-nvidia-trump"
+  ],
+  [
+    "film",
+    14,
+    "https://www.theguardian.com/film/2026/dec/08/reagan-fierce-furious-archbishop-desmond-tutu-apartheid-south-africa"
+  ],
+  [
+    "troops",
+    13,
+    "https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html"
+  ],
+  [
+    "food",
+    13,
+    "https://www.washingtonpost.com/nation/2026/12/07/famed-la-soul-food-chain-roscoes-house-chicken-n-waffles-abruptly-closes/"
+  ],
+  [
+    "early",
+    13,
     "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
   ],
   [
-    "don",
-    14,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/07/the-one-change-that-worked-row-night"
+    "start",
+    13,
+    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
   ],
   [
-    "leader",
-    14,
-    "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities"
+    "because",
+    13,
+    "https://www.theguardian.com/wellness/2026/dec/08/pickleball-ruined-my-marriage"
   ],
   [
-    "support",
-    14,
-    "https://www.theguardian.com/commentisfree/2026/dec/07/un-uae-uk-lana-nusseibeh"
+    "funding",
+    13,
+    "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
   ],
   [
-    "football",
-    14,
-    "https://www.theguardian.com/football/2026/dec/07/manchester-city-findings-weak-point-football-regulator-powers"
-  ],
-  [
-    "again",
-    14,
-    "https://www.theguardian.com/sport/2026/dec/07/red-bull-car-max-verstappen-slams-formula-one-engine-formula-f1"
-  ],
-  [
-    "players",
-    14,
-    "https://www.theguardian.com/football/2026/dec/07/usmnt-roster-jamaica-friendly-steve-cherundolo"
+    "children",
+    13,
+    "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb"
   ],
   [
     "london",
-    14,
-    "https://www.theguardian.com/world/2026/dec/08/ukraine-war-briefing-zelenskyy-claims-russia-now-at-its-weakest-on-battlefield-in-years"
+    13,
+    "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus"
+  ],
+  [
+    "full",
+    13,
+    "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus"
+  ],
+  [
+    "hours",
+    13,
+    "https://www.theguardian.com/thefilter-us/2026/dec/07/best-sleep-holiday-gift-ideas"
+  ],
+  [
+    "dark",
+    13,
+    "https://www.theguardian.com/culture/2026/dec/08/frank-miller-comic-books-daredevil-batman-sin-city-dies"
+  ],
+  [
+    "black",
+    13,
+    "https://www.theguardian.com/education/2026/dec/08/black-new-orleans-public-school-students-likely-face-closures"
+  ],
+  [
+    "inside",
+    12,
+    "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html"
+  ],
+  [
+    "democratic",
+    12,
+    "https://www.washingtonpost.com/nation/2026/12/08/texas-new-democratic-attorney-general-names-first-latina-key-job/"
+  ],
+  [
+    "already",
+    12,
+    "https://www.wsj.com/articles/italy-supports-saudi-arabia-joining-gcap-fighter-jet-program-pm-meloni-says-bbd9cec1"
+  ],
+  [
+    "point",
+    12,
+    "https://www.theguardian.com/commentisfree/2026/dec/08/meghan-duchess-of-sussex-loathing-uk-care"
   ],
   [
     "jensen",
-    13,
-    "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html"
+    12,
+    "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
   ],
   [
-    "social",
-    13,
-    "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html"
+    "west",
+    12,
+    "https://www.theguardian.com/world/2026/dec/08/herd-nine-european-bison-freed-swamp-rescue-mission-poland"
   ],
   [
-    "washington",
-    13,
-    "https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html"
+    "miller",
+    12,
+    "https://www.theguardian.com/culture/2026/dec/08/frank-miller-comic-books-daredevil-batman-sin-city-dies"
   ],
   [
-    "murder",
-    13,
-    "https://www.nytimes.com/2026/12/07/us/t-cullen-davis-dead.html"
-  ],
-  [
-    "beating",
-    13,
-    "https://www.washingtonpost.com/nation/2026/12/07/17-year-old-indicted-murder-charge-new-york-beating-death-chinese-chef/"
-  ],
-  [
-    "chef",
-    13,
-    "https://www.washingtonpost.com/nation/2026/12/07/17-year-old-indicted-murder-charge-new-york-beating-death-chinese-chef/"
-  ],
-  [
-    "air",
-    13,
-    "https://www.washingtonpost.com/health/2026/12/07/air-pollution-data-centers-power-use-linked-premature-deaths/"
-  ],
-  [
-    "doing",
-    13,
-    "https://www.wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de"
-  ],
-  [
-    "telescope",
-    13,
-    "https://www.theguardian.com/science/2026/dec/07/nasa-first-images-nancy-grace-roman-telescope"
-  ],
-  [
-    "space",
-    13,
-    "https://www.theguardian.com/science/2026/dec/07/nasa-first-images-nancy-grace-roman-telescope"
+    "music",
+    12,
+    "https://www.theguardian.com/music/gallery/2026/dec/08/david-bowie-and-the-musicians-that-made-him-in-pictures"
   ],
   [
     "kids",
-    13,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/07/gen-z-walking-trend"
+    12,
+    "https://www.theguardian.com/games/2026/nov/29/over-40s-gamers-struggling-to-enjoy-gta-vi-world-of-crime"
   ],
   [
-    "together",
-    13,
-    "https://www.theguardian.com/music/2026/dec/07/kevin-godley-tribute-10cc-duran-duran"
+    "kennedy",
+    11,
+    "https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html"
   ],
   [
-    "zelenskyy",
-    13,
-    "https://www.theguardian.com/commentisfree/2026/dec/07/zelenskyy-russia-hates-uk-ukraine"
+    "everything",
+    11,
+    "https://www.nytimes.com/2026/12/07/magazine/amanda-seyfried-elizabeth-holmes-interview.html"
   ],
   [
-    "russia",
-    13,
-    "https://www.theguardian.com/commentisfree/2026/dec/07/zelenskyy-russia-hates-uk-ukraine"
+    "arizona",
+    11,
+    "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html"
   ],
   [
-    "star",
-    13,
-    "https://www.theguardian.com/sport/2026/dec/07/emmanuel-clase-luis-ortiz-sports-gambling-rigged-pitches"
+    "decades",
+    11,
+    "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html"
   ],
   [
-    "knicks",
-    13,
-    "https://www.theguardian.com/sport/2026/dec/07/donald-trump-new-york-knicks-championship-ring-james-dolan"
+    "netanyahu",
+    11,
+    "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html"
   ]
 ];
