@@ -2,288 +2,283 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "trump",
-    55,
-    "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html"
-  ],
-  [
-    "don",
-    41,
-    "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html"
-  ],
-  [
-    "game",
-    38,
-    "https://www.theguardian.com/us-news/2026/dec/11/new-york-subway-attack-jacky-jie-cai-liang"
-  ],
-  [
-    "american",
-    32,
-    "https://www.nytimes.com/2026/12/11/us/american-bar-association-accreditation-trump-administration.html"
-  ],
-  [
-    "democrats",
-    30,
-    "https://www.nytimes.com/2026/12/11/us/politics/senate-democrats-300-million-tiktok.html"
-  ],
-  [
-    "gifts",
-    30,
-    "https://www.theguardian.com/thefilter-us/2026/dec/10/holiday-gift-ideas-under-100"
-  ],
-  [
-    "government",
-    28,
-    "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html"
-  ],
-  [
-    "died",
-    28,
-    "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html"
-  ],
-  [
-    "holiday",
-    28,
-    "https://www.washingtonpost.com/business/interactive/2026/12/11/see-how-much-more-holiday-travel-could-cost-you-this-year/"
-  ],
-  [
-    "york",
-    27,
-    "https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html"
-  ],
-  [
-    "president",
-    26,
-    "https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html"
+    56,
+    "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html"
   ],
   [
     "senate",
-    26,
-    "https://www.nytimes.com/2026/12/11/us/politics/senate-democrats-300-million-tiktok.html"
+    42,
+    "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
   ],
   [
-    "christmas",
-    25,
-    "https://www.theguardian.com/film/2026/dec/11/james-caan-was-truly-frightening-tommy-lee-jones-sends-me-18lb-of-pecans-at-christmas-james-gray-and-adam-driver-compare-notes-on-brothers-bunuel-and-combustible-stars"
+    "government",
+    40,
+    "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
   ],
   [
-    "country",
-    24,
-    "https://www.washingtonpost.com/politics/2026/12/09/supreme-court-hear-arguments-trumps-third-country-deportations/"
-  ],
-  [
-    "gift",
-    23,
-    "https://www.theguardian.com/thefilter-us/2026/dec/10/holiday-gift-ideas-under-100"
-  ],
-  [
-    "mclean",
-    22,
-    "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html"
-  ],
-  [
-    "bill",
-    22,
-    "https://www.washingtonpost.com/business/2026/12/10/senate-moves-avoid-government-shutdown/"
-  ],
-  [
-    "film",
-    22,
-    "https://www.theguardian.com/film/2026/dec/11/james-caan-was-truly-frightening-tommy-lee-jones-sends-me-18lb-of-pecans-at-christmas-james-gray-and-adam-driver-compare-notes-on-brothers-bunuel-and-combustible-stars"
+    "gifts",
+    36,
+    "https://www.theguardian.com/thefilter-us/2026/dec/11/best-gifts-for-dads"
   ],
   [
     "court",
-    21,
-    "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html"
+    35,
+    "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html"
   ],
   [
-    "israel",
-    20,
-    "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html"
+    "milwaukee",
+    34,
+    "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html"
   ],
   [
-    "security",
-    20,
-    "https://www.theguardian.com/us-news/2026/dec/11/john-bolton-prison-iran-threat"
+    "died",
+    34,
+    "https://www.washingtonpost.com/health/2026/12/11/cdc-raises-measles-death-toll-17-resolving-contentious-debate-over-data/"
   ],
   [
-    "star",
-    20,
-    "https://www.theguardian.com/us-news/2026/dec/10/zaire-wade-attempted-murder-animal-cruelty-charge"
+    "center",
+    32,
+    "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html"
   ],
   [
-    "death",
-    19,
-    "https://www.washingtonpost.com/nation/2026/12/10/how-journalist-prepared-witness-military-execution-by-firing-squad/"
+    "killed",
+    31,
+    "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html"
   ],
   [
-    "minister",
-    18,
-    "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html"
+    "york",
+    30,
+    "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html"
   ],
   [
-    "pie",
-    18,
-    "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html"
+    "islamic",
+    29,
+    "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html"
   ],
   [
-    "because",
-    18,
-    "https://www.theguardian.com/games/2026/dec/11/bioshock-the-simpsons-and-lady-gaga-the-biggest-trailers-and-announcements-from-the-game-awards-2026"
+    "gift",
+    29,
+    "https://www.theguardian.com/thefilter-us/2026/dec/11/best-gifts-for-dads"
   ],
   [
-    "administration",
-    17,
-    "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html"
+    "president",
+    28,
+    "https://www.washingtonpost.com/business/2026/12/10/senate-moves-avoid-government-shutdown/"
   ],
   [
-    "prime",
-    17,
-    "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html"
+    "christmas",
+    28,
+    "https://www.theguardian.com/uk-news/2026/dec/12/charles-king-of-kitsch-touts-copies-of-his-art"
   ],
   [
-    "awards",
-    17,
-    "https://www.theguardian.com/games/2026/dec/11/bioshock-the-simpsons-and-lady-gaga-the-biggest-trailers-and-announcements-from-the-game-awards-2026"
-  ],
-  [
-    "eisenkot",
-    16,
-    "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html"
-  ],
-  [
-    "netanyahu",
-    16,
-    "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html"
-  ],
-  [
-    "history",
-    16,
-    "https://www.washingtonpost.com/nation/interactive/2026/12/11/how-long-did-people-really-live-middle-ages-test-your-knowledge/"
-  ],
-  [
-    "family",
-    16,
-    "https://www.theguardian.com/us-news/2026/dec/11/new-york-subway-attack-jacky-jie-cai-liang"
-  ],
-  [
-    "late",
-    16,
-    "https://www.theguardian.com/us-news/2026/dec/11/supreme-court-assault-rifles-american-gun-book"
-  ],
-  [
-    "leaders",
-    15,
-    "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html"
-  ],
-  [
-    "love",
-    15,
-    "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html"
-  ],
-  [
-    "everything",
-    15,
-    "https://www.nytimes.com/2026/12/07/magazine/amanda-seyfried-elizabeth-holmes-interview.html"
-  ],
-  [
-    "law",
-    15,
-    "https://www.nytimes.com/2026/12/11/us/american-bar-association-accreditation-trump-administration.html"
+    "democrats",
+    27,
+    "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
   ],
   [
     "attack",
-    15,
-    "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html"
+    26,
+    "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html"
   ],
   [
-    "singer",
-    15,
-    "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html"
+    "shooting",
+    26,
+    "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html"
   ],
   [
-    "start",
-    15,
-    "https://www.washingtonpost.com/education/2026/12/10/trump-administration-seeks-bar-children-some-immigrants-head-start-programs/"
+    "holiday",
+    26,
+    "https://www.washingtonpost.com/business/interactive/2026/12/11/see-how-much-more-holiday-travel-could-cost-you-this-year/"
   ],
   [
-    "early",
-    15,
-    "https://www.washingtonpost.com/education/2026/12/10/trump-administration-seeks-bar-children-some-immigrants-head-start-programs/"
+    "bill",
+    25,
+    "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
   ],
   [
-    "hours",
-    15,
-    "https://www.washingtonpost.com/investigations/2026/12/10/one-ambulance-nine-calls-12-hours/"
+    "don",
+    25,
+    "https://www.washingtonpost.com/obituaries/2026/12/10/don-mclean-american-pie-singer-songwriter-dies-81/"
   ],
   [
-    "season",
-    15,
-    "https://www.washingtonpost.com/business/2026/12/10/consumer-prices-ease-slightly-offering-little-relief-consumers/"
+    "shutdown",
+    23,
+    "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
+  ],
+  [
+    "family",
+    23,
+    "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-family-court.html"
   ],
   [
     "congress",
-    15,
-    "https://www.washingtonpost.com/nation/2026/12/10/what-looming-hemp-restrictions-would-mean-thc-drinks-gummies/"
+    19,
+    "https://www.nytimes.com/2026/12/11/us/politics/democrats-generational-change-committees.html"
   ],
   [
-    "political",
-    15,
-    "https://www.theguardian.com/us-news/2026/dec/11/new-york-subway-attack-jacky-jie-cai-liang"
+    "police",
+    19,
+    "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html"
+  ],
+  [
+    "american",
+    19,
+    "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html"
+  ],
+  [
+    "game",
+    19,
+    "https://www.theguardian.com/sport/2026/dec/12/javokhir-sindarov-magnus-carlsen-chess-match"
+  ],
+  [
+    "death",
+    18,
+    "https://www.washingtonpost.com/health/2026/12/11/cdc-raises-measles-death-toll-17-resolving-contentious-debate-over-data/"
+  ],
+  [
+    "season",
+    18,
+    "https://www.washingtonpost.com/business/2026/12/10/consumer-prices-ease-slightly-offering-little-relief-consumers/"
+  ],
+  [
+    "living",
+    18,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/12/salmon-lice-steak-offsetting-saving-abattoirs-new-vegan-tactics"
+  ],
+  [
+    "because",
+    17,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/12/salmon-lice-steak-offsetting-saving-abattoirs-new-vegan-tactics"
   ],
   [
     "sleep",
+    17,
+    "https://www.theguardian.com/thefilter-us/2026/dec/11/best-gifts-for-dads"
+  ],
+  [
+    "funding",
+    16,
+    "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
+  ],
+  [
+    "country",
+    16,
+    "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d"
+  ],
+  [
+    "los",
+    16,
+    "https://www.theguardian.com/us-news/2026/dec/11/robert-singleton-dies"
+  ],
+  [
+    "angeles",
+    16,
+    "https://www.theguardian.com/us-news/2026/dec/11/robert-singleton-dies"
+  ],
+  [
+    "guide",
+    16,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/11/secrets-to-living-long-healthy-life"
+  ],
+  [
+    "war",
     15,
-    "https://www.theguardian.com/music/2026/dec/10/i-refuse-to-feel-bad-about-my-obe-dj-carl-cox-on-his-scaffolder-days-staying-punk-and-drag-racing-at-250mph"
+    "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
   ],
   [
-    "west",
-    14,
-    "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html"
+    "supreme",
+    15,
+    "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html"
   ],
   [
-    "school",
-    14,
-    "https://www.nytimes.com/2026/12/10/us/politics/09pol-louisiana-house-runoffs.html"
+    "israel",
+    15,
+    "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html"
   ],
   [
-    "car",
+    "minister",
+    15,
+    "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html"
+  ],
+  [
+    "late",
+    15,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/12/blind-date-andrew-jennie"
+  ],
+  [
+    "star",
+    15,
+    "https://www.theguardian.com/sport/2026/dec/11/lewis-hamilton-collision-course-elon-musk"
+  ],
+  [
+    "liang",
     14,
-    "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html"
+    "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-family-court.html"
   ],
   [
     "california",
     14,
-    "https://www.washingtonpost.com/nation/2026/12/10/google-renames-california-landmarks-after-john-wayne-its-maps/"
+    "https://www.washingtonpost.com/nation/2026/12/11/mapmaker-went-missing-century-ago-officials-say-they-found-him/"
   ],
   [
-    "war",
+    "states",
     14,
-    "https://www.washingtonpost.com/business/2026/12/10/heating-oil-costs-have-gone-up-more-than-50-making-an-expensive-winter/"
+    "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/"
   ],
   [
-    "hollywood",
+    "gaza",
     14,
-    "https://www.wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de"
+    "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
   ],
   [
-    "final",
+    "film",
+    14,
+    "https://www.theguardian.com/film/2026/dec/11/new-rival-audrey-hepburn-films-dinner-with-audrey-golightly"
+  ],
+  [
+    "targeted",
     13,
-    "https://www.nytimes.com/2026/12/10/us/politics/09pol-louisiana-house-runoffs.html"
+    "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html"
   ],
   [
-    "workers",
+    "prime",
     13,
-    "https://www.washingtonpost.com/immigration/2026/12/10/federal-appeals-court-hears-challenge-firing-immigration-judges/"
+    "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html"
   ],
   [
-    "children",
+    "mayor",
+    13,
+    "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html"
+  ],
+  [
+    "case",
+    13,
+    "https://www.washingtonpost.com/politics/2026/12/11/supreme-court-hear-case-trumps-us-attorney-picks/"
+  ],
+  [
+    "history",
+    13,
+    "https://www.washingtonpost.com/nation/interactive/2026/12/11/how-long-did-people-really-live-middle-ages-test-your-knowledge/"
+  ],
+  [
+    "music",
+    13,
+    "https://www.washingtonpost.com/obituaries/2026/12/10/don-mclean-american-pie-singer-songwriter-dies-81/"
+  ],
+  [
+    "early",
     13,
     "https://www.washingtonpost.com/education/2026/12/10/trump-administration-seeks-bar-children-some-immigrants-head-start-programs/"
   ],
   [
-    "night",
+    "health",
     13,
-    "https://www.washingtonpost.com/business/2026/12/10/senate-moves-avoid-government-shutdown/"
+    "https://www.washingtonpost.com/health/2026/12/10/heart-health-guidelines-put-new-focus-sex-specific-risk-factors/"
+  ],
+  [
+    "expected",
+    13,
+    "https://www.washingtonpost.com/nation/2026/12/10/ny-judge-denies-mangiones-request-halt-state-murder-trial/"
   ],
   [
     "least",
@@ -291,88 +286,93 @@
     "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/"
   ],
   [
-    "though",
+    "million",
     13,
-    "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863"
+    "https://www.wsj.com/articles/rwanda-backed-rebels-enter-congo-safe-haven-city-aid-hub-09fdccb8"
   ],
   [
-    "killing",
+    "everything",
     13,
-    "https://www.theguardian.com/us-news/2026/dec/11/new-york-subway-attack-jacky-jie-cai-liang"
+    "https://www.wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de"
   ],
   [
-    "living",
+    "avoid",
     13,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/11/secrets-to-living-long-healthy-life"
+    "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
   ],
   [
-    "guide",
+    "passed",
     13,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/11/secrets-to-living-long-healthy-life"
+    "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
   ],
   [
-    "today",
-    13,
-    "https://www.theguardian.com/film/2026/dec/11/james-caan-was-truly-frightening-tommy-lee-jones-sends-me-18lb-of-pecans-at-christmas-james-gray-and-adam-driver-compare-notes-on-brothers-bunuel-and-combustible-stars"
+    "mosque",
+    12,
+    "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html"
   ],
   [
     "record",
-    13,
-    "https://www.theguardian.com/world/2026/dec/11/guide-to-europe-far-right"
+    12,
+    "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html"
   ],
   [
-    "self",
-    13,
-    "https://www.theguardian.com/culture/2026/dec/11/jimmy-kimmel-trump-golf"
+    "deaths",
+    12,
+    "https://www.washingtonpost.com/health/2026/12/11/cdc-raises-measles-death-toll-17-resolving-contentious-debate-over-data/"
   ],
   [
-    "filter",
-    13,
-    "https://www.theguardian.com/thefilter-us/2026/dec/10/best-drinks-advent-calendars"
+    "fire",
+    12,
+    "https://www.washingtonpost.com/immigration/2026/12/10/federal-appeals-court-hears-challenge-firing-immigration-judges/"
+  ],
+  [
+    "industry",
+    12,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/12/salmon-lice-steak-offsetting-saving-abattoirs-new-vegan-tactics"
   ],
   [
     "something",
-    13,
-    "https://www.theguardian.com/thefilter-us/2026/dec/10/hard-to-buy-for-christmas-gift-ideas"
+    12,
+    "https://www.theguardian.com/commentisfree/2026/dec/12/victorians-black-grieving-loss-badge-strangers-kind"
   ],
   [
-    "oil",
+    "london",
     12,
-    "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html"
+    "https://www.theguardian.com/artanddesign/2026/dec/12/jp-morgan-pyramid-canary-wharf-london-norman-foster-partners"
   ],
   [
-    "leader",
+    "approved",
     12,
-    "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html"
+    "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
   ],
   [
-    "actor",
+    "hand",
     12,
-    "https://www.nytimes.com/2026/12/07/magazine/amanda-seyfried-elizabeth-holmes-interview.html"
+    "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
   ],
   [
-    "won",
-    12,
-    "https://www.nytimes.com/2026/12/10/us/politics/09pol-louisiana-house-runoffs.html"
+    "injured",
+    11,
+    "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html"
   ],
   [
-    "dies",
-    12,
-    "https://www.washingtonpost.com/obituaries/2026/12/10/don-mclean-american-pie-singer-songwriter-dies-81/"
+    "gunman",
+    11,
+    "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html"
   ],
   [
-    "song",
-    12,
-    "https://www.washingtonpost.com/obituaries/2026/12/10/don-mclean-american-pie-singer-songwriter-dies-81/"
+    "law",
+    11,
+    "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html"
   ],
   [
-    "heart",
-    12,
-    "https://www.washingtonpost.com/health/2026/12/10/heart-health-guidelines-put-new-focus-sex-specific-risk-factors/"
+    "political",
+    11,
+    "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html"
   ],
   [
-    "million",
-    12,
-    "https://www.wsj.com/articles/rwanda-backed-rebels-enter-congo-safe-haven-city-aid-hub-09fdccb8"
+    "rights",
+    11,
+    "https://www.nytimes.com/2026/12/11/us/politics/mississippi-redistricting-map-state-legislature-republicans.html"
   ]
 ];
