@@ -2,248 +2,228 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "trump",
-    72,
-    "https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html"
-  ],
-  [
-    "gifts",
-    51,
-    "https://www.theguardian.com/thefilter-us/2026/dec/12/fly-by-jing-mini-hot-pot-starter-deal"
+    62,
+    "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html"
   ],
   [
     "president",
-    39,
-    "https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html"
-  ],
-  [
-    "holiday",
-    33,
-    "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/"
+    46,
+    "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html"
   ],
   [
     "york",
-    28,
-    "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html"
+    38,
+    "https://www.nytimes.com/2026/12/13/us/ny-archbishop-ronald-hicks-cardinal.html"
   ],
   [
-    "christmas",
-    28,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/12/tim-dowling-christmas-shopping-what-will-i-buy-myself"
+    "gifts",
+    33,
+    "https://www.theguardian.com/thefilter-us/2026/dec/13/best-stocking-stuffers-small-gifts"
   ],
   [
-    "family",
+    "holiday",
     26,
-    "https://www.washingtonpost.com/nation/2026/12/12/fundraiser-jacky-liangs-family-surpasses-12m-breaking-2026-records/"
-  ],
-  [
-    "gift",
-    26,
-    "https://www.theguardian.com/thefilter-us/2026/dec/12/fly-by-jing-mini-hot-pot-starter-deal"
-  ],
-  [
-    "attack",
-    23,
-    "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html"
-  ],
-  [
-    "vance",
-    23,
-    "https://www.washingtonpost.com/politics/2026/12/12/vance-doubles-down-populist-agenda-republicans-try-chart-path-forward/"
-  ],
-  [
-    "leaders",
-    23,
     "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/"
-  ],
-  [
-    "died",
-    23,
-    "https://www.washingtonpost.com/obituaries/2026/12/12/prodding-inspiring-mary-lynne-mcgovern-believed-student-success/"
-  ],
-  [
-    "court",
-    23,
-    "https://www.washingtonpost.com/nation/2026/12/12/when-supreme-court-stopped-florida-recount-making-george-w-bush-president/"
-  ],
-  [
-    "don",
-    23,
-    "https://www.theguardian.com/culture/2026/dec/12/justin-timberlake-documentary-britney-spears"
   ],
   [
     "game",
-    23,
-    "https://www.theguardian.com/sport/2026/dec/12/celtics-spurs-nba-cup-final-victor-wembanyama-jayson-tatum"
+    26,
+    "https://www.theguardian.com/world/2026/dec/13/g20-summit-miami-florida-trump"
   ],
   [
-    "season",
+    "mayor",
+    25,
+    "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html"
+  ],
+  [
+    "gift",
+    25,
+    "https://www.theguardian.com/thefilter-us/2026/dec/13/best-stocking-stuffers-small-gifts"
+  ],
+  [
+    "nation",
+    24,
+    "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html"
+  ],
+  [
+    "mamdani",
     22,
-    "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/"
+    "https://www.theguardian.com/us-news/2026/dec/13/mamdani-milwaukee-mosque-shooting"
   ],
   [
-    "louisiana",
+    "family",
     21,
-    "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html"
+    "https://www.nytimes.com/2026/12/13/nyregion/schumer-gillibrand-children-jobs-nepotism.html"
   ],
   [
-    "liang",
+    "million",
+    21,
+    "https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html"
+  ],
+  [
+    "christmas",
+    21,
+    "https://www.theguardian.com/tv-and-radio/2026/dec/13/saturday-night-live-robert-de-niro-host-mick-jagger-cameo"
+  ],
+  [
+    "rep",
     20,
-    "https://www.nytimes.com/2026/12/12/nyregion/liang-jiecai-vigil-nyc.html"
+    "https://www.cbsnews.com/news/dan-crenshaw-texas-republican-face-the-nation-transcript-12-13-2026/"
   ],
   [
-    "government",
-    20,
-    "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html"
-  ],
-  [
-    "american",
+    "host",
     19,
-    "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html"
+    "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html"
   ],
   [
-    "jacky",
+    "meet",
     19,
-    "https://www.washingtonpost.com/nation/2026/12/12/fundraiser-jacky-liangs-family-surpasses-12m-breaking-2026-records/"
+    "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html"
   ],
   [
-    "killed",
+    "court",
     19,
-    "https://www.washingtonpost.com/nation/2026/12/11/milwaukee-police-respond-incident-near-islamic-center/"
+    "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html"
   ],
   [
-    "win",
+    "attack",
     19,
-    "https://www.theguardian.com/commentisfree/2026/dec/11/the-guardian-view-on-bbc-funding-ministers-let-a-leak-do-their-talking"
-  ],
-  [
-    "republicans",
-    18,
-    "https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html"
+    "https://www.washingtonpost.com/nation/2026/12/13/milwaukee-islamic-center-shooting-survivor-felt-excruciating-pain-after-being-shot/"
   ],
   [
     "war",
-    18,
+    19,
     "https://www.wsj.com/articles/trump-says-he-wants-to-clean-out-gaza-send-refugees-to-egypt-and-jordan-d90beccc"
   ],
   [
-    "because",
+    "night",
+    19,
+    "https://www.theguardian.com/us-news/2026/dec/13/rfk-jr-measles-response"
+  ],
+  [
+    "margaret",
+    19,
+    "https://www.cbsnews.com/news/neel-kashkari-minneapolis-fed-face-the-nation-transcript-12-13-2026/"
+  ],
+  [
+    "brennan",
+    19,
+    "https://www.cbsnews.com/news/neel-kashkari-minneapolis-fed-face-the-nation-transcript-12-13-2026/"
+  ],
+  [
+    "democrats",
     18,
-    "https://www.theguardian.com/culture/2026/dec/12/justin-timberlake-documentary-britney-spears"
+    "https://www.nytimes.com/2026/12/13/nyregion/schumer-gillibrand-children-jobs-nepotism.html"
   ],
   [
-    "senate",
+    "died",
     18,
-    "https://www.theguardian.com/us-news/2026/dec/12/pregnancy-white-house-congress-alexandria-ocasio-cortez"
+    "https://www.washingtonpost.com/obituaries/2026/12/12/prodding-inspiring-mary-lynne-mcgovern-believed-student-success/"
   ],
   [
-    "country",
-    17,
-    "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html"
+    "iran",
+    18,
+    "https://www.theguardian.com/books/2026/dec/13/can-we-afford-to-stop-growing"
   ],
   [
-    "subway",
+    "los",
     17,
-    "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html"
+    "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html"
+  ],
+  [
+    "china",
+    17,
+    "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html"
+  ],
+  [
+    "israeli",
+    17,
+    "https://www.washingtonpost.com/world/2026/12/12/ron-prosor-tapped-new-israeli-ambassador-us-by-gadi-eisenkot/"
+  ],
+  [
+    "secretary",
+    17,
+    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
+  ],
+  [
+    "sen",
+    17,
+    "https://www.cbsnews.com/news/tammy-duckworth-illinois-democrat-face-the-nation-transcript-12-13-2026/"
+  ],
+  [
+    "democratic",
+    16,
+    "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html"
   ],
   [
     "early",
-    17,
+    16,
     "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
   ],
   [
     "guide",
-    17,
-    "https://www.theguardian.com/thefilter-us/2026/dec/12/fly-by-jing-mini-hot-pot-starter-deal"
+    16,
+    "https://www.theguardian.com/thefilter-us/2026/dec/13/best-stocking-stuffers-small-gifts"
   ],
   [
-    "summit",
-    17,
-    "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits"
+    "government",
+    15,
+    "https://www.nytimes.com/2026/12/13/nyregion/schumer-gillibrand-children-jobs-nepotism.html"
   ],
   [
-    "ukraine",
-    17,
-    "https://www.theguardian.com/world/2026/dec/13/ukraine-war-briefing-putin-to-join-g20-via-video-call-trump-says-as-zelenskyy-slams-kyivs-absence"
+    "star",
+    15,
+    "https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html"
   ],
   [
-    "seat",
-    17,
-    "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304"
+    "dollar",
+    15,
+    "https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html"
   ],
   [
     "milwaukee",
-    16,
-    "https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html"
-  ],
-  [
-    "won",
-    16,
-    "https://www.nytimes.com/2026/12/12/opinion/losers-winners-politics-2026.html"
-  ],
-  [
-    "police",
-    16,
-    "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html"
-  ],
-  [
-    "democrats",
-    16,
-    "https://www.washingtonpost.com/politics/2026/12/12/vance-doubles-down-populist-agenda-republicans-try-chart-path-forward/"
+    15,
+    "https://www.washingtonpost.com/nation/2026/12/13/milwaukee-islamic-center-shooting-survivor-felt-excruciating-pain-after-being-shot/"
   ],
   [
     "death",
-    16,
+    15,
     "https://www.washingtonpost.com/nation/2026/12/12/13-year-old-accused-stomping-man-death-sparks-calls-harsher-penalties-children/"
   ],
   [
-    "cup",
-    16,
-    "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis"
-  ],
-  [
-    "district",
-    16,
-    "https://www.theguardian.com/us-news/2026/dec/12/boston-marathon-bomber-jurors"
-  ],
-  [
-    "political",
-    16,
-    "https://www.theguardian.com/australia-news/2026/dec/13/bondi-anniversary-terror-attack-changed-australian-politics-ntwnfb"
-  ],
-  [
-    "shooting",
+    "killed",
     15,
-    "https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html"
-  ],
-  [
-    "stop",
-    15,
-    "https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html"
+    "https://www.washingtonpost.com/nation/2026/12/11/milwaukee-police-respond-incident-near-islamic-center/"
   ],
   [
     "minister",
     15,
-    "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html"
+    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
   ],
   [
-    "late",
+    "course",
     15,
-    "https://www.theguardian.com/us-news/2026/dec/12/trans-state-lawmakers-take-office"
+    "https://www.theguardian.com/us-news/2026/dec/13/judge-blocks-trumps-dc-golf-course-renovation"
   ],
   [
-    "love",
+    "because",
     15,
-    "https://www.theguardian.com/thefilter-us/2026/dec/12/fly-by-jing-mini-hot-pot-starter-deal"
+    "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections"
   ],
   [
-    "congress",
+    "raman",
     14,
-    "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/"
+    "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html"
   ],
   [
-    "school",
+    "angeles",
     14,
-    "https://www.washingtonpost.com/obituaries/2026/12/12/prodding-inspiring-mary-lynne-mcgovern-believed-student-success/"
+    "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html"
+  ],
+  [
+    "police",
+    14,
+    "https://www.washingtonpost.com/nation/2026/12/13/milwaukee-islamic-center-shooting-survivor-felt-excruciating-pain-after-being-shot/"
   ],
   [
     "everything",
@@ -251,128 +231,148 @@
     "https://www.wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de"
   ],
   [
-    "start",
+    "american",
     14,
-    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
+    "https://www.theguardian.com/us-news/2026/dec/13/justice-for-jacky-jie-cai-liang-asian-hate"
   ],
   [
-    "sleep",
+    "americans",
     14,
-    "https://www.theguardian.com/fashion/ng-interactive/2026/dec/13/your-whole-body-finished-pain-free-while-you-sleep-inside-balis-anaesthesia-tattoo-tourism-boom"
+    "https://www.theguardian.com/us-news/2026/dec/13/justice-for-jacky-jie-cai-liang-asian-hate"
   ],
   [
-    "chef",
+    "political",
     14,
-    "https://www.theguardian.com/us-news/2026/dec/12/new-york-subway-crime-liang"
+    "https://www.theguardian.com/us-news/2026/dec/13/rfk-jr-measles-response"
   ],
   [
-    "bid",
+    "eisenkot",
     14,
-    "https://www.theguardian.com/us-news/2026/dec/12/trans-state-lawmakers-take-office"
+    "https://www.theguardian.com/world/2026/dec/13/israel-new-leadership-palestinians-hope-resignation"
   ],
   [
-    "night",
-    14,
-    "https://www.theguardian.com/thefilter-us/2026/dec/12/fly-by-jing-mini-hot-pot-starter-deal"
-  ],
-  [
-    "living",
-    14,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/13/the-moment-i-knew-i-proposed-an-ambitious-adventure-15-years-in-the-future-she-said-ok-as-long-as-we-sail-there"
-  ],
-  [
-    "music",
-    14,
-    "https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026"
-  ],
-  [
-    "rights",
+    "country",
     13,
-    "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html"
+    "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html"
   ],
   [
-    "security",
+    "lee",
     13,
-    "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html"
+    "https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html"
   ],
   [
-    "mosque",
+    "shooting",
     13,
-    "https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html"
+    "https://www.washingtonpost.com/nation/2026/12/13/milwaukee-islamic-center-shooting-survivor-felt-excruciating-pain-after-being-shot/"
   ],
   [
-    "center",
+    "duty",
     13,
-    "https://www.washingtonpost.com/nation/2026/12/12/day-after-deadly-attack-milwaukee-islamic-center-gathers-prayer/"
+    "https://www.washingtonpost.com/nation/2026/12/13/milwaukee-islamic-center-shooting-survivor-felt-excruciating-pain-after-being-shot/"
   ],
   [
-    "donald",
+    "california",
     13,
-    "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/"
+    "https://www.washingtonpost.com/nation/2026/12/11/mapmaker-went-missing-century-ago-officials-say-they-found-him/"
   ],
   [
-    "bill",
+    "latest",
     13,
-    "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/"
+    "https://www.wsj.com/articles/the-next-hostages-to-be-freed-women-whose-hamas-warnings-were-ignored-f17682a0"
   ],
   [
-    "record",
+    "rubio",
     13,
-    "https://www.washingtonpost.com/nation/2026/12/12/fundraiser-jacky-liangs-family-surpasses-12m-breaking-2026-records/"
+    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
   ],
   [
-    "gaza",
+    "little",
     13,
-    "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
+    "https://www.theguardian.com/thefilter-us/2026/dec/13/best-stocking-stuffers-small-gifts"
   ],
   [
-    "hours",
+    "senate",
     13,
-    "https://www.theguardian.com/fashion/ng-interactive/2026/dec/13/your-whole-body-finished-pain-free-while-you-sleep-inside-balis-anaesthesia-tattoo-tourism-boom"
+    "https://www.theguardian.com/us-news/2026/dec/13/nvidia-scandal-howard-lutnick"
   ],
   [
-    "baby",
+    "zohran",
     13,
-    "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed"
+    "https://www.theguardian.com/us-news/2026/dec/13/mamdani-milwaukee-mosque-shooting"
   ],
   [
-    "putin",
+    "don",
     13,
-    "https://www.theguardian.com/world/2026/dec/13/ukraine-war-briefing-putin-to-join-g20-via-video-call-trump-says-as-zelenskyy-slams-kyivs-absence"
+    "https://www.theguardian.com/us-news/2026/dec/12/new-york-city-santacon"
   ],
   [
-    "wall",
+    "interview",
     13,
-    "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes"
+    "https://www.foxnews.com/outkick-sports/nba-stars-nostril-dig-during-interview-leaves-social-media-confused-grossed-out"
+  ],
+  [
+    "presidential",
+    12,
+    "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html"
   ],
   [
     "republican",
     12,
-    "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html"
+    "https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html"
   ],
   [
-    "factory",
+    "chinese",
     12,
-    "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html"
+    "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html"
   ],
   [
-    "least",
+    "vance",
     12,
-    "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html"
+    "https://www.washingtonpost.com/politics/2026/12/12/vance-doubles-down-populist-agenda-republicans-try-chart-path-forward/"
   ],
   [
-    "name",
+    "season",
     12,
-    "https://www.washingtonpost.com/nation/2026/12/12/mosque-shooting-victim-was-his-first-day-volunteer-security-guard/"
+    "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/"
   ],
   [
-    "self",
+    "jacky",
     12,
-    "https://www.washingtonpost.com/health/2026/12/12/inside-self-driving-labs-racing-discover-new-materials/"
+    "https://www.washingtonpost.com/nation/2026/12/12/fundraiser-jacky-liangs-family-surpasses-12m-breaking-2026-records/"
   ],
   [
-    "california",
+    "led",
     12,
-    "https://www.washingtonpost.com/nation/2026/12/11/mapmaker-went-missing-century-ago-officials-say-they-found-him/"
+    "https://www.wsj.com/articles/suspected-sabotage-of-deep-sea-cable-triggers-first-nato-led-response-337119ba"
+  ],
+  [
+    "nvidia",
+    12,
+    "https://www.theguardian.com/us-news/2026/dec/13/nvidia-scandal-howard-lutnick"
+  ],
+  [
+    "music",
+    12,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/13/youtube-star-trisha-paytas-looks-back-i-was-the-perfect-test-subject-for-a-terrible-kind-of-mutant-fame"
+  ],
+  [
+    "park",
+    12,
+    "https://www.theguardian.com/australia-news/ng-interactive/2026/dec/13/bondi-beach-terror-attack-first-anniversary-horrifying-eight-minutes-changed-australia-forever-ntwnfb"
+  ],
+  [
+    "prime",
+    12,
+    "https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea"
+  ],
+  [
+    "duckworth",
+    12,
+    "https://www.cbsnews.com/news/tammy-duckworth-illinois-democrat-face-the-nation-transcript-12-13-2026/"
+  ],
+  [
+    "term",
+    11,
+    "https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html"
   ]
 ];
