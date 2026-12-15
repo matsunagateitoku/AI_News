@@ -2,338 +2,343 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "trump",
-    72,
-    "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html"
-  ],
-  [
-    "president",
-    42,
-    "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html"
+    70,
+    "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html"
   ],
   [
     "gifts",
-    31,
-    "https://www.theguardian.com/thefilter-us/2026/dec/13/best-stocking-stuffers-small-gifts"
+    53,
+    "https://www.theguardian.com/thefilter-us/2026/dec/15/away-carry-on-luggage-sale"
+  ],
+  [
+    "christmas",
+    47,
+    "https://www.theguardian.com/music/2026/dec/15/mariah-carey-all-i-want-for-christmas-is-you-holiday-classic"
+  ],
+  [
+    "president",
+    39,
+    "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html"
   ],
   [
     "york",
-    27,
-    "https://www.washingtonpost.com/nation/2026/12/14/azealia-banks-show-canceled-after-racist-comments-about-chef-killed-new-york/"
+    35,
+    "https://www.nytimes.com/2026/12/15/nyregion/salt-tax-workaround.html"
+  ],
+  [
+    "court",
+    34,
+    "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html"
+  ],
+  [
+    "holiday",
+    29,
+    "https://www.nytimes.com/2026/12/11/movies/the-holiday-movie-watch-party.html"
+  ],
+  [
+    "leaders",
+    28,
+    "https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine"
   ],
   [
     "summit",
     26,
-    "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html"
-  ],
-  [
-    "china",
-    26,
-    "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html"
-  ],
-  [
-    "holiday",
-    26,
-    "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/"
-  ],
-  [
-    "christmas",
-    25,
-    "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien"
-  ],
-  [
-    "leaders",
-    24,
-    "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html"
-  ],
-  [
-    "gift",
-    24,
-    "https://www.theguardian.com/thefilter-us/2026/dec/13/best-stocking-stuffers-small-gifts"
-  ],
-  [
-    "film",
-    24,
-    "https://www.theguardian.com/film/2026/dec/14/best-movies-of-2026-in-the-us-no-5-two-prosecutors"
+    "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html"
   ],
   [
     "game",
     24,
-    "https://www.theguardian.com/sport/2026/dec/14/los-angeles-rams-nfl"
+    "https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future"
   ],
   [
-    "start",
+    "film",
     23,
-    "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html"
+    "https://www.nytimes.com/2026/12/08/style/the-holiday-nancy-meyers-christmas.html"
   ],
   [
-    "police",
+    "death",
     23,
-    "https://www.washingtonpost.com/nation/2026/12/13/milwaukee-islamic-center-shooting-survivor-felt-excruciating-pain-after-being-shot/"
-  ],
-  [
-    "killed",
-    22,
-    "https://www.nytimes.com/2026/12/13/us/milwaukee-mosque-shooting-vigil.html"
+    "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html"
   ],
   [
     "family",
+    23,
+    "https://www.washingtonpost.com/nation/2026/12/14/naizaya-gaddist-teen-accused-liang-subway-death-case-faces-adult-court/"
+  ],
+  [
+    "judge",
     22,
-    "https://www.washingtonpost.com/nation/2026/12/13/mother-braces-ai-doomsday-can-she-prepare-her-kids/"
-  ],
-  [
-    "israel",
-    21,
-    "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html"
-  ],
-  [
-    "million",
-    20,
-    "https://www.wsj.com/articles/rwanda-backed-rebels-enter-congo-safe-haven-city-aid-hub-09fdccb8"
-  ],
-  [
-    "democrats",
-    19,
-    "https://www.washingtonpost.com/politics/2026/12/12/vance-doubles-down-populist-agenda-republicans-try-chart-path-forward/"
-  ],
-  [
-    "season",
-    19,
-    "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/"
-  ],
-  [
-    "secretary",
-    19,
-    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
-  ],
-  [
-    "died",
-    19,
-    "https://www.theguardian.com/us-news/2026/dec/13/justice-for-jacky-jie-cai-liang-asian-hate"
-  ],
-  [
-    "los",
-    19,
-    "https://www.theguardian.com/games/2026/dec/11/bioshock-the-simpsons-and-lady-gaga-the-biggest-trailers-and-announcements-from-the-game-awards-2026"
-  ],
-  [
-    "latest",
-    18,
-    "https://www.wsj.com/articles/the-next-hostages-to-be-freed-women-whose-hamas-warnings-were-ignored-f17682a0"
-  ],
-  [
-    "sleep",
-    18,
-    "https://www.theguardian.com/thefilter-us/2026/dec/13/best-stocking-stuffers-small-gifts"
-  ],
-  [
-    "young",
-    17,
-    "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html"
-  ],
-  [
-    "attack",
-    17,
-    "https://www.nytimes.com/2026/12/13/us/milwaukee-mosque-shooting-vigil.html"
+    "https://www.washingtonpost.com/nation/2026/12/14/naizaya-gaddist-teen-accused-liang-subway-death-case-faces-adult-court/"
   ],
   [
     "war",
-    17,
+    22,
     "https://www.wsj.com/articles/trump-says-he-wants-to-clean-out-gaza-send-refugees-to-egypt-and-jordan-d90beccc"
   ],
   [
-    "team",
-    17,
-    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
+    "gift",
+    22,
+    "https://www.theguardian.com/thefilter-us/2026/dec/14/worth-it-rice-cooker-deals-kitchenaid-zojirushi-dec-2026"
   ],
   [
-    "court",
-    16,
-    "https://www.washingtonpost.com/politics/2026/12/14/supreme-court-declines-challenge-ten-commandments-classrooms/"
+    "video",
+    21,
+    "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html"
   ],
   [
-    "everything",
-    16,
-    "https://www.wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de"
-  ],
-  [
-    "guide",
-    16,
-    "https://www.theguardian.com/thefilter-us/2026/dec/13/best-stocking-stuffers-small-gifts"
-  ],
-  [
-    "political",
-    15,
-    "https://www.nytimes.com/2026/12/13/us/milwaukee-mosque-shooting-vigil.html"
+    "liang",
+    21,
+    "https://www.washingtonpost.com/nation/2026/12/14/naizaya-gaddist-teen-accused-liang-subway-death-case-faces-adult-court/"
   ],
   [
     "love",
-    15,
-    "https://www.nytimes.com/2026/12/14/magazine/horror-possession-young-women.html"
+    21,
+    "https://www.theguardian.com/thefilter-us/2026/dec/15/away-carry-on-luggage-sale"
   ],
   [
-    "government",
-    15,
-    "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/"
+    "sleep",
+    21,
+    "https://www.theguardian.com/thefilter-us/2026/dec/14/worth-it-rice-cooker-deals-kitchenaid-zojirushi-dec-2026"
   ],
   [
-    "gaza",
+    "james",
+    21,
+    "https://www.theguardian.com/sport/2026/dec/14/indiana-fever-fire-stephanie-white-after-tumultuous-season"
+  ],
+  [
+    "jacky",
+    20,
+    "https://www.washingtonpost.com/nation/2026/12/14/naizaya-gaddist-teen-accused-liang-subway-death-case-faces-adult-court/"
+  ],
+  [
+    "police",
+    18,
+    "https://www.washingtonpost.com/education/2026/12/15/they-can-finally-separate-their-student-debt-forgiveness-is-another-matter/"
+  ],
+  [
+    "night",
+    18,
+    "https://www.theguardian.com/news/2026/dec/15/summer-at-grief-camp-could-140-bereaved-kids-help-me-to-finally-process-my-fathers-death"
+  ],
+  [
+    "international",
+    17,
+    "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html"
+  ],
+  [
+    "party",
+    17,
+    "https://www.washingtonpost.com/religion/2026/12/10/josh-hawley-wants-americans-pray-fast-what-is-he-asking-god/"
+  ],
+  [
+    "subway",
+    17,
+    "https://www.washingtonpost.com/nation/2026/12/14/naizaya-gaddist-teen-accused-liang-subway-death-case-faces-adult-court/"
+  ],
+  [
+    "parents",
+    17,
+    "https://www.washingtonpost.com/politics/2026/12/14/supreme-court-declines-challenge-ten-commandments-classrooms/"
+  ],
+  [
+    "start",
+    17,
+    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
+  ],
+  [
+    "political",
+    17,
+    "https://www.theguardian.com/commentisfree/2026/dec/15/elizabeth-warren-senate-banking-committee-nvidia"
+  ],
+  [
+    "american",
+    17,
+    "https://www.theguardian.com/film/2026/dec/15/real-women-house-swap-the-holiday-nancy-myers-jude-law-kate-winslet-cameron-diaz"
+  ],
+  [
+    "water",
+    17,
+    "https://www.theguardian.com/thefilter-us/2026/dec/14/worth-it-rice-cooker-deals-kitchenaid-zojirushi-dec-2026"
+  ],
+  [
+    "media",
+    16,
+    "https://www.nytimes.com/2026/12/15/briefing/media-matters.html"
+  ],
+  [
+    "season",
+    16,
+    "https://www.washingtonpost.com/weather/2026/12/15/this-year-winter-florida-wont-be-same/"
+  ],
+  [
+    "attack",
+    16,
+    "https://www.washingtonpost.com/business/2026/12/14/trump-drops-jamie-dimon-jpmorgan-lawsuit-over-post-jan-6-debanking/"
+  ],
+  [
+    "full",
+    16,
+    "https://www.theguardian.com/news/2026/dec/15/summer-at-grief-camp-could-140-bereaved-kids-help-me-to-finally-process-my-fathers-death"
+  ],
+  [
+    "filter",
+    16,
+    "https://www.theguardian.com/thefilter-us/2026/dec/15/away-carry-on-luggage-sale"
+  ],
+  [
+    "john",
+    16,
+    "https://www.theguardian.com/us-news/2026/dec/14/lawyers-charged-home-insurance-fraud-hurricane-ida"
+  ],
+  [
+    "airport",
     15,
-    "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
+    "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html"
+  ],
+  [
+    "planes",
+    15,
+    "https://www.washingtonpost.com/nation/2026/12/15/faa-probes-ground-collision-between-passenger-jets-new-york-airport/"
   ],
   [
     "early",
     15,
-    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
+    "https://www.washingtonpost.com/nation/2026/12/15/faa-probes-ground-collision-between-passenger-jets-new-york-airport/"
   ],
   [
-    "video",
+    "team",
     15,
-    "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
+    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
   ],
   [
-    "senate",
+    "ukraine",
     15,
-    "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates"
+    "https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine"
   ],
   [
-    "american",
+    "children",
+    15,
+    "https://www.theguardian.com/us-news/2026/dec/15/trump-administration-orr-unaccompanied-immigrant-children-custody"
+  ],
+  [
+    "israel",
     14,
-    "https://www.theguardian.com/us-news/2026/dec/13/justice-for-jacky-jie-cai-liang-asian-hate"
+    "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html"
   ],
   [
-    "death",
+    "putin",
     14,
-    "https://www.theguardian.com/us-news/2026/dec/13/justice-for-jacky-jie-cai-liang-asian-hate"
+    "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html"
   ],
   [
-    "officer",
+    "decades",
     14,
-    "https://www.theguardian.com/food/2026/dec/13/uncle-nearest-whiskey-alleged-fraud"
+    "https://www.nytimes.com/2026/12/08/style/the-holiday-nancy-meyers-christmas.html"
   ],
   [
-    "reiner",
+    "administration",
     14,
-    "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien"
+    "https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html"
   ],
   [
-    "parents",
+    "body",
     14,
-    "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien"
+    "https://www.washingtonpost.com/nation/2026/12/14/oklahoma-towns-police-force-quits-after-officer-used-taser-70-year-old/"
   ],
   [
-    "party",
+    "million",
     14,
-    "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien"
+    "https://www.wsj.com/articles/rwanda-backed-rebels-enter-congo-safe-haven-city-aid-hub-09fdccb8"
   ],
   [
-    "star",
+    "feel",
     14,
-    "https://www.theguardian.com/music/2026/dec/14/the-50-best-albums-of-2026-no-5-charli-xcx-music-fashion-film"
+    "https://www.theguardian.com/film/2026/dec/15/best-movies-of-2026-in-the-us-no-4-tender-loving-care"
   ],
   [
-    "mayor",
-    14,
-    "https://www.theguardian.com/world/2026/dec/14/corleone-sicily-fine-tourists-film-photos-mafia-graves"
-  ],
-  [
-    "expected",
+    "latest",
     13,
-    "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html"
+    "https://www.nytimes.com/2026/12/15/nyregion/salt-tax-workaround.html"
   ],
   [
-    "israeli",
+    "least",
     13,
-    "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html"
+    "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html"
   ],
   [
-    "minister",
+    "several",
     13,
-    "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html"
+    "https://www.washingtonpost.com/politics/interactive/2026/11/30/supreme-courts-biggest-cases-2026-2027-term/"
   ],
   [
-    "center",
+    "money",
     13,
-    "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html"
-  ],
-  [
-    "college",
-    13,
-    "https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html"
-  ],
-  [
-    "shooting",
-    13,
-    "https://www.washingtonpost.com/nation/2026/12/13/milwaukee-islamic-center-shooting-survivor-felt-excruciating-pain-after-being-shot/"
-  ],
-  [
-    "republicans",
-    13,
-    "https://www.washingtonpost.com/politics/2026/12/12/vance-doubles-down-populist-agenda-republicans-try-chart-path-forward/"
-  ],
-  [
-    "florida",
-    13,
-    "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
-  ],
-  [
-    "san",
-    13,
-    "https://www.theguardian.com/us-news/2026/dec/13/woman-killed-off-duty-border-patrol-officer-san-francisco"
-  ],
-  [
-    "series",
-    13,
-    "https://www.theguardian.com/media/2026/dec/14/kristen-welker-meet-the-press-interview"
-  ],
-  [
-    "together",
-    13,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/14/young-people-boom-board-games"
-  ],
-  [
-    "town",
-    13,
-    "https://www.theguardian.com/world/2026/dec/14/corleone-sicily-fine-tourists-film-photos-mafia-graves"
-  ],
-  [
-    "angeles",
-    13,
-    "https://www.theguardian.com/games/2026/dec/11/bioshock-the-simpsons-and-lady-gaga-the-biggest-trailers-and-announcements-from-the-game-awards-2026"
-  ],
-  [
-    "miami",
-    12,
-    "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html"
-  ],
-  [
-    "milwaukee",
-    12,
-    "https://www.nytimes.com/2026/12/13/us/milwaukee-mosque-shooting-vigil.html"
-  ],
-  [
-    "presidential",
-    12,
-    "https://www.nytimes.com/2026/12/14/opinion/aoc-presidential-campaign-candidates.html"
-  ],
-  [
-    "donald",
-    12,
-    "https://www.washingtonpost.com/business/2026/12/14/trump-drops-jamie-dimon-jpmorgan-lawsuit-over-post-jan-6-debanking/"
-  ],
-  [
-    "media",
-    12,
-    "https://www.washingtonpost.com/nation/2026/12/14/how-14-year-old-is-finding-ways-connect-without-social-media/"
-  ],
-  [
-    "duty",
-    12,
-    "https://www.washingtonpost.com/nation/2026/12/13/milwaukee-islamic-center-shooting-survivor-felt-excruciating-pain-after-being-shot/"
+    "https://www.washingtonpost.com/business/2026/12/14/jobless-benefit-offices-additional-states-go-dark/"
   ],
   [
     "congress",
+    13,
+    "https://www.washingtonpost.com/nation/2026/12/14/speaker-johnson-says-hes-weighing-impact-he-could-have-outside-congress/"
+  ],
+  [
+    "killed",
+    13,
+    "https://www.washingtonpost.com/nation/2026/12/14/azealia-banks-show-canceled-after-racist-comments-about-chef-killed-new-york/"
+  ],
+  [
+    "released",
+    13,
+    "https://www.wsj.com/articles/israel-hamas-four-hostages-release-gaza-3ffd66f6"
+  ],
+  [
+    "little",
+    13,
+    "https://www.theguardian.com/news/2026/dec/15/summer-at-grief-camp-could-140-bereaved-kids-help-me-to-finally-process-my-fathers-death"
+  ],
+  [
+    "fans",
+    13,
+    "https://www.theguardian.com/music/2026/dec/15/dionne-warwick-announces-retirement-from-performing"
+  ],
+  [
+    "case",
+    13,
+    "https://www.theguardian.com/football/2026/dec/15/usl-club-folding-business-model-oakland-roots"
+  ],
+  [
+    "release",
     12,
-    "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/"
+    "https://www.nytimes.com/2026/12/08/style/the-holiday-nancy-meyers-christmas.html"
+  ],
+  [
+    "law",
+    12,
+    "https://www.nytimes.com/2026/12/08/style/the-holiday-nancy-meyers-christmas.html"
+  ],
+  [
+    "california",
+    12,
+    "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html"
+  ],
+  [
+    "supreme",
+    12,
+    "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html"
+  ],
+  [
+    "already",
+    12,
+    "https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html"
+  ],
+  [
+    "course",
+    12,
+    "https://www.nytimes.com/2026/12/15/arts/television/late-night-seth-meyers-trump-g20.html"
+  ],
+  [
+    "town",
+    12,
+    "https://www.washingtonpost.com/nation/2026/12/14/oklahoma-towns-police-force-quits-after-officer-used-taser-70-year-old/"
   ],
   [
     "questions",
@@ -341,38 +346,33 @@
     "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863"
   ],
   [
-    "least",
+    "workers",
     12,
-    "https://www.wsj.com/articles/hamas-hostages-israel-gaza-41432124"
+    "https://www.wsj.com/articles/u-n-and-congolese-troops-struggle-to-halt-lightning-rebel-attack-705b481c"
   ],
   [
-    "putin",
+    "today",
     12,
-    "https://www.theguardian.com/commentisfree/2026/dec/14/destroying-earth-biggest-nuclear-powers-space-trump-putin-xi"
+    "https://www.theguardian.com/commentisfree/2026/dec/15/elizabeth-warren-senate-banking-committee-nvidia"
   ],
   [
-    "water",
+    "director",
     12,
-    "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers"
+    "https://www.theguardian.com/film/2026/dec/15/best-movies-of-2026-in-the-us-no-4-tender-loving-care"
   ],
   [
-    "morning",
+    "company",
     12,
-    "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates"
+    "https://www.theguardian.com/film/2026/dec/15/real-women-house-swap-the-holiday-nancy-myers-jude-law-kate-winslet-cameron-diaz"
   ],
   [
-    "stop",
+    "announced",
     12,
-    "https://www.theguardian.com/us-news/2026/dec/14/hellie-pingree-house-appropriations-trump-renovations"
+    "https://www.theguardian.com/music/2026/dec/15/dionne-warwick-announces-retirement-from-performing"
   ],
   [
-    "music",
+    "place",
     12,
-    "https://www.theguardian.com/music/2026/dec/14/the-50-best-albums-of-2026-no-5-charli-xcx-music-fashion-film"
-  ],
-  [
-    "earthquake",
-    12,
-    "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+    "https://www.theguardian.com/sport/2026/dec/15/troy-aikman-replacements-espn-monday-night-football"
   ]
 ];
