@@ -2,353 +2,298 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "trump",
-    86,
-    "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html"
+    78,
+    "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html"
   ],
   [
     "gifts",
-    45,
-    "https://www.theguardian.com/world/2026/dec/16/japan-bears-gifts-from-the-gods-hunting-eating-bear-meat-wild-game"
-  ],
-  [
-    "president",
-    39,
-    "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html"
-  ],
-  [
-    "christmas",
-    38,
-    "https://www.theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning"
+    55,
+    "https://www.theguardian.com/thefilter-us/2026/dec/16/best-travel-gift-ideas"
   ],
   [
     "court",
+    49,
+    "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html"
+  ],
+  [
+    "president",
     35,
-    "https://www.washingtonpost.com/politics/2026/12/15/supreme-court-declines-teenagers-request-upend-wash-rules-trans-athletes/"
-  ],
-  [
-    "war",
-    28,
-    "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html"
-  ],
-  [
-    "police",
-    27,
-    "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html"
-  ],
-  [
-    "holiday",
-    27,
-    "https://www.theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning"
-  ],
-  [
-    "death",
-    25,
-    "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html"
-  ],
-  [
-    "administration",
-    24,
-    "https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html"
-  ],
-  [
-    "york",
-    24,
-    "https://www.washingtonpost.com/nation/2026/12/15/faa-probes-ground-collision-between-passenger-jets-new-york-airport/"
-  ],
-  [
-    "agent",
-    23,
-    "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html"
-  ],
-  [
-    "california",
-    23,
-    "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html"
-  ],
-  [
-    "ukraine",
-    22,
-    "https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html"
-  ],
-  [
-    "case",
-    21,
-    "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html"
-  ],
-  [
-    "charges",
-    21,
-    "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html"
-  ],
-  [
-    "family",
-    21,
-    "https://www.washingtonpost.com/nation/2026/12/14/naizaya-gaddist-teen-accused-liang-subway-death-case-faces-adult-court/"
-  ],
-  [
-    "bill",
-    21,
-    "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran"
-  ],
-  [
-    "sleep",
-    21,
-    "https://www.theguardian.com/artanddesign/gallery/2026/dec/16/susan-kae-grant-haunting-images-from-sleep-laboratory-dreams-in-pictures"
-  ],
-  [
-    "food",
-    21,
-    "https://www.theguardian.com/thefilter-us/2026/dec/15/best-gifts-cat-lovers"
-  ],
-  [
-    "night",
-    20,
-    "https://www.nytimes.com/2026/12/15/nyregion/laguardia-crash-air-traffic-controllers-fired.html"
-  ],
-  [
-    "killed",
-    20,
-    "https://www.washingtonpost.com/nation/2026/12/15/men-involved-killing-florida-college-student-who-was-camping-will-not-face-charges/"
-  ],
-  [
-    "immigration",
-    20,
-    "https://www.washingtonpost.com/nation/2026/12/15/democratic-senate-report-alleges-improper-meddling-by-doj-immigration-courts/"
-  ],
-  [
-    "film",
-    19,
-    "https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html"
-  ],
-  [
-    "college",
-    19,
-    "https://www.washingtonpost.com/nation/2026/12/15/men-involved-killing-florida-college-student-who-was-camping-will-not-face-charges/"
-  ],
-  [
-    "sports",
-    19,
-    "https://www.theguardian.com/sport/2026/dec/15/us-house-passes-sweeping-overhaul-college-sports"
-  ],
-  [
-    "pretti",
-    18,
-    "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html"
-  ],
-  [
-    "charged",
-    18,
-    "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html"
+    "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html"
   ],
   [
     "gift",
-    18,
+    31,
+    "https://www.theguardian.com/thefilter-us/2026/dec/16/best-travel-gift-ideas"
+  ],
+  [
+    "christmas",
+    29,
     "https://www.theguardian.com/thefilter-us/2026/dec/15/best-holiday-hosting-essentials"
   ],
   [
-    "democrats",
-    17,
-    "https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-promenade-vote.html"
+    "supreme",
+    28,
+    "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html"
   ],
   [
-    "florida",
-    17,
-    "https://www.washingtonpost.com/nation/2026/12/15/men-involved-killing-florida-college-student-who-was-camping-will-not-face-charges/"
+    "night",
+    28,
+    "https://www.theguardian.com/thefilter-us/2026/dec/16/best-travel-gift-ideas"
   ],
   [
-    "million",
-    16,
-    "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html"
+    "family",
+    25,
+    "https://www.washingtonpost.com/nation/2026/12/16/naomi-whitehead-116-is-world-oldest-living-person/"
   ],
   [
-    "defense",
-    16,
-    "https://www.nytimes.com/2026/12/15/us/sf-road-rage-shooting-dashcam-olivia-quinn.html"
+    "police",
+    25,
+    "https://www.washingtonpost.com/education/2026/12/15/they-can-finally-separate-their-student-debt-forgiveness-is-another-matter/"
+  ],
+  [
+    "holiday",
+    24,
+    "https://www.theguardian.com/thefilter-us/2026/dec/16/best-travel-gift-ideas"
+  ],
+  [
+    "york",
+    23,
+    "https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html"
+  ],
+  [
+    "game",
+    23,
+    "https://www.theguardian.com/sport/2026/dec/16/new-york-knicks-nba-title-defense-hangover-james-dolan-controversy"
+  ],
+  [
+    "senate",
+    22,
+    "https://www.nytimes.com/2026/12/16/opinion/mitch-mcconnell-senate.html"
   ],
   [
     "team",
-    16,
+    21,
     "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
   ],
   [
-    "questions",
-    15,
-    "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html"
+    "democrats",
+    20,
+    "https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html"
   ],
   [
-    "alex",
-    15,
-    "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html"
+    "million",
+    20,
+    "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html"
   ],
   [
-    "murder",
-    15,
-    "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html"
+    "sleep",
+    20,
+    "https://www.theguardian.com/thefilter-us/2026/dec/16/best-travel-gift-ideas"
   ],
   [
-    "comey",
-    15,
-    "https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html"
+    "nvidia",
+    19,
+    "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html"
   ],
   [
-    "country",
-    15,
-    "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html"
+    "food",
+    19,
+    "https://www.theguardian.com/us-news/2026/dec/16/mackenzie-scott-feeding-america-donation"
   ],
   [
-    "school",
-    15,
-    "https://www.nytimes.com/2026/12/15/opinion/republicans-public-schools-tax.html"
+    "case",
+    18,
+    "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html"
   ],
   [
-    "early",
-    15,
-    "https://www.nytimes.com/2026/12/15/nyregion/laguardia-crash-air-traffic-controllers-fired.html"
+    "company",
+    18,
+    "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html"
   ],
   [
-    "supreme",
-    15,
-    "https://www.washingtonpost.com/politics/2026/12/15/supreme-court-declines-teenagers-request-upend-wash-rules-trans-athletes/"
+    "party",
+    18,
+    "https://www.nytimes.com/2026/12/16/opinion/mitch-mcconnell-senate.html"
   ],
   [
-    "washington",
-    15,
-    "https://www.washingtonpost.com/nation/2026/12/15/democratic-senate-report-alleges-improper-meddling-by-doj-immigration-courts/"
+    "season",
+    18,
+    "https://www.washingtonpost.com/weather/2026/12/15/this-year-winter-florida-wont-be-same/"
+  ],
+  [
+    "war",
+    18,
+    "https://www.wsj.com/articles/trump-says-he-wants-to-clean-out-gaza-send-refugees-to-egypt-and-jordan-d90beccc"
+  ],
+  [
+    "because",
+    18,
+    "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe"
+  ],
+  [
+    "states",
+    17,
+    "https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html"
+  ],
+  [
+    "administration",
+    17,
+    "https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html"
+  ],
+  [
+    "death",
+    17,
+    "https://www.nytimes.com/2026/12/16/us/diane-rehm-npr-cancer-medically-assisted-death.html"
   ],
   [
     "hours",
-    15,
-    "https://www.washingtonpost.com/nation/2026/12/14/how-14-year-old-is-finding-ways-connect-without-social-media/"
+    17,
+    "https://www.theguardian.com/us-news/2026/dec/16/musk-anti-muslim-posts-x"
   ],
   [
-    "having",
-    15,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/16/how-smell-could-transform-health-diagnosis-james-logan"
+    "league",
+    17,
+    "https://www.theguardian.com/football/2026/dec/16/demise-of-oakland-roots-speaks-to-us-soccers-lack-of-concern-for-community"
   ],
   [
-    "los",
-    15,
-    "https://www.theguardian.com/us-news/2026/dec/15/bodies-remains-truck-california"
+    "texas",
+    17,
+    "https://www.latimes.com/sports/ucla/story/2026-12-15/uclas-41-game-win-streak-faces-toughest-test-against-no-16-duke"
+  ],
+  [
+    "search",
+    16,
+    "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
+  ],
+  [
+    "rules",
+    16,
+    "https://www.washingtonpost.com/politics/2026/12/15/supreme-court-declines-teenagers-request-upend-wash-rules-trans-athletes/"
+  ],
+  [
+    "record",
+    16,
+    "https://www.washingtonpost.com/nation/2026/12/15/mackenzie-scott-donates-record-1075-billion-feeding-america/"
   ],
   [
     "don",
+    16,
+    "https://www.theguardian.com/film/2026/dec/16/best-movies-of-2026-in-the-us-no-3-the-invite"
+  ],
+  [
+    "office",
     15,
-    "https://www.theguardian.com/books/2026/dec/16/virtue-and-rosalind-by-anne-serre-review-thrilling-novel-of-dream-like-associations"
+    "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html"
+  ],
+  [
+    "billion",
+    15,
+    "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
+  ],
+  [
+    "donald",
+    15,
+    "https://www.washingtonpost.com/politics/2026/12/16/supreme-court-hear-trumps-bid-toss-83m-judgment-e-jean-carroll-case/"
+  ],
+  [
+    "care",
+    15,
+    "https://www.washingtonpost.com/nation/2026/12/16/baby-dies-after-raccoon-attack-unlicensed-florida-day-care/"
   ],
   [
     "love",
     15,
-    "https://www.theguardian.com/thefilter-us/2026/dec/15/best-holiday-hosting-essentials"
+    "https://www.theguardian.com/culture/2026/dec/16/give-me-some-sugah-netflix-movie-review"
   ],
   [
-    "oil",
+    "announced",
     15,
-    "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive"
+    "https://www.theguardian.com/us-news/2026/dec/16/e-jean-carroll-supreme-court-trump-review"
   ],
   [
-    "game",
+    "having",
     15,
-    "https://www.theguardian.com/games/2026/dec/11/bioshock-2028-memento-mori"
+    "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports"
   ],
   [
-    "summit",
+    "immigration",
     14,
-    "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html"
+    "https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html"
   ],
   [
-    "grand",
+    "general",
     14,
-    "https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html"
+    "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html"
+  ],
+  [
+    "foreign",
+    14,
+    "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+  ],
+  [
+    "google",
+    14,
+    "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
+  ],
+  [
+    "china",
+    14,
+    "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html"
+  ],
+  [
+    "law",
+    14,
+    "https://www.washingtonpost.com/nation/2026/12/16/national-parks-now-allow-guns-visitor-centers-other-public-facilities/"
+  ],
+  [
+    "early",
+    14,
+    "https://www.washingtonpost.com/nation/2026/12/15/faa-probes-ground-collision-between-passenger-jets-new-york-airport/"
   ],
   [
     "department",
     14,
-    "https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html"
-  ],
-  [
-    "decades",
-    14,
-    "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html"
-  ],
-  [
-    "ago",
-    14,
     "https://www.washingtonpost.com/education/2026/12/15/they-can-finally-separate-their-student-debt-forgiveness-is-another-matter/"
   ],
   [
-    "donald",
+    "film",
     14,
-    "https://www.washingtonpost.com/business/2026/12/14/trump-drops-jamie-dimon-jpmorgan-lawsuit-over-post-jan-6-debanking/"
+    "https://www.theguardian.com/culture/2026/dec/16/give-me-some-sugah-netflix-movie-review"
   ],
   [
-    "inside",
+    "ideas",
     14,
-    "https://www.wsj.com/articles/rwanda-backed-rebels-enter-congo-safe-haven-city-aid-hub-09fdccb8"
+    "https://www.theguardian.com/thefilter-us/2026/dec/16/best-travel-gift-ideas"
   ],
   [
-    "start",
+    "someone",
     14,
-    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
+    "https://www.theguardian.com/thefilter-us/2026/dec/16/best-travel-gift-ideas"
   ],
   [
-    "james",
+    "bill",
     14,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/16/how-smell-could-transform-health-diagnosis-james-logan"
+    "https://www.theguardian.com/sport/2026/dec/15/us-house-passes-sweeping-overhaul-college-sports"
   ],
   [
-    "plans",
-    14,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/16/a-moment-that-changed-me-i-told-my-parents-i-was-transitioning"
-  ],
-  [
-    "human",
-    14,
-    "https://www.theguardian.com/us-news/2026/dec/15/bodies-remains-truck-california"
-  ],
-  [
-    "series",
-    14,
-    "https://www.theguardian.com/world/2026/dec/16/blasts-shaken-town-near-serbian-explosives-factory-for-decades"
-  ],
-  [
-    "leaders",
+    "jean",
     13,
-    "https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html"
+    "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html"
   ],
   [
-    "shot",
+    "political",
     13,
-    "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html"
+    "https://www.nytimes.com/2026/12/16/us/politics/turning-point-usa-americafest.html"
   ],
   [
-    "shooting",
+    "lost",
     13,
-    "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html"
+    "https://www.nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html"
   ],
   [
-    "sex",
+    "park",
     13,
-    "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
-  ],
-  [
-    "senate",
-    13,
-    "https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-promenade-vote.html"
-  ],
-  [
-    "killing",
-    13,
-    "https://www.nytimes.com/2026/12/15/nyregion/laguardia-crash-air-traffic-controllers-fired.html"
-  ],
-  [
-    "san",
-    13,
-    "https://www.washingtonpost.com/nation/2026/12/15/new-video-shows-shooting-olivia-kim-quinn-san-francisco-i-will-kill-you/"
-  ],
-  [
-    "officer",
-    13,
-    "https://www.washingtonpost.com/nation/2026/12/15/new-video-shows-shooting-olivia-kim-quinn-san-francisco-i-will-kill-you/"
+    "https://www.washingtonpost.com/nation/2026/12/16/national-parks-now-allow-guns-visitor-centers-other-public-facilities/"
   ],
   [
     "released",
@@ -356,23 +301,78 @@
     "https://www.washingtonpost.com/nation/2026/12/15/new-video-shows-shooting-olivia-kim-quinn-san-francisco-i-will-kill-you/"
   ],
   [
-    "party",
+    "money",
     13,
+    "https://www.washingtonpost.com/business/2026/12/14/jobless-benefit-offices-additional-states-go-dark/"
+  ],
+  [
+    "american",
+    13,
+    "https://www.theguardian.com/culture/2026/dec/16/give-me-some-sugah-netflix-movie-review"
+  ],
+  [
+    "study",
+    13,
+    "https://www.theguardian.com/us-news/2026/dec/16/musk-anti-muslim-posts-x"
+  ],
+  [
+    "movies",
+    13,
+    "https://www.theguardian.com/film/2026/dec/16/best-movies-of-2026-in-the-us-no-3-the-invite"
+  ],
+  [
+    "albums",
+    13,
+    "https://www.theguardian.com/music/2026/dec/16/the-50-best-albums-of-2026-no-3-fontaines-dc-dopamine-chamber"
+  ],
+  [
+    "agent",
+    12,
+    "https://www.nytimes.com/2026/12/16/us/what-to-know-investigations-ice-agents-immigration.html"
+  ],
+  [
+    "video",
+    12,
+    "https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html"
+  ],
+  [
+    "series",
+    12,
+    "https://www.nytimes.com/2026/12/16/style/ai-psa-chatbots-parenting-child-first-policy-center.html"
+  ],
+  [
+    "self",
+    12,
+    "https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges.html"
+  ],
+  [
+    "florida",
+    12,
+    "https://www.washingtonpost.com/nation/2026/12/16/baby-dies-after-raccoon-attack-unlicensed-florida-day-care/"
+  ],
+  [
+    "already",
+    12,
+    "https://www.washingtonpost.com/nation/2026/12/16/floridas-property-taxes-are-dropping-local-services-are-already-being-cut/"
+  ],
+  [
+    "college",
+    12,
+    "https://www.washingtonpost.com/nation/2026/12/15/men-involved-killing-florida-college-student-who-was-camping-will-not-face-charges/"
+  ],
+  [
+    "country",
+    12,
     "https://www.washingtonpost.com/religion/2026/12/10/josh-hawley-wants-americans-pray-fast-what-is-he-asking-god/"
   ],
   [
-    "body",
-    13,
-    "https://www.washingtonpost.com/nation/2026/12/14/oklahoma-towns-police-force-quits-after-officer-used-taser-70-year-old/"
+    "everything",
+    12,
+    "https://www.wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de"
   ],
   [
-    "remains",
-    13,
-    "https://www.theguardian.com/us-news/2026/dec/15/bodies-remains-truck-california"
-  ],
-  [
-    "angeles",
-    13,
-    "https://www.theguardian.com/us-news/2026/dec/15/bodies-remains-truck-california"
+    "congress",
+    12,
+    "https://www.theguardian.com/commentisfree/2026/dec/16/trump-foreign-policy-wars"
   ]
 ];
