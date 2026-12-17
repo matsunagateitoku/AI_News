@@ -2,46 +2,34 @@
 (window.newsData=window.newsData||{}).entities={
   "PERSON": [
     {
+      "name": "Donald Trump",
+      "count": 35,
+      "url": "https://www.washingtonpost.com/investigations/2026/12/16/trump-confirms-interest-historic-red-cross-headquarters-possibly-library-museum/",
+      "source": "Washington Post"
+    },
+    {
       "name": "Gifts",
       "count": 22,
-      "url": "https://www.theguardian.com/thefilter-us/2026/dec/16/best-travel-gift-ideas",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Melania Trump",
-      "count": 17,
-      "url": "https://www.nytimes.com/2026/12/17/opinion/melania-trump-first-lady-ukraine.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Donald Trump ’S",
-      "count": 15,
-      "url": "https://www.theguardian.com/culture/2026/dec/16/jimmy-kimmel-trump-g20-xi-jinping",
+      "url": "https://www.theguardian.com/thefilter-us/2026/dec/17/best-holiday-food-gift-ideas",
       "source": "The Guardian"
     },
     {
       "name": "Howard Lutnick",
-      "count": 8,
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
+      "count": 14,
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Andy Burnham",
+      "count": 7,
+      "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
       "source": "NY Times"
     },
     {
       "name": "Olivia Kim Quinn",
-      "count": 7,
+      "count": 6,
       "url": "https://www.washingtonpost.com/nation/2026/12/15/new-video-shows-shooting-olivia-kim-quinn-san-francisco-i-will-kill-you/",
       "source": "Washington Post"
-    },
-    {
-      "name": "Jd Vance",
-      "count": 6,
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/jd-vance-campaign-maga-midterms",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Messi",
-      "count": 6,
-      "url": "https://www.theguardian.com/football/2026/dec/16/lionel-messi-statistics-leaders-mls-gradient",
-      "source": "The Guardian"
     },
     {
       "name": "Julianna Glasse",
@@ -50,35 +38,165 @@
       "source": "The Guardian"
     },
     {
+      "name": "Jd Vance",
+      "count": 6,
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/jd-vance-campaign-maga-midterms",
+      "source": "The Guardian"
+    },
+    {
       "name": "Jeffrey Epstein",
       "count": 5,
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Dan",
+      "count": 5,
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/17/the-50-best-tv-shows-of-2026-no-3-waiting-for-the-out",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Robert Pattinson",
+      "count": 5,
+      "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
+      "source": "The Guardian"
+    }
+  ],
+  "GPE": [
+    {
+      "name": "Us",
+      "count": 47,
+      "url": "https://www.theguardian.com/film/2026/dec/17/best-movies-2026-us-no-2-artificial-garfield-luca-guadagnino",
+      "source": "The Guardian"
+    },
+    {
+      "name": "U.S.",
+      "count": 26,
+      "url": "https://www.washingtonpost.com/nation/2026/12/16/shrews-you-can-use-first-new-land-mammal-discovered-us-decades/",
+      "source": "Washington Post"
+    },
+    {
+      "name": "China",
+      "count": 13,
+      "url": "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html",
       "source": "NY Times"
     },
     {
-      "name": "Aslan",
-      "count": 5,
-      "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
+      "name": "Uk",
+      "count": 12,
+      "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "California",
+      "count": 11,
+      "url": "https://www.washingtonpost.com/nation/interactive/2026/12/17/california-races-save-beaches-cut-off-their-main-source-sand/",
+      "source": "Washington Post"
+    },
+    {
+      "name": "Nvidia",
+      "count": 11,
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Britain",
+      "count": 11,
+      "url": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Lutnick",
+      "count": 10,
+      "url": "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/",
+      "source": "Washington Post"
+    },
+    {
+      "name": "Texas",
+      "count": 9,
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/venezuelan-driver-ice-officer-assault-texas",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Washington",
+      "count": 8,
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html",
+      "source": "NY Times"
+    }
+  ],
+  "ORG": [
+    {
+      "name": "Trump White House",
+      "count": 89,
+      "url": "https://www.politico.com/news/2026/12/09/vance-gruters-rnc-chair-fight-01203573",
+      "source": "Politico"
+    },
+    {
+      "name": "Congress On Nvidia",
+      "count": 31,
+      "url": "https://www.nbcnews.com/video/commerce-secretary-howard-lutnick-testifies-before-congress-on-nvidia-275363397777",
+      "source": "NBC News"
+    },
+    {
+      "name": "Senate Banking Committee",
+      "count": 30,
+      "url": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/",
+      "source": "The Hill"
+    },
+    {
+      "name": "Ai",
+      "count": 18,
+      "url": "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/",
+      "source": "Washington Post"
+    },
+    {
+      "name": "Wisconsin Supreme Court",
+      "count": 11,
+      "url": "https://www.nbcnews.com/politics/elections/conservative-launches-last-minute-wisconsin-supreme-court-bid-rcna615052",
+      "source": "NBC News"
+    },
+    {
+      "name": "Commerce",
+      "count": 10,
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+      "source": "NPR"
+    },
+    {
+      "name": "Eu",
+      "count": 7,
+      "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Fbi",
+      "count": 6,
+      "url": "https://www.washingtonpost.com/national-security/2026/12/16/suspect-air-force-base-bombing-attempt-expelled-china-arrested-by-fbi/",
+      "source": "Washington Post"
+    },
+    {
+      "name": "Guardian",
+      "count": 6,
+      "url": "https://www.theguardian.com/film/2026/dec/17/four-people-in-a-room-was-not-an-easy-sell-olivia-wilde-on-the-invite-the-guardians-no-2-film-of-2026",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Apple Coalition Of Organized Retail Employees",
+      "count": 6,
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
       "source": "The Guardian"
     }
   ],
   "EVENT": [
     {
-      "name": "Super Bowl Xlii",
-      "count": 3,
-      "url": "https://www.foxnews.com/outkick-sports/former-giants-coach-tom-coughlin-relives-super-bowl-xlii-upset-week-17-game-changed-everything",
-      "source": "Fox News"
+      "name": "World Cup",
+      "count": 5,
+      "url": "https://www.theguardian.com/football/2026/dec/17/mls-cup-three-factors",
+      "source": "The Guardian"
     },
     {
       "name": "Game Awards 2026",
       "count": 3,
       "url": "https://www.theguardian.com/games/2026/dec/11/bioshock-the-simpsons-and-lady-gaga-the-biggest-trailers-and-announcements-from-the-game-awards-2026",
-      "source": "The Guardian"
-    },
-    {
-      "name": "World Cup",
-      "count": 2,
-      "url": "https://www.theguardian.com/music/2026/dec/16/argentina-keyboardist-world-cup-cumbia-mundial-de-los-tecladistas",
       "source": "The Guardian"
     },
     {
@@ -88,10 +206,22 @@
       "source": "The Guardian"
     },
     {
-      "name": "Iran War Pushed Global Coal Use",
+      "name": "The New England Revolution",
       "count": 1,
-      "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
-      "source": "NY Times"
+      "url": "https://www.theguardian.com/football/2026/dec/17/mls-cup-three-factors",
+      "source": "The Guardian"
+    },
+    {
+      "name": "National Prayer Breakfast",
+      "count": 1,
+      "url": "https://www.theguardian.com/books/2026/dec/16/this-is-what-happens-when-women-read-by-julianna-glasse-review-the-evangelical-who-swapped-the-bible-for-de-beauvoir",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Boxing Day",
+      "count": 1,
+      "url": "https://www.theguardian.com/fashion/2026/dec/16/jess-cartner-morley-fashion-party-season-outfit",
+      "source": "The Guardian"
     },
     {
       "name": "The Iran War",
@@ -100,153 +230,23 @@
       "source": "The Guardian"
     },
     {
-      "name": "New Year’S Eve",
+      "name": "Golf Channel Games",
       "count": 1,
-      "url": "https://www.theguardian.com/thefilter-us/2026/dec/15/best-holiday-hosting-essentials",
-      "source": "The Guardian"
-    },
-    {
-      "name": "The Atlanta Falcons",
-      "count": 1,
-      "url": "https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Formula One",
-      "count": 1,
-      "url": "https://www.theguardian.com/sport/2026/dec/15/ferrari-need-new-direction-fred-vasseur-exit-lewis-hamilton-charles-leclerc-formula-one-f1",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Chinese Ai",
-      "count": 1,
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-      "source": "The Guardian"
-    }
-  ],
-  "ORG": [
-    {
-      "name": "Trump Announces Veto Of Epstein",
-      "count": 58,
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "House Committee Finds Henry Cuellar",
-      "count": 34,
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/henry-cuellar-house-ethics-committee-report.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Senate",
-      "count": 25,
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Ai",
-      "count": 20,
-      "url": "https://www.washingtonpost.com/nation/2026/12/16/google-will-allow-students-use-search-engine-without-ai-1b-settlement/",
-      "source": "Washington Post"
-    },
-    {
-      "name": "Congress",
-      "count": 18,
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Nba Slate, Starting With Celtics-Wizards",
-      "count": 13,
-      "url": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-claim-200-4x-free-picks-tonights-nba-slate-starting-celtics-wizards",
+      "url": "https://www.foxnews.com/outkick-sports/rory-mcilroy-nearly-aces-par-3-using-putter-mind-boggling-shot-golf-channel-games",
       "source": "Fox News"
     },
     {
-      "name": "Wisconsin Supreme Court",
-      "count": 13,
-      "url": "https://www.nbcnews.com/politics/elections/conservative-launches-last-minute-wisconsin-supreme-court-bid-rcna615052",
-      "source": "NBC News"
+      "name": "Super Bowl",
+      "count": 1,
+      "url": "https://www.cbsnews.com/video/new-justin-timberlake-documentary-series-sparks-some-backlash/",
+      "source": "CBS News"
     },
     {
-      "name": "Google Agrees",
-      "count": 12,
-      "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Nvidia",
-      "count": 9,
-      "url": "https://www.washingtonpost.com/business/2026/12/16/new-yorks-attorney-general-opens-investigation-into-nvidia/",
-      "source": "Washington Post"
-    },
-    {
-      "name": "Guardian",
-      "count": 8,
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/17/nicky-hilton-lobster-salad-class-snobbery-nanny-expensive-lunch",
-      "source": "The Guardian"
+      "name": "Cold War",
+      "count": 1,
+      "url": "https://www.politico.com/video/2026/12/11/vance-and-rubios-cold-war-2252652",
+      "source": "Politico"
     }
   ],
-  "GPE": [
-    {
-      "name": "Us",
-      "count": 61,
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure",
-      "source": "The Guardian"
-    },
-    {
-      "name": "U.S.",
-      "count": 23,
-      "url": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Ukraine",
-      "count": 21,
-      "url": "https://www.theguardian.com/world/2026/dec/17/lifes-victory-over-death-the-ivf-children-born-after-their-fathers-died-in-ukraine-war",
-      "source": "The Guardian"
-    },
-    {
-      "name": "China",
-      "count": 14,
-      "url": "https://www.washingtonpost.com/national-security/2026/12/16/suspect-air-force-base-bombing-attempt-expelled-china-arrested-by-fbi/",
-      "source": "Washington Post"
-    },
-    {
-      "name": "California",
-      "count": 10,
-      "url": "https://www.washingtonpost.com/business/2026/12/16/stolen-nvidia-chips-worth-200m-recovered-southern-california-bust/",
-      "source": "Washington Post"
-    },
-    {
-      "name": "Florida",
-      "count": 9,
-      "url": "https://www.washingtonpost.com/national-security/2026/12/16/suspect-air-force-base-bombing-attempt-expelled-china-arrested-by-fbi/",
-      "source": "Washington Post"
-    },
-    {
-      "name": "Russia",
-      "count": 8,
-      "url": "https://www.theguardian.com/world/2026/dec/17/lifes-victory-over-death-the-ivf-children-born-after-their-fathers-died-in-ukraine-war",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Washington Dc",
-      "count": 8,
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/trump-east-potomac-golf-course-dc-response",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Uk",
-      "count": 8,
-      "url": "https://www.theguardian.com/news/2026/dec/17/toxic-fumes-trespassers-and-100lb-fish-the-strange-final-days-of-the-uks-last-coal-plant",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Las Vegas",
-      "count": 8,
-      "url": "https://www.theguardian.com/sport/2026/dec/16/nba-expansion-las-vegas-seattle-supersonics-2029",
-      "source": "The Guardian"
-    }
-  ],
-  "updated": "2026-12-17T06:59:04Z"
+  "updated": "2026-12-17T14:10:46Z"
 };
