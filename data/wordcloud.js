@@ -2,328 +2,368 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "trump",
-    97,
-    "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html"
+    92,
+    "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html"
   ],
   [
     "gifts",
-    65,
-    "https://www.theguardian.com/thefilter-us/2026/dec/17/best-holiday-food-gift-ideas"
-  ],
-  [
-    "president",
-    53,
-    "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html"
-  ],
-  [
-    "bill",
-    44,
-    "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html"
+    66,
+    "https://www.theguardian.com/thefilter-us/2026/dec/17/best-gifts-for-homebodies"
   ],
   [
     "senate",
+    43,
+    "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
+  ],
+  [
+    "lutnick",
+    42,
+    "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
+  ],
+  [
+    "bill",
     37,
-    "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+    "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html"
   ],
   [
     "epstein",
-    31,
-    "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html"
+    36,
+    "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html"
+  ],
+  [
+    "president",
+    36,
+    "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html"
   ],
   [
     "gift",
     30,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/17/the-gift-that-changed-me-the-2-metre-pole-that-showed-my-boyfriend-cared"
+    "https://www.theguardian.com/thefilter-us/2026/dec/17/best-gifts-for-homebodies"
+  ],
+  [
+    "nvidia",
+    29,
+    "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
   ],
   [
     "veto",
     28,
-    "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html"
-  ],
-  [
-    "lutnick",
-    28,
-    "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/"
-  ],
-  [
-    "court",
-    28,
-    "https://www.washingtonpost.com/politics/2026/12/16/supreme-court-hear-trumps-bid-toss-83m-judgment-e-jean-carroll-case/"
+    "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html"
   ],
   [
     "food",
     25,
-    "https://www.theguardian.com/thefilter-us/2026/dec/17/best-holiday-food-gift-ideas"
+    "https://www.theguardian.com/us-news/2026/dec/17/sara-brenner-fda-vaccines-measles-staff-meeting"
   ],
   [
-    "nvidia",
+    "secretary",
     24,
-    "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html"
+    "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
   ],
   [
     "congress",
     24,
-    "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html"
-  ],
-  [
-    "game",
-    21,
-    "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
-  ],
-  [
-    "season",
-    20,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/17/gilded-age-seasom-four-tv-pleasure"
-  ],
-  [
-    "holiday",
-    20,
-    "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession"
-  ],
-  [
-    "supreme",
-    19,
-    "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html"
-  ],
-  [
-    "country",
-    19,
-    "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
-  ],
-  [
-    "secretary",
-    19,
-    "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/"
-  ],
-  [
-    "family",
-    19,
-    "https://www.washingtonpost.com/nation/2026/12/16/naomi-whitehead-116-is-world-oldest-living-person/"
+    "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
   ],
   [
     "files",
-    18,
-    "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html"
+    22,
+    "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
   ],
   [
-    "party",
-    18,
-    "https://www.theguardian.com/film/2026/dec/17/four-people-in-a-room-was-not-an-easy-sell-olivia-wilde-on-the-invite-the-guardians-no-2-film-of-2026"
+    "commerce",
+    21,
+    "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
   ],
   [
-    "sleep",
-    18,
-    "https://www.theguardian.com/thefilter-us/2026/dec/16/best-travel-gift-ideas"
-  ],
-  [
-    "because",
-    17,
-    "https://www.nytimes.com/2026/12/16/upshot/democrats-midterm-wave-trump.html"
+    "company",
+    21,
+    "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html"
   ],
   [
     "donald",
-    17,
+    21,
     "https://www.washingtonpost.com/investigations/2026/12/16/trump-confirms-interest-historic-red-cross-headquarters-possibly-library-museum/"
+  ],
+  [
+    "media",
+    21,
+    "https://www.theguardian.com/commentisfree/2026/dec/17/why-i-give-to-the-guardian"
+  ],
+  [
+    "howard",
+    20,
+    "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
+  ],
+  [
+    "night",
+    20,
+    "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
+  ],
+  [
+    "game",
+    20,
+    "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act"
+  ],
+  [
+    "christmas",
+    20,
+    "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino"
+  ],
+  [
+    "government",
+    19,
+    "https://www.washingtonpost.com/health/2026/12/16/brain-cells-space-may-hold-secret-new-alzheimers-treatments/"
+  ],
+  [
+    "million",
+    18,
+    "https://www.washingtonpost.com/nation/2026/12/17/openai-turned-1-million-potentially-deceptive-election-images-into-cartoons/"
+  ],
+  [
+    "released",
+    18,
+    "https://www.washingtonpost.com/nation/2026/12/16/gold-us-mint-coins-featuring-trump-likeness-sell-76-million/"
+  ],
+  [
+    "york",
+    18,
+    "https://www.washingtonpost.com/business/2026/12/16/new-yorks-attorney-general-opens-investigation-into-nvidia/"
+  ],
+  [
+    "social",
+    18,
+    "https://www.theguardian.com/us-news/2026/dec/17/fbi-domestic-terrorism-case-trans-woman-louisiana"
+  ],
+  [
+    "override",
+    17,
+    "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html"
+  ],
+  [
+    "court",
+    17,
+    "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html"
+  ],
+  [
+    "immigration",
+    17,
+    "https://www.nytimes.com/2026/12/17/us/census-us-population.html"
+  ],
+  [
+    "california",
+    17,
+    "https://www.washingtonpost.com/nation/interactive/2026/12/17/california-races-save-beaches-cut-off-their-main-source-sand/"
+  ],
+  [
+    "charged",
+    17,
+    "https://www.washingtonpost.com/nation/2026/12/16/baby-dies-after-raccoon-attack-unlicensed-florida-day-care/"
+  ],
+  [
+    "holiday",
+    17,
+    "https://www.theguardian.com/thefilter-us/2026/dec/17/best-gifts-for-homebodies"
+  ],
+  [
+    "love",
+    17,
+    "https://www.theguardian.com/thefilter-us/2026/dec/17/best-gifts-for-homebodies"
   ],
   [
     "star",
     17,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/17/the-50-best-tv-shows-of-2026-no-3-waiting-for-the-out"
+    "https://www.theguardian.com/sport/2026/dec/17/seattle-supersonics-nba-expansion-return-xavier-mcdaniel"
   ],
   [
-    "democrats",
-    16,
-    "https://www.nytimes.com/2026/12/16/upshot/democrats-midterm-wave-trump.html"
+    "sleep",
+    17,
+    "https://www.theguardian.com/thefilter-us/2026/dec/10/denim-jeans-deals-women-over-40"
   ],
   [
-    "death",
+    "department",
     16,
-    "https://www.nytimes.com/2026/12/16/nyregion/subway-attacks-tisch-indictment-fbi.html"
+    "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
   ],
   [
-    "love",
+    "law",
     16,
-    "https://www.theguardian.com/society/2026/dec/17/medical-assistance-dying-love-story"
-  ],
-  [
-    "override",
-    16,
-    "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates"
-  ],
-  [
-    "series",
-    16,
-    "https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos"
-  ],
-  [
-    "american",
-    16,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/17/gilded-age-seasom-four-tv-pleasure"
-  ],
-  [
-    "christmas",
-    16,
-    "https://www.theguardian.com/commentisfree/2026/dec/17/all-i-want-for-christmas-is-to-give-mariah-carey-a-break"
+    "https://www.nytimes.com/2026/12/17/business/amazon-delivery-drivers-nyc-law.html"
   ],
   [
     "china",
     15,
-    "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html"
+    "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html"
   ],
   [
-    "lawmakers",
+    "country",
     15,
-    "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html"
+    "https://www.nytimes.com/2026/12/17/us/census-us-population.html"
   ],
   [
-    "latest",
+    "america",
     15,
-    "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html"
+    "https://www.nytimes.com/2026/12/17/opinion/population-census-america.html"
+  ],
+  [
+    "senators",
+    15,
+    "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/"
+  ],
+  [
+    "early",
+    15,
+    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
+  ],
+  [
+    "administration",
+    15,
+    "https://www.theguardian.com/commentisfree/2026/dec/17/why-i-give-to-the-guardian"
+  ],
+  [
+    "party",
+    15,
+    "https://www.theguardian.com/thefilter-us/2026/dec/17/best-gifts-for-homebodies"
+  ],
+  [
+    "political",
+    15,
+    "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music"
+  ],
+  [
+    "water",
+    15,
+    "https://www.theguardian.com/us-news/video/2026/dec/16/meet-the-man-trying-to-fight-trumps-corruption-stateside-with-kai-and-carter"
   ],
   [
     "questions",
-    15,
-    "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/"
-  ],
-  [
-    "war",
-    15,
-    "https://www.wsj.com/articles/trump-says-he-wants-to-clean-out-gaza-send-refugees-to-egypt-and-jordan-d90beccc"
-  ],
-  [
-    "film",
-    15,
-    "https://www.theguardian.com/film/2026/dec/17/best-movies-2026-us-no-2-artificial-garfield-luca-guadagnino"
-  ],
-  [
-    "act",
-    15,
-    "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure"
-  ],
-  [
-    "department",
     14,
-    "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html"
+    "https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html"
   ],
   [
-    "immigration",
+    "girl",
     14,
-    "https://www.washingtonpost.com/immigration/2026/12/17/sick-or-elderly-immigrants-less-likely-be-spared-detention-under-trump/"
+    "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html"
   ],
   [
-    "commerce",
+    "family",
     14,
-    "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/"
+    "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html"
   ],
   [
-    "released",
+    "states",
     14,
-    "https://www.washingtonpost.com/nation/2026/12/16/gold-us-mint-coins-featuring-trump-likeness-sell-76-million/"
+    "https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html"
   ],
   [
-    "million",
+    "florida",
     14,
-    "https://www.washingtonpost.com/nation/2026/12/16/gold-us-mint-coins-featuring-trump-likeness-sell-76-million/"
+    "https://www.washingtonpost.com/nation/2026/12/17/learjet-plummeted-50000-feet-per-minute-before-florida-crash-ntsb-says/"
   ],
   [
-    "case",
+    "tech",
     14,
-    "https://www.washingtonpost.com/politics/2026/12/16/supreme-court-hear-trumps-bid-toss-83m-judgment-e-jean-carroll-case/"
-  ],
-  [
-    "having",
-    14,
-    "https://www.theguardian.com/world/2026/dec/17/lifes-victory-over-death-the-ivf-children-born-after-their-fathers-died-in-ukraine-war"
-  ],
-  [
-    "howard",
-    14,
-    "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
-  ],
-  [
-    "chinese",
-    13,
-    "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html"
-  ],
-  [
-    "united",
-    13,
-    "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html"
-  ],
-  [
-    "military",
-    13,
-    "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html"
-  ],
-  [
-    "law",
-    13,
-    "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html"
-  ],
-  [
-    "nearly",
-    13,
-    "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html"
-  ],
-  [
-    "risk",
-    13,
-    "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html"
-  ],
-  [
-    "police",
-    13,
-    "https://www.nytimes.com/2026/12/16/nyregion/subway-attacks-tisch-indictment-fbi.html"
-  ],
-  [
-    "social",
-    13,
-    "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"
-  ],
-  [
-    "company",
-    13,
-    "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"
-  ],
-  [
-    "inside",
-    13,
-    "https://www.washingtonpost.com/nation/2026/12/16/baby-dies-after-raccoon-attack-unlicensed-florida-day-care/"
+    "https://www.washingtonpost.com/nation/2026/12/16/google-will-allow-students-use-search-engine-without-ai-1b-settlement/"
   ],
   [
     "already",
-    13,
+    14,
     "https://www.washingtonpost.com/nation/2026/12/16/floridas-property-taxes-are-dropping-local-services-are-already-being-cut/"
   ],
   [
-    "vote",
+    "act",
+    14,
+    "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
+  ],
+  [
+    "season",
+    14,
+    "https://www.theguardian.com/thefilter-us/2026/nov/14/best-holiday-gifts-ideas-guide"
+  ],
+  [
+    "cup",
+    14,
+    "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live"
+  ],
+  [
+    "judge",
     13,
-    "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates"
+    "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html"
   ],
   [
-    "campaign",
-    12,
-    "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html"
+    "accused",
+    13,
+    "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html"
   ],
   [
-    "minister",
-    12,
-    "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+    "hearing",
+    13,
+    "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html"
+  ],
+  [
+    "trump's",
+    13,
+    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
+  ],
+  [
+    "because",
+    13,
+    "https://www.theguardian.com/commentisfree/2026/dec/17/why-i-give-to-the-guardian"
+  ],
+  [
+    "list",
+    13,
+    "https://www.theguardian.com/thefilter-us/2026/dec/17/best-gifts-for-homebodies"
   ],
   [
     "don",
-    12,
-    "https://www.nytimes.com/2026/12/17/opinion/josh-hawley-republicans-congress.html"
+    13,
+    "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music"
   ],
   [
-    "night",
-    12,
-    "https://www.nytimes.com/2026/12/17/arts/television/late-night-jensen-huang-foreign.html"
+    "access",
+    13,
+    "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
   ],
   [
-    "media",
+    "having",
+    13,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/18/my-friends-caring-responsibilities-are-unsustainable-what-can-i-do-to-help-him"
+  ],
+  [
+    "kind",
+    13,
+    "https://www.theguardian.com/news/2026/dec/17/toxic-fumes-trespassers-and-100lb-fish-the-strange-final-days-of-the-uks-last-coal-plant"
+  ],
+  [
+    "los",
+    13,
+    "https://www.theguardian.com/music/2026/dec/16/argentina-keyboardist-world-cup-cumbia-mundial-de-los-tecladistas"
+  ],
+  [
+    "international",
     12,
-    "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"
+    "https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html"
+  ],
+  [
+    "jacky",
+    12,
+    "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html"
+  ],
+  [
+    "liang",
+    12,
+    "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html"
+  ],
+  [
+    "scandal",
+    12,
+    "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/"
+  ],
+  [
+    "someone",
+    12,
+    "https://www.washingtonpost.com/immigration/2026/12/17/sick-or-elderly-immigrants-less-likely-be-spared-detention-under-trump/"
   ],
   [
     "health",
@@ -331,48 +371,8 @@
     "https://www.washingtonpost.com/immigration/2026/12/17/sick-or-elderly-immigrants-less-likely-be-spared-detention-under-trump/"
   ],
   [
-    "children",
+    "latest",
     12,
-    "https://www.washingtonpost.com/nation/2026/12/16/google-will-allow-students-use-search-engine-without-ai-1b-settlement/"
-  ],
-  [
-    "office",
-    12,
-    "https://www.washingtonpost.com/nation/2026/12/15/rep-ilhan-omar-says-she-received-death-threats-milwaukee-mosque-shooter/"
-  ],
-  [
-    "start",
-    12,
-    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
-  ],
-  [
-    "team",
-    12,
-    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
-  ],
-  [
-    "scandal",
-    12,
-    "https://www.theguardian.com/us-news/video/2026/dec/16/meet-the-man-trying-to-fight-trumps-corruption-stateside-with-kai-and-carter"
-  ],
-  [
-    "morning",
-    12,
-    "https://www.theguardian.com/sport/2026/dec/17/bucky-irving-retirement-posts-tampa-bay-buccaneers"
-  ],
-  [
-    "cup",
-    12,
-    "https://www.theguardian.com/football/2026/dec/17/mls-cup-three-factors"
-  ],
-  [
-    "record",
-    11,
-    "https://www.nytimes.com/2026/12/16/upshot/democrats-midterm-wave-trump.html"
-  ],
-  [
-    "security",
-    11,
-    "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html"
+    "https://www.washingtonpost.com/politics/2026/12/16/supreme-court-will-hear-challenge-ban-high-capacity-firearm-magazines/"
   ]
 ];
