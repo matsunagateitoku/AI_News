@@ -2,98 +2,63 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "trump",
-    97,
+    88,
     "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html"
-  ],
-  [
-    "administration",
-    38,
-    "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html"
   ],
   [
     "gifts",
-    37,
-    "https://www.theguardian.com/thefilter-us/2026/dec/18/best-tea-lovers-gift-guide"
+    36,
+    "https://www.theguardian.com/thefilter-us/2026/dec/19/best-last-minute-holiday-gifts-deals-sales"
   ],
   [
-    "court",
-    32,
-    "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
-  ],
-  [
-    "family",
-    30,
-    "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html"
-  ],
-  [
-    "game",
-    29,
+    "christmas",
+    34,
     "https://www.theguardian.com/tv-and-radio/2026/dec/19/kit-harington-tv-a-tale-of-two-cities-interview"
   ],
   [
-    "president",
-    27,
-    "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html"
+    "administration",
+    32,
+    "https://www.washingtonpost.com/nation/2026/12/18/judge-forbids-trump-administration-sending-immigrants-guantnamo-bay/"
+  ],
+  [
+    "game",
+    30,
+    "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates"
+  ],
+  [
+    "gift",
+    29,
+    "https://www.theguardian.com/thefilter-us/2026/dec/19/best-last-minute-holiday-gifts-deals-sales"
+  ],
+  [
+    "family",
+    28,
+    "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html"
   ],
   [
     "food",
     27,
-    "https://www.theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters"
+    "https://www.theguardian.com/us-news/2026/dec/15/food-product-recalls-callout"
   ],
   [
-    "states",
+    "holiday",
     26,
-    "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html"
-  ],
-  [
-    "christmas",
-    25,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/19/kit-harington-tv-a-tale-of-two-cities-interview"
-  ],
-  [
-    "judge",
-    24,
-    "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html"
+    "https://www.washingtonpost.com/world/2026/12/18/when-nutcracker-premiered-critics-hated-it/"
   ],
   [
     "epstein",
     24,
-    "https://www.theguardian.com/commentisfree/2026/dec/19/donald-trump-white-house-democrats-jon-ossoff"
-  ],
-  [
-    "gift",
-    24,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/18/we-answered-your-trickiest-holiday-shopping-dilemmas"
-  ],
-  [
-    "mangione",
-    23,
-    "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html"
-  ],
-  [
-    "congress",
-    23,
     "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein"
   ],
   [
-    "senate",
-    22,
-    "https://www.theguardian.com/commentisfree/2026/dec/19/donald-trump-white-house-democrats-jon-ossoff"
+    "department",
+    21,
+    "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"
   ],
   [
-    "nvidia",
-    21,
-    "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html"
-  ],
-  [
-    "killing",
-    21,
-    "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html"
-  ],
-  [
-    "bill",
-    21,
-    "https://www.washingtonpost.com/nation/2026/12/19/impeaching-bill-clinton-seemed-backfire-republicans-least-first/"
+    "democrats",
+    20,
+    "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html"
   ],
   [
     "files",
@@ -101,124 +66,94 @@
     "https://www.washingtonpost.com/nation/2026/12/18/theranos-founder-elizabeth-holmes-files-motion-vacate-conviction/"
   ],
   [
-    "full",
-    20,
-    "https://www.theguardian.com/us-news/2026/dec/19/lgbtq-immigrant-third-country-deportations"
-  ],
-  [
-    "holiday",
+    "court",
     19,
-    "https://www.washingtonpost.com/world/2026/12/18/when-nutcracker-premiered-critics-hated-it/"
+    "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
   ],
   [
-    "donald",
+    "congress",
+    19,
+    "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html"
+  ],
+  [
+    "film",
+    19,
+    "https://www.theguardian.com/membership/2026/dec/19/this-film-shows-the-courage-we-need-in-these-times-what-you-told-us-about-naza"
+  ],
+  [
+    "season",
+    19,
+    "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report"
+  ],
+  [
+    "water",
+    19,
+    "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating"
+  ],
+  [
+    "president",
     18,
     "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html"
   ],
   [
-    "secretary",
-    18,
-    "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/"
-  ],
-  [
-    "film",
-    18,
-    "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment"
-  ],
-  [
-    "political",
-    18,
-    "https://www.theguardian.com/us-news/2026/dec/18/trump-administration-security-clearances-lawsuit"
-  ],
-  [
-    "season",
-    18,
-    "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution"
-  ],
-  [
-    "security",
+    "york",
     17,
-    "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html"
-  ],
-  [
-    "luigi",
-    17,
-    "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html"
-  ],
-  [
-    "sentenced",
-    17,
-    "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html"
-  ],
-  [
-    "ceo",
-    17,
-    "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html"
-  ],
-  [
-    "democrats",
-    17,
-    "https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html"
-  ],
-  [
-    "because",
-    17,
-    "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html"
-  ],
-  [
-    "pop",
-    17,
-    "https://www.wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de"
-  ],
-  [
-    "shooting",
-    17,
-    "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
-  ],
-  [
-    "water",
-    17,
-    "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating"
-  ],
-  [
-    "country",
-    16,
-    "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html"
-  ],
-  [
-    "thompson",
-    16,
-    "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html"
-  ],
-  [
-    "department",
-    16,
-    "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html"
-  ],
-  [
-    "don",
-    16,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots"
+    "https://www.washingtonpost.com/nation/2026/12/18/mamdani-pays-tribute-subway-beating-victim-jacky-liang-funeral/"
   ],
   [
     "star",
-    16,
+    17,
     "https://www.theguardian.com/tv-and-radio/2026/dec/19/kit-harington-tv-a-tale-of-two-cities-interview"
   ],
   [
-    "death",
-    15,
-    "https://www.nytimes.com/2026/12/19/nyregion/jacky-liang-obituary.html"
+    "political",
+    17,
+    "https://www.theguardian.com/uk-news/2026/dec/19/can-andy-burnham-abolish-uk-house-of-lords"
   ],
   [
-    "brian",
-    15,
+    "full",
+    17,
+    "https://www.theguardian.com/us-news/2026/dec/19/lgbtq-immigrant-third-country-deportations"
+  ],
+  [
+    "don",
+    17,
+    "https://www.theguardian.com/film/2026/dec/19/elizabeth-holmes-conviction-you-can-see-everything"
+  ],
+  [
+    "several",
+    16,
     "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html"
   ],
   [
-    "charges",
+    "bill",
+    16,
+    "https://www.washingtonpost.com/nation/2026/12/19/impeaching-bill-clinton-seemed-backfire-republicans-least-first/"
+  ],
+  [
+    "everything",
+    16,
+    "https://www.wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de"
+  ],
+  [
+    "senate",
+    16,
+    "https://www.theguardian.com/uk-news/2026/dec/19/can-andy-burnham-abolish-uk-house-of-lords"
+  ],
+  [
+    "donald",
     15,
-    "https://www.washingtonpost.com/nation/2026/12/18/florida-officials-revisit-decision-not-file-charges-death-camper/"
+    "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html"
+  ],
+  [
+    "legal",
+    15,
+    "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html"
+  ],
+  [
+    "states",
+    15,
+    "https://www.washingtonpost.com/nation/2026/12/18/judge-forbids-trump-administration-sending-immigrants-guantnamo-bay/"
   ],
   [
     "team",
@@ -226,9 +161,14 @@
     "https://www.washingtonpost.com/nation/2026/12/18/theranos-founder-elizabeth-holmes-files-motion-vacate-conviction/"
   ],
   [
-    "everything",
+    "pop",
     15,
     "https://www.wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de"
+  ],
+  [
+    "country",
+    15,
+    "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d"
   ],
   [
     "war",
@@ -236,59 +176,74 @@
     "https://www.wsj.com/articles/trump-says-he-wants-to-clean-out-gaza-send-refugees-to-egypt-and-jordan-d90beccc"
   ],
   [
-    "defense",
+    "love",
     15,
-    "https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech"
+    "https://www.theguardian.com/commentisfree/2026/dec/19/wnba-ted-cruz-dei"
   ],
   [
-    "music",
+    "because",
     15,
-    "https://www.theguardian.com/film/2026/dec/19/elizabeth-holmes-conviction-you-can-see-everything"
+    "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models"
   ],
   [
-    "several",
+    "night",
+    15,
+    "https://www.theguardian.com/commentisfree/2026/dec/19/donald-trump-white-house-democrats-jon-ossoff"
+  ],
+  [
+    "latest",
     14,
-    "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html"
+    "https://www.nytimes.com/2026/12/19/magazine/andrew-garfield-interview.html"
+  ],
+  [
+    "accused",
+    14,
+    "https://www.washingtonpost.com/nation/2026/12/18/theranos-founder-elizabeth-holmes-files-motion-vacate-conviction/"
+  ],
+  [
+    "nvidia",
+    14,
+    "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/"
   ],
   [
     "million",
     14,
-    "https://www.washingtonpost.com/nation/2026/12/17/openai-turned-1-million-potentially-deceptive-election-images-into-cartoons/"
+    "https://www.wsj.com/articles/rwanda-backed-rebels-enter-congo-safe-haven-city-aid-hub-09fdccb8"
   ],
   [
-    "far",
+    "shooting",
     14,
-    "https://www.theguardian.com/membership/2026/dec/19/this-film-shows-the-courage-we-need-in-these-times-what-you-told-us-about-naza"
+    "https://www.theguardian.com/tv-and-radio/2026/dec/19/kit-harington-tv-a-tale-of-two-cities-interview"
   ],
   [
-    "fraud",
-    14,
-    "https://www.theguardian.com/film/2026/dec/19/elizabeth-holmes-conviction-you-can-see-everything"
-  ],
-  [
-    "plans",
+    "law",
     14,
     "https://www.theguardian.com/uk-news/2026/dec/19/can-andy-burnham-abolish-uk-house-of-lords"
   ],
   [
-    "love",
+    "los",
     14,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/18/we-answered-your-trickiest-holiday-shopping-dilemmas"
+    "https://www.theguardian.com/sport/2026/dec/19/mlb-pride-night-rainbow-caps-uniforms-ban-giants"
   ],
   [
-    "california",
-    14,
-    "https://www.theguardian.com/us-news/2026/dec/18/ladera-ranch-cancer-cluster"
-  ],
-  [
-    "campaign",
+    "liang",
     13,
-    "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html"
+    "https://www.nytimes.com/2026/12/19/nyregion/jacky-liang-obituary.html"
   ],
   [
-    "latest",
+    "mangione",
     13,
-    "https://www.nytimes.com/2026/12/19/magazine/andrew-garfield-interview.html"
+    "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html"
+  ],
+  [
+    "health",
+    13,
+    "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html"
+  ],
+  [
+    "judge",
+    13,
+    "https://www.washingtonpost.com/politics/2026/12/18/judge-chides-prosecutor-delay-reporting-rejection-comey-indictment/"
   ],
   [
     "despite",
@@ -296,34 +251,19 @@
     "https://www.washingtonpost.com/politics/2026/12/18/judge-chides-prosecutor-delay-reporting-rejection-comey-indictment/"
   ],
   [
-    "york",
+    "special",
     13,
-    "https://www.washingtonpost.com/nation/2026/12/18/mamdani-pays-tribute-subway-beating-victim-jacky-liang-funeral/"
+    "https://www.washingtonpost.com/nation/2026/12/18/judge-who-blocked-trumps-golf-course-draws-new-suit-over-dc-projects/"
   ],
   [
-    "military",
+    "leading",
     13,
-    "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
+    "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863"
   ],
   [
-    "ice",
+    "texas",
     13,
-    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
-  ],
-  [
-    "veto",
-    13,
-    "https://www.theguardian.com/commentisfree/2026/dec/19/donald-trump-white-house-democrats-jon-ossoff"
-  ],
-  [
-    "prison",
-    13,
-    "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
-  ],
-  [
-    "law",
-    13,
-    "https://www.theguardian.com/us-news/2026/dec/18/oklahoma-sues-trump-administration-epstein"
+    "https://www.theguardian.com/us-news/2026/dec/19/lgbtq-immigrant-third-country-deportations"
   ],
   [
     "guide",
@@ -331,48 +271,108 @@
     "https://www.theguardian.com/thefilter-us/2026/dec/18/best-tea-lovers-gift-guide"
   ],
   [
-    "prosecutors",
+    "avengers",
+    13,
+    "https://www.theguardian.com/film/2026/dec/19/avengers-doomsday-discuss-with-spoilers"
+  ],
+  [
+    "albums",
+    13,
+    "https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026"
+  ],
+  [
+    "justice",
     12,
     "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
   ],
   [
-    "legal",
+    "republican",
     12,
-    "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html"
+    "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html"
   ],
   [
-    "scandal",
+    "killing",
     12,
-    "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html"
+    "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html"
   ],
   [
-    "air",
+    "almost",
     12,
-    "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html"
+    "https://www.nytimes.com/2026/12/19/briefing/short-story.html"
   ],
   [
-    "hundreds",
+    "ice",
     12,
-    "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html"
+    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
+  ],
+  [
+    "play",
+    12,
+    "https://www.theguardian.com/commentisfree/2026/dec/19/wnba-ted-cruz-dei"
+  ],
+  [
+    "girls",
+    12,
+    "https://www.theguardian.com/commentisfree/2026/dec/19/wnba-ted-cruz-dei"
+  ],
+  [
+    "music",
+    12,
+    "https://www.theguardian.com/film/2026/dec/19/elizabeth-holmes-conviction-you-can-see-everything"
+  ],
+  [
+    "related",
+    12,
+    "https://www.theguardian.com/thefilter-us/2026/dec/18/best-tea-lovers-gift-guide"
+  ],
+  [
+    "ceo",
+    12,
+    "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
+  ],
+  [
+    "stop",
+    12,
+    "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating"
+  ],
+  [
+    "prosecutors",
+    11,
+    "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
+  ],
+  [
+    "questions",
+    11,
+    "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
+  ],
+  [
+    "actor",
+    11,
+    "https://www.nytimes.com/2026/12/19/magazine/andrew-garfield-interview.html"
   ],
   [
     "doesn",
-    12,
+    11,
     "https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html"
   ],
   [
-    "accused",
-    12,
-    "https://www.washingtonpost.com/nation/2026/12/18/theranos-founder-elizabeth-holmes-files-motion-vacate-conviction/"
+    "police",
+    11,
+    "https://www.washingtonpost.com/nation/2026/12/19/critics-slam-flock-plan-erase-records-that-helped-expose-police-abuse/"
   ],
   [
-    "leading",
-    12,
-    "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863"
+    "secretary",
+    11,
+    "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/"
   ],
   [
-    "albums",
-    12,
-    "https://www.theguardian.com/music/2026/dec/19/most-thrilling-music-2026"
+    "gaza",
+    11,
+    "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
+  ],
+  [
+    "campaign",
+    11,
+    "https://www.wsj.com/articles/suspected-sabotage-of-deep-sea-cable-triggers-first-nato-led-response-337119ba"
   ]
 ];
