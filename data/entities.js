@@ -32,10 +32,10 @@
       "source": "The Guardian"
     },
     {
-      "name": "Olympics",
-      "count": 1,
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/19/barcelona-catalonia-mayor-president-pasqual-maragall-death-lessons-socialism-celebration",
-      "source": "The Guardian"
+      "name": "Super Saturday Christmas",
+      "count": 2,
+      "url": "https://www.foxnews.com/deals/amazon-super-saturday-sunday-deals",
+      "source": "Fox News"
     },
     {
       "name": "The Fa Cup",
@@ -62,92 +62,86 @@
       "source": "The Guardian"
     }
   ],
-  "GPE": [
+  "ORG": [
     {
-      "name": "Us",
-      "count": 54,
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
+      "name": "Trump Administration",
+      "count": 56,
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/trump-administration-security-clearances-lawsuit",
       "source": "The Guardian"
     },
     {
-      "name": "U.S.",
-      "count": 24,
-      "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "California",
-      "count": 13,
-      "url": "https://www.washingtonpost.com/nation/interactive/2026/12/17/california-races-save-beaches-cut-off-their-main-source-sand/",
-      "source": "Washington Post"
-    },
-    {
-      "name": "Uk",
-      "count": 12,
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/18/how-win-small-talk-party-sara-cox-philippa-perry-cariad-lloyd",
+      "name": "Google Ai",
+      "count": 27,
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
       "source": "The Guardian"
     },
     {
-      "name": "New York City’S",
+      "name": "Congress",
+      "count": 23,
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Us Senate",
+      "count": 19,
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Trump White House",
+      "count": 17,
+      "url": "https://www.politico.com/news/2026/12/09/vance-gruters-rnc-chair-fight-01203573",
+      "source": "Politico"
+    },
+    {
+      "name": "Killing Of Unitedhealthcare",
       "count": 11,
-      "url": "https://www.theguardian.com/us-news/2026/dec/15/immigration-restrictions-funerals-visas",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Florida",
-      "count": 10,
-      "url": "https://www.washingtonpost.com/nation/2026/12/18/florida-officials-revisit-decision-not-file-charges-death-camper/",
-      "source": "Washington Post"
-    },
-    {
-      "name": "New Mexico",
-      "count": 10,
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
-      "source": "The Guardian"
+      "url": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html",
+      "source": "NY Times"
     },
     {
       "name": "Nvidia",
-      "count": 9,
+      "count": 10,
       "url": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
       "source": "NY Times"
     },
     {
-      "name": "Iran",
+      "name": "Guardian",
       "count": 9,
-      "url": "https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html",
-      "source": "NY Times"
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/19/donald-trump-white-house-democrats-jon-ossoff",
+      "source": "The Guardian"
     },
     {
-      "name": "China",
-      "count": 8,
-      "url": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
-      "source": "NY Times"
+      "name": "Ice",
+      "count": 7,
+      "url": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
+      "source": "Wall St. Journal"
+    },
+    {
+      "name": "The White House",
+      "count": 6,
+      "url": "https://www.washingtonpost.com/nation/2026/12/18/judge-who-blocked-trumps-golf-course-draws-new-suit-over-dc-projects/",
+      "source": "Washington Post"
     }
   ],
   "PERSON": [
     {
       "name": "Donald Trump",
-      "count": 38,
-      "url": "https://www.washingtonpost.com/education/2026/12/18/baylor-syracuse-big-name-colleges-face-steep-deficits-cuts/",
-      "source": "Washington Post"
+      "count": 35,
+      "url": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html",
+      "source": "NY Times"
     },
     {
       "name": "Luigi Mangione Sentenced",
-      "count": 18,
+      "count": 17,
       "url": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html",
       "source": "NY Times"
     },
     {
       "name": "Brian Thompson",
-      "count": 12,
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Jacky Jie Cai Liang",
-      "count": 10,
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/jacky-jie-cai-liang-funeral-new-york-city",
-      "source": "The Guardian"
+      "count": 13,
+      "url": "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html",
+      "source": "NY Times"
     },
     {
       "name": "Gifts",
@@ -158,64 +152,64 @@
     {
       "name": "Nicolás Maduro",
       "count": 9,
-      "url": "https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html",
-      "source": "NY Times"
+      "url": "https://www.foxnews.com/us/us-soldier-convicted-wire-fraud-winning-400k-polymarket-bets-maduros-ouster",
+      "source": "Fox News"
+    },
+    {
+      "name": "Jacky Jie Cai Liang",
+      "count": 8,
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/jacky-jie-cai-liang-funeral-new-york-city",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Elizabeth Holmes",
+      "count": 6,
+      "url": "https://www.washingtonpost.com/nation/2026/12/18/theranos-founder-elizabeth-holmes-files-motion-vacate-conviction/",
+      "source": "Washington Post"
     },
     {
       "name": "Marco Rubio",
-      "count": 9,
+      "count": 5,
       "url": "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec",
       "source": "Wall St. Journal"
     },
     {
-      "name": "Zohran Mamdani",
-      "count": 6,
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/new-york-tenants-nycha-housing",
+      "name": "Jeffrey Epstein",
+      "count": 5,
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/19/donald-trump-white-house-democrats-jon-ossoff",
       "source": "The Guardian"
     },
     {
-      "name": "Joe Biden",
+      "name": "Pete Hegseth",
       "count": 5,
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/us-immigration-afghanistan-shaban-ali-rafat",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein",
       "source": "The Guardian"
-    },
-    {
-      "name": "Jensen Huang",
-      "count": 5,
-      "url": "https://www.latimes.com/opinion/story/2026-12-13/nvidia-scandal-has-also-exposed-how-dense-todd-blanche-really-is",
-      "source": "LA Times"
     }
   ],
-  "ORG": [
+  "GPE": [
     {
-      "name": "Trump Administration Bypasses Congress",
-      "count": 79,
-      "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+      "name": "Us",
+      "count": 48,
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech",
+      "source": "The Guardian"
+    },
+    {
+      "name": "U.S.",
+      "count": 24,
+      "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
       "source": "NY Times"
     },
     {
-      "name": "Google Ai",
-      "count": 22,
-      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "name": "Uk",
+      "count": 16,
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/can-andy-burnham-abolish-uk-house-of-lords",
       "source": "The Guardian"
     },
     {
-      "name": "Us Senate",
-      "count": 18,
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Guardian",
+      "name": "California",
       "count": 13,
-      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/18/from-a-qr-code-to-a-counter-film-the-backlash-against-naza",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/ladera-ranch-cancer-cluster",
       "source": "The Guardian"
-    },
-    {
-      "name": "Trump White House",
-      "count": 13,
-      "url": "https://www.politico.com/news/2026/12/09/vance-gruters-rnc-chair-fight-01203573",
-      "source": "Politico"
     },
     {
       "name": "Nvidia",
@@ -224,29 +218,35 @@
       "source": "NY Times"
     },
     {
-      "name": "Killing Of Unitedhealthcare",
+      "name": "Iran",
       "count": 9,
-      "url": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein",
+      "source": "The Guardian"
+    },
+    {
+      "name": "China",
+      "count": 8,
+      "url": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
       "source": "NY Times"
     },
     {
-      "name": "Santa Claus School",
-      "count": 6,
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/18/experience-run-worlds-oldest-santa-school",
+      "name": "Texas",
+      "count": 7,
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/lgbtq-immigrant-third-country-deportations",
       "source": "The Guardian"
     },
     {
-      "name": "Ice",
-      "count": 5,
-      "url": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
-      "source": "Wall St. Journal"
+      "name": "London",
+      "count": 7,
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/19/angry-bird-wounded-bear-trump-putin-world-war",
+      "source": "The Guardian"
     },
     {
-      "name": "The Us Department Of State",
-      "count": 5,
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/manic-murder-cult-foreign-terrorist-organization",
+      "name": "Los Angeles",
+      "count": 7,
+      "url": "https://www.theguardian.com/games/2026/dec/16/pushing-button-is-2026-the-year-games-awards-finally-got-political",
       "source": "The Guardian"
     }
   ],
-  "updated": "2026-12-19T05:59:58Z"
+  "updated": "2026-12-19T13:00:25Z"
 };
