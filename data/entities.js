@@ -3,8 +3,14 @@
   "EVENT": [
     {
       "name": "The Cold War",
-      "count": 3,
-      "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+      "count": 4,
+      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+      "source": "The Guardian"
+    },
+    {
+      "name": "New Year’S Eve",
+      "count": 2,
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/20/its-time-for-americans-to-adopt-boxing-day",
       "source": "The Guardian"
     },
     {
@@ -20,27 +26,21 @@
       "source": "The Guardian"
     },
     {
-      "name": "Super Bowl",
-      "count": 2,
-      "url": "https://www.foxnews.com/outkick-sports/bills-take-down-bears-potential-super-bowl-preview-become-first-team-afc-clinch-playoff-spot",
-      "source": "Fox News"
+      "name": "Boxing Day",
+      "count": 1,
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/20/its-time-for-americans-to-adopt-boxing-day",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Scientific Reports",
+      "count": 1,
+      "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+      "source": "The Guardian"
     },
     {
       "name": "Black Friday",
       "count": 1,
       "url": "https://www.theguardian.com/thefilter-us/2026/dec/19/best-last-minute-holiday-gifts-deals-sales",
-      "source": "The Guardian"
-    },
-    {
-      "name": "The Fa Cup",
-      "count": 1,
-      "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
-      "source": "The Guardian"
-    },
-    {
-      "name": "World Cup",
-      "count": 1,
-      "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/18/the-guardian-best-illustration-2026",
       "source": "The Guardian"
     },
     {
@@ -56,92 +56,24 @@
       "source": "LA Times"
     },
     {
-      "name": "Fiesta Bowl",
+      "name": "The American Culture Quiz",
       "count": 1,
-      "url": "https://www.foxnews.com/outkick-sports/miami-hurricanes-overcome-controversial-calls-pull-off-dramatic-cfp-win-texas-tech",
+      "url": "https://www.foxnews.com/lifestyle/american-culture-quiz-test-yourself-retro-revivals-holiday-history",
       "source": "Fox News"
-    }
-  ],
-  "ORG": [
-    {
-      "name": "Trump Administration'S",
-      "count": 54,
-      "url": "https://www.cbsnews.com/video/watch-mike-waltz-talks-trump-administrations-plans-in-cuba/",
-      "source": "CBS News"
-    },
-    {
-      "name": "Google Ai",
-      "count": 28,
-      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-      "source": "The Guardian"
-    },
-    {
-      "name": "The 119Th Congress",
-      "count": 22,
-      "url": "https://thehill.com/homenews/senate/6293006-trump-judicial-nominee-confirmed-nc/",
-      "source": "The Hill"
-    },
-    {
-      "name": "Senate",
-      "count": 16,
-      "url": "https://www.washingtonpost.com/politics/2026/12/19/senate-passes-resolution-honoring-wnba-champs-after-objections-ted-cruz/",
-      "source": "Washington Post"
-    },
-    {
-      "name": "Guardian",
-      "count": 14,
-      "url": "https://www.theguardian.com/media/2026/dec/19/why-the-bbc-funding-row-gripped-the-uk-burnham",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Trump White House",
-      "count": 14,
-      "url": "https://www.politico.com/news/2026/12/09/vance-gruters-rnc-chair-fight-01203573",
-      "source": "Politico"
-    },
-    {
-      "name": "Ice",
-      "count": 10,
-      "url": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
-      "source": "Wall St. Journal"
-    },
-    {
-      "name": "Turning Point Usa&Apos;S Americafest",
-      "count": 10,
-      "url": "https://www.foxnews.com/politics/brandon-tatum-rips-little-weirdos-woke-right-fiery-americafest-speech-amid-conservative-infighting",
-      "source": "Fox News"
-    },
-    {
-      "name": "Boise State",
-      "count": 7,
-      "url": "https://www.foxnews.com/outkick-sports/arch-manning-throws-three-td-passes-ryan-wingo-texas-rolls-past-boise-state-44-18",
-      "source": "Fox News"
-    },
-    {
-      "name": "Google Deepmind",
-      "count": 6,
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
-      "source": "The Guardian"
     }
   ],
   "PERSON": [
     {
-      "name": "Charlie Kirk  Jd Vance",
-      "count": 22,
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
-      "source": "The Guardian"
-    },
-    {
       "name": "Melania Trump",
-      "count": 17,
+      "count": 22,
       "url": "https://www.washingtonpost.com/nation/2026/12/19/denials-climb-einstein-visa-that-melania-trump-used/",
       "source": "Washington Post"
     },
     {
-      "name": "Donald Trump",
-      "count": 10,
-      "url": "https://www.washingtonpost.com/education/2026/12/18/baylor-syracuse-big-name-colleges-face-steep-deficits-cuts/",
-      "source": "Washington Post"
+      "name": "Charlie Kirk  Jd Vance",
+      "count": 17,
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+      "source": "The Guardian"
     },
     {
       "name": "Marco Rubio",
@@ -150,9 +82,15 @@
       "source": "Wall St. Journal"
     },
     {
-      "name": "Gifts",
-      "count": 10,
-      "url": "https://www.theguardian.com/thefilter-us/2026/dec/17/best-holiday-food-gift-ideas",
+      "name": "Gadi Eisenkot",
+      "count": 8,
+      "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Donald Trump",
+      "count": 8,
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
       "source": "The Guardian"
     },
     {
@@ -162,91 +100,153 @@
       "source": "Washington Post"
     },
     {
-      "name": "Benjamin Netanyahu",
+      "name": "Harry Lambert",
+      "count": 6,
+      "url": "https://www.theguardian.com/books/2026/dec/18/the-white-north-has-thy-bones-by-dorian-ravenscroft-review-this-gothic-novel-is-a-delight",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Robert Jenrick",
       "count": 5,
-      "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+      "url": "https://www.theguardian.com/world/2026/dec/20/the-empath-strikes-back",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Gifts",
+      "count": 5,
+      "url": "https://www.theguardian.com/thefilter-us/2026/dec/17/best-holiday-food-gift-ideas",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Matthew Louis Wirgler",
+      "count": 5,
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
+      "source": "The Guardian"
+    }
+  ],
+  "ORG": [
+    {
+      "name": "Trump Administration'S",
+      "count": 45,
+      "url": "https://www.cbsnews.com/video/watch-mike-waltz-talks-trump-administrations-plans-in-cuba/",
+      "source": "CBS News"
+    },
+    {
+      "name": "Us Senate",
+      "count": 31,
+      "url": "https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Ai",
+      "count": 20,
+      "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Congress Gives Final Approval",
+      "count": 18,
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
       "source": "NY Times"
     },
     {
-      "name": "Luigi Mangione",
-      "count": 5,
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+      "name": "Trump White House",
+      "count": 13,
+      "url": "https://www.politico.com/news/2026/12/09/vance-gruters-rnc-chair-fight-01203573",
+      "source": "Politico"
+    },
+    {
+      "name": "Guardian",
+      "count": 10,
+      "url": "https://www.theguardian.com/film/2026/dec/20/its-a-wonderful-life-making-at-80",
       "source": "The Guardian"
     },
     {
-      "name": "Thomas Massie",
-      "count": 4,
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein",
+      "name": "Nato",
+      "count": 7,
+      "url": "https://www.wsj.com/articles/suspected-sabotage-of-deep-sea-cable-triggers-first-nato-led-response-337119ba",
+      "source": "Wall St. Journal"
+    },
+    {
+      "name": "Ice",
+      "count": 7,
+      "url": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
+      "source": "Wall St. Journal"
+    },
+    {
+      "name": "Timothée Chalamet",
+      "count": 7,
+      "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
       "source": "The Guardian"
     },
     {
-      "name": "Pete Hegseth",
-      "count": 4,
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein",
+      "name": "El Niño",
+      "count": 6,
+      "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
       "source": "The Guardian"
     }
   ],
   "GPE": [
     {
       "name": "Us",
-      "count": 35,
-      "url": "https://www.theguardian.com/food/2026/dec/20/20-fascinating-facts-about-turkeys-tiny-boots-sperm-storage-and-secrets-in-their-droppings",
+      "count": 31,
+      "url": "https://www.theguardian.com/world/2026/dec/20/the-empath-strikes-back",
       "source": "The Guardian"
     },
     {
-      "name": "U.S.",
+      "name": "U.S. Virgin Islands",
       "count": 25,
-      "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-      "source": "NY Times"
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+      "source": "NPR"
     },
     {
-      "name": "San Francisco",
-      "count": 10,
-      "url": "https://www.theguardian.com/sport/live/2026/dec/19/devin-haney-v-liam-paro-welterweight-title-fight-live-updates",
+      "name": "Uk",
+      "count": 13,
+      "url": "https://www.theguardian.com/world/2026/dec/20/the-empath-strikes-back",
       "source": "The Guardian"
     },
     {
       "name": "Russia",
-      "count": 9,
-      "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Uk",
-      "count": 9,
-      "url": "https://www.theguardian.com/media/2026/dec/19/why-the-bbc-funding-row-gripped-the-uk-burnham",
+      "count": 13,
+      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
       "source": "The Guardian"
     },
     {
-      "name": "Phoenix",
+      "name": "Romania",
       "count": 9,
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
       "source": "The Guardian"
-    },
-    {
-      "name": "China",
-      "count": 8,
-      "url": "https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html",
-      "source": "NY Times"
     },
     {
       "name": "Israel",
       "count": 8,
-      "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
-      "source": "NY Times"
+      "url": "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db",
+      "source": "Wall St. Journal"
+    },
+    {
+      "name": "Ukraine",
+      "count": 8,
+      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+      "source": "The Guardian"
+    },
+    {
+      "name": "San Francisco",
+      "count": 8,
+      "url": "https://www.theguardian.com/sport/2026/dec/20/devin-haney-liam-paro-fight-report-welterweight-unification-ryan-garcia",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Hollywood Hills",
+      "count": 7,
+      "url": "https://www.latimes.com/lifestyle/story/2026-11-25/la-home-playboy-casting-agent-recording-studio-stylish-rental-hollywood-hills-west",
+      "source": "LA Times"
     },
     {
       "name": "California",
-      "count": 7,
-      "url": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Texas",
-      "count": 7,
-      "url": "https://www.washingtonpost.com/politics/2026/12/19/senate-passes-resolution-honoring-wnba-champs-after-objections-ted-cruz/",
-      "source": "Washington Post"
+      "count": 6,
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/20/giant-sequoia-tree-megafires",
+      "source": "The Guardian"
     }
   ],
-  "updated": "2026-12-20T05:58:47Z"
+  "updated": "2026-12-20T13:07:39Z"
 };
