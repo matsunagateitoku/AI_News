@@ -2,93 +2,88 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "trump",
-    79,
+    80,
     "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html"
   ],
   [
     "christmas",
-    51,
-    "https://www.theguardian.com/commentisfree/2026/dec/20/its-time-for-americans-to-adopt-boxing-day"
+    46,
+    "https://www.theguardian.com/tv-and-radio/2026/dec/20/harry-potter-hbo-series-child-actors-casting-daniel-radcliffe-owen-cooper"
   ],
   [
     "senate",
-    31,
-    "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html"
+    40,
+    "https://www.washingtonpost.com/politics/2026/12/19/senate-passes-resolution-honoring-wnba-champs-after-objections-ted-cruz/"
   ],
   [
     "president",
-    30,
+    38,
     "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html"
   ],
   [
-    "administration",
-    26,
-    "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html"
+    "nation",
+    29,
+    "https://www.washingtonpost.com/business/2026/12/19/ny-governor-veto-nations-strictest-ban-algorithmic-pricing/"
   ],
   [
-    "gifts",
-    26,
-    "https://www.theguardian.com/thefilter-us/2026/dec/18/best-tea-lovers-gift-guide"
-  ],
-  [
-    "holiday",
+    "john",
     24,
-    "https://www.theguardian.com/commentisfree/2026/dec/20/its-time-for-americans-to-adopt-boxing-day"
+    "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html"
   ],
   [
-    "game",
+    "gift",
     24,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/19/kit-harington-tv-a-tale-of-two-cities-interview"
+    "https://www.theguardian.com/thefilter-us/2026/dec/20/best-last-minute-holiday-gifts-ideas"
   ],
   [
-    "congress",
-    23,
-    "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html"
-  ],
-  [
-    "family",
-    23,
-    "https://www.theguardian.com/books/2026/dec/20/need-a-last-minute-christmas-present-the-best-books-to-give-every-type-of-reader"
-  ],
-  [
-    "night",
-    22,
-    "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
+    "margaret",
+    24,
+    "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-20-2026/"
   ],
   [
     "food",
-    21,
+    23,
     "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html"
+  ],
+  [
+    "secretary",
+    23,
+    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
+  ],
+  [
+    "game",
+    23,
+    "https://www.theguardian.com/commentisfree/2026/dec/20/the-guardian-view-on-gianni-infantinos-re-election-campaign-football-deserves-better-but-money-is-talking"
+  ],
+  [
+    "brennan",
+    23,
+    "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-20-2026/"
+  ],
+  [
+    "holiday",
+    21,
+    "https://www.theguardian.com/thefilter-us/2026/dec/20/best-last-minute-holiday-gifts-ideas"
+  ],
+  [
+    "administration",
+    20,
+    "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html"
   ],
   [
     "bill",
     20,
-    "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html"
+    "https://www.washingtonpost.com/nation/2026/12/19/impeaching-bill-clinton-seemed-backfire-republicans-least-first/"
   ],
   [
-    "sports",
+    "sen",
+    20,
+    "https://www.foxnews.com/media/klobuchar-says-minnesota-ice-resistance-one-top-civil-rights-movements-our-century"
+  ],
+  [
+    "star",
     19,
-    "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html"
-  ],
-  [
-    "war",
-    19,
-    "https://www.wsj.com/articles/trump-says-he-wants-to-clean-out-gaza-send-refugees-to-egypt-and-jordan-d90beccc"
-  ],
-  [
-    "gift",
-    19,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/18/we-answered-your-trickiest-holiday-shopping-dilemmas"
-  ],
-  [
-    "american",
-    18,
-    "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html"
-  ],
-  [
-    "vance",
-    18,
-    "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html"
+    "https://www.theguardian.com/tv-and-radio/2026/dec/20/ella-bruccoleri-the-other-bennet-sister-becoming-mrs-hayward-interview"
   ],
   [
     "shooting",
@@ -96,274 +91,279 @@
     "https://www.washingtonpost.com/nation/2026/12/19/four-men-arrested-connection-with-shooting-that-killed-florida-camper/"
   ],
   [
-    "early",
+    "war",
     18,
-    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
+    "https://www.wsj.com/articles/trump-says-he-wants-to-clean-out-gaza-send-refugees-to-egypt-and-jordan-d90beccc"
   ],
   [
-    "star",
+    "health",
     18,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/20/ella-bruccoleri-the-other-bennet-sister-becoming-mrs-hayward-interview"
+    "https://www.theguardian.com/commentisfree/2026/dec/21/why-we-struggle-to-let-go-emotional-hoarding-relationships-modern-mind-mental-health"
+  ],
+  [
+    "night",
+    18,
+    "https://www.theguardian.com/us-news/2026/dec/20/florida-shooting-teen-camping"
   ],
   [
     "country",
     17,
-    "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d"
+    "https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html"
   ],
   [
-    "don",
+    "gifts",
     17,
-    "https://www.theguardian.com/world/2026/dec/20/the-empath-strikes-back"
-  ],
-  [
-    "military",
-    16,
-    "https://www.nytimes.com/2026/12/20/climate/military-explosives-open-detonation-trump.html"
-  ],
-  [
-    "everything",
-    16,
-    "https://www.wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de"
+    "https://www.theguardian.com/thefilter-us/2026/dec/20/best-last-minute-holiday-gifts-ideas"
   ],
   [
     "because",
-    16,
-    "https://www.theguardian.com/world/2026/dec/20/the-empath-strikes-back"
+    17,
+    "https://www.theguardian.com/thefilter-us/2026/dec/20/best-last-minute-holiday-gifts-ideas"
   ],
   [
-    "love",
-    16,
-    "https://www.theguardian.com/world/2026/dec/20/the-empath-strikes-back"
+    "family",
+    17,
+    "https://www.theguardian.com/us-news/2026/dec/20/us-emergency-visas-families"
+  ],
+  [
+    "lutnick",
+    17,
+    "https://www.latimes.com/business/story/2026-12-18/howard-lutnick-just-made-chips-scandal-look-even-worse"
   ],
   [
     "political",
     16,
-    "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea"
-  ],
-  [
-    "college",
-    15,
-    "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html"
-  ],
-  [
-    "speech",
-    15,
-    "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html"
+    "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html"
   ],
   [
     "democrats",
-    15,
+    16,
     "https://www.washingtonpost.com/nation/2026/12/19/impeaching-bill-clinton-seemed-backfire-republicans-least-first/"
   ],
   [
-    "judge",
-    15,
-    "https://www.washingtonpost.com/politics/2026/12/18/judge-chides-prosecutor-delay-reporting-rejection-comey-indictment/"
-  ],
-  [
     "past",
-    15,
+    16,
     "https://www.wsj.com/articles/u-n-and-congolese-troops-struggle-to-halt-lightning-rebel-attack-705b481c"
   ],
   [
-    "several",
-    15,
-    "https://www.wsj.com/articles/u-n-and-congolese-troops-struggle-to-halt-lightning-rebel-attack-705b481c"
+    "epstein",
+    16,
+    "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto"
   ],
   [
-    "film",
+    "donald",
+    16,
+    "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto"
+  ],
+  [
+    "scott",
+    16,
+    "https://www.cbsnews.com/video/face-the-nation-spanberger-gottlieb-johnson/"
+  ],
+  [
+    "american",
     15,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/20/harry-potter-hbo-series-child-actors-casting-daniel-radcliffe-owen-cooper"
+    "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html"
+  ],
+  [
+    "republican",
+    15,
+    "https://www.washingtonpost.com/politics/2026/12/19/senate-passes-resolution-honoring-wnba-champs-after-objections-ted-cruz/"
+  ],
+  [
+    "congress",
+    15,
+    "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto"
+  ],
+  [
+    "don",
+    15,
+    "https://www.theguardian.com/world/2026/dec/20/the-empath-strikes-back"
+  ],
+  [
+    "kennedy",
+    15,
+    "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-20-2026/"
+  ],
+  [
+    "vance",
+    14,
+    "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html"
   ],
   [
     "thousands",
-    15,
-    "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage"
-  ],
-  [
-    "rules",
     14,
-    "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html"
+    "https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html"
   ],
   [
-    "point",
+    "attacks",
     14,
-    "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html"
+    "https://www.wsj.com/articles/cocaine-funded-gangs-shake-colombia-years-after-peace-pact-a45a28da"
   ],
   [
-    "court",
+    "everything",
     14,
-    "https://www.washingtonpost.com/politics/2026/12/18/judge-chides-prosecutor-delay-reporting-rejection-comey-indictment/"
+    "https://www.wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de"
   ],
   [
-    "million",
-    14,
-    "https://www.wsj.com/articles/rwanda-backed-rebels-enter-congo-safe-haven-city-aid-hub-09fdccb8"
-  ],
-  [
-    "ice",
+    "early",
     14,
     "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
   ],
   [
-    "san",
+    "guide",
     14,
-    "https://www.theguardian.com/sport/2026/dec/20/devin-haney-liam-paro-fight-report-welterweight-unification-ryan-garcia"
+    "https://www.theguardian.com/thefilter-us/2026/dec/20/best-last-minute-holiday-gifts-ideas"
   ],
   [
-    "culture",
+    "full",
     14,
-    "https://www.theguardian.com/culture/video/2026/dec/19/die-hard-v-the-muppet-christmas-carol-culture-swap"
+    "https://www.theguardian.com/thefilter-us/2026/dec/20/best-last-minute-holiday-gifts-ideas"
+  ],
+  [
+    "social",
+    14,
+    "https://www.theguardian.com/commentisfree/2026/dec/21/why-we-struggle-to-let-go-emotional-hoarding-relationships-modern-mind-mental-health"
+  ],
+  [
+    "following",
+    14,
+    "https://www.theguardian.com/us-news/2026/dec/20/us-emergency-visas-families"
+  ],
+  [
+    "million",
+    13,
+    "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html"
+  ],
+  [
+    "america",
+    13,
+    "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html"
+  ],
+  [
+    "died",
+    13,
+    "https://www.washingtonpost.com/nation/2026/12/19/four-men-arrested-connection-with-shooting-that-killed-florida-camper/"
+  ],
+  [
+    "johnson",
+    13,
+    "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto"
+  ],
+  [
+    "york",
+    13,
+    "https://www.theguardian.com/us-news/2026/dec/20/el-chapo-us-drug-war-eric-balliet"
+  ],
+  [
+    "season",
+    13,
+    "https://www.theguardian.com/thefilter-us/2026/nov/18/best-cozy-gifts-always-cold-person"
+  ],
+  [
+    "win",
+    13,
+    "https://www.theguardian.com/commentisfree/2026/dec/20/the-guardian-view-on-gianni-infantinos-re-election-campaign-football-deserves-better-but-money-is-talking"
   ],
   [
     "south",
     13,
-    "https://www.nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html"
+    "https://www.theguardian.com/sport/live/2026/dec/20/nfl-week-15-bengals-v-panthers-browns-v-giants-ravens-v-steelers-and-more-live"
   ],
   [
     "government",
     13,
-    "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html"
-  ],
-  [
-    "killing",
-    13,
-    "https://www.washingtonpost.com/nation/2026/12/19/four-men-arrested-connection-with-shooting-that-killed-florida-camper/"
-  ],
-  [
-    "police",
-    13,
-    "https://www.washingtonpost.com/nation/2026/12/19/critics-slam-flock-plan-erase-records-that-helped-expose-police-abuse/"
-  ],
-  [
-    "campaign",
-    13,
-    "https://www.wsj.com/articles/suspected-sabotage-of-deep-sea-cable-triggers-first-nato-led-response-337119ba"
-  ],
-  [
-    "attacks",
-    13,
-    "https://www.wsj.com/articles/cocaine-funded-gangs-shake-colombia-years-after-peace-pact-a45a28da"
-  ],
-  [
-    "least",
-    13,
-    "https://www.wsj.com/articles/hamas-hostages-israel-gaza-41432124"
-  ],
-  [
-    "latest",
-    13,
-    "https://www.wsj.com/articles/the-next-hostages-to-be-freed-women-whose-hamas-warnings-were-ignored-f17682a0"
-  ],
-  [
-    "secretary",
-    13,
-    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
-  ],
-  [
-    "russia",
-    13,
-    "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea"
-  ],
-  [
-    "full",
-    13,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/18/we-answered-your-trickiest-holiday-shopping-dilemmas"
+    "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
   ],
   [
     "security",
     13,
-    "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage"
-  ],
-  [
-    "legislation",
-    12,
-    "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html"
-  ],
-  [
-    "act",
-    12,
-    "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html"
-  ],
-  [
-    "record",
-    12,
-    "https://www.nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html"
-  ],
-  [
-    "intelligence",
-    12,
-    "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html"
-  ],
-  [
-    "children",
-    12,
-    "https://www.washingtonpost.com/nation/2026/12/20/shreveport-shooting-survivors-speak-about-their-childrens-killing/"
-  ],
-  [
-    "killed",
-    12,
-    "https://www.washingtonpost.com/nation/2026/12/19/four-men-arrested-connection-with-shooting-that-killed-florida-camper/"
-  ],
-  [
-    "experts",
-    12,
-    "https://www.washingtonpost.com/nation/2026/12/19/critics-slam-flock-plan-erase-records-that-helped-expose-police-abuse/"
-  ],
-  [
-    "earlier",
-    12,
-    "https://www.washingtonpost.com/politics/2026/12/18/trump-says-he-would-like-fire-federal-reserve-governor-lisa-cook/"
-  ],
-  [
-    "rubio",
-    12,
-    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
-  ],
-  [
-    "book",
-    12,
-    "https://www.theguardian.com/world/2026/dec/20/the-empath-strikes-back"
-  ],
-  [
-    "something",
-    12,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/20/friends-partner-shouts-at-his-kids-and-scares-mine"
-  ],
-  [
-    "office",
-    12,
-    "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein"
-  ],
-  [
-    "almost",
-    12,
-    "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years"
+    "https://www.theguardian.com/world/2026/dec/20/christmas-israeli-occupied-south-lebanon-rmeish"
   ],
   [
     "books",
-    12,
-    "https://www.theguardian.com/books/2026/dec/20/need-a-last-minute-christmas-present-the-best-books-to-give-every-type-of-reader"
+    13,
+    "https://www.theguardian.com/culture/2026/dec/05/the-best-books-of-2026"
   ],
   [
-    "win",
-    12,
-    "https://www.theguardian.com/commentisfree/2026/dec/19/donald-trump-white-house-democrats-jon-ossoff"
+    "dec",
+    13,
+    "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-20-2026/"
   ],
   [
-    "season",
+    "research",
     12,
-    "https://www.theguardian.com/sport/2026/dec/19/milwaukee-bucks-nba-salary-cap-violation-gary-trent-jr-klutch"
+    "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html"
   ],
   [
-    "republican",
+    "control",
+    12,
+    "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html"
+  ],
+  [
+    "pop",
+    12,
+    "https://www.wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de"
+  ],
+  [
+    "ice",
+    12,
+    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
+  ],
+  [
+    "love",
+    12,
+    "https://www.theguardian.com/thefilter-us/2026/dec/20/best-last-minute-holiday-gifts-ideas"
+  ],
+  [
+    "festive",
+    12,
+    "https://www.theguardian.com/tv-and-radio/2026/dec/20/ella-bruccoleri-the-other-bennet-sister-becoming-mrs-hayward-interview"
+  ],
+  [
+    "files",
+    12,
+    "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto"
+  ],
+  [
+    "study",
+    12,
+    "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach"
+  ],
+  [
+    "culture",
+    12,
+    "https://www.theguardian.com/culture/video/2026/dec/19/die-hard-v-the-muppet-christmas-carol-culture-swap"
+  ],
+  [
+    "sanders",
+    12,
+    "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-20-2026/"
+  ],
+  [
+    "cancer",
     11,
-    "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html"
+    "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html"
   ],
   [
-    "black",
+    "point",
     11,
-    "https://www.nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html"
+    "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html"
+  ],
+  [
+    "young",
+    11,
+    "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html"
+  ],
+  [
+    "annual",
+    11,
+    "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html"
+  ],
+  [
+    "far",
+    11,
+    "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html"
   ],
   [
     "lives",
@@ -371,8 +371,8 @@
     "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html"
   ],
   [
-    "kill",
+    "violence",
     11,
-    "https://www.washingtonpost.com/nation/2026/12/20/shreveport-shooting-survivors-speak-about-their-childrens-killing/"
+    "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html"
   ]
 ];

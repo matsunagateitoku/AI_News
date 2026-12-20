@@ -2,21 +2,21 @@
 (window.newsData=window.newsData||{}).entities={
   "EVENT": [
     {
+      "name": "The Tokyo Olympics",
+      "count": 3,
+      "url": "https://www.theguardian.com/sport/2026/dec/19/aja-wilson-bam-adebayo-pregnancy-first-child-wnba-nba",
+      "source": "The Guardian"
+    },
+    {
       "name": "The Cold War",
-      "count": 4,
-      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+      "count": 3,
+      "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
       "source": "The Guardian"
     },
     {
       "name": "New Year’S Eve",
       "count": 2,
       "url": "https://www.theguardian.com/commentisfree/2026/dec/20/its-time-for-americans-to-adopt-boxing-day",
-      "source": "The Guardian"
-    },
-    {
-      "name": "The Tokyo Olympics",
-      "count": 2,
-      "url": "https://www.theguardian.com/sport/2026/dec/19/aja-wilson-bam-adebayo-pregnancy-first-child-wnba-nba",
       "source": "The Guardian"
     },
     {
@@ -32,6 +32,18 @@
       "source": "The Guardian"
     },
     {
+      "name": "World Cup",
+      "count": 1,
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/20/the-guardian-view-on-gianni-infantinos-re-election-campaign-football-deserves-better-but-money-is-talking",
+      "source": "The Guardian"
+    },
+    {
+      "name": "The Stanley Cup",
+      "count": 1,
+      "url": "https://www.theguardian.com/sport/2026/dec/20/antti-niemi-finnish-ice-hockey-legend-dies-aged-43",
+      "source": "The Guardian"
+    },
+    {
       "name": "Scientific Reports",
       "count": 1,
       "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
@@ -44,116 +56,98 @@
       "source": "The Guardian"
     },
     {
-      "name": "Oscar Directors Roundtable",
-      "count": 1,
-      "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-12-18/oscar-directors-roundtable-chris-rock-robert-eggers-jordan-firstman-jesse-eisenberg-sian-heder-james-gray",
-      "source": "LA Times"
-    },
-    {
       "name": "No Watergate Moment",
       "count": 1,
       "url": "https://www.latimes.com/politics/story/2026-12-17/viral-videos-at-g20-expose-world-leaders-in-way-public-rarely-gets-to-see",
       "source": "LA Times"
-    },
-    {
-      "name": "The American Culture Quiz",
-      "count": 1,
-      "url": "https://www.foxnews.com/lifestyle/american-culture-quiz-test-yourself-retro-revivals-holiday-history",
-      "source": "Fox News"
     }
   ],
   "PERSON": [
     {
+      "name": "Margaret Brennan",
+      "count": 24,
+      "url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-20-2026/",
+      "source": "CBS News"
+    },
+    {
       "name": "Melania Trump",
-      "count": 22,
+      "count": 20,
       "url": "https://www.washingtonpost.com/nation/2026/12/19/denials-climb-einstein-visa-that-melania-trump-used/",
       "source": "Washington Post"
     },
     {
-      "name": "Charlie Kirk  Jd Vance",
-      "count": 17,
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Marco Rubio",
-      "count": 10,
-      "url": "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec",
-      "source": "Wall St. Journal"
-    },
-    {
-      "name": "Gadi Eisenkot",
-      "count": 8,
-      "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
-      "source": "The Guardian"
+      "name": "John Kennedy",
+      "count": 15,
+      "url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-20-2026/",
+      "source": "CBS News"
     },
     {
       "name": "Donald Trump",
-      "count": 8,
+      "count": 13,
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Howard Lutnick",
+      "count": 11,
+      "url": "https://www.latimes.com/business/story/2026-12-18/howard-lutnick-just-made-chips-scandal-look-even-worse",
+      "source": "LA Times"
+    },
+    {
+      "name": "Charlie Kirk  Jd Vance",
+      "count": 10,
       "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
       "source": "The Guardian"
     },
     {
-      "name": "Elizabeth Holmes",
-      "count": 6,
-      "url": "https://www.washingtonpost.com/nation/2026/12/18/theranos-founder-elizabeth-holmes-files-motion-vacate-conviction/",
-      "source": "Washington Post"
+      "name": "Bernie Sanders",
+      "count": 9,
+      "url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-20-2026/",
+      "source": "CBS News"
     },
     {
-      "name": "Harry Lambert",
-      "count": 6,
-      "url": "https://www.theguardian.com/books/2026/dec/18/the-white-north-has-thy-bones-by-dorian-ravenscroft-review-this-gothic-novel-is-a-delight",
-      "source": "The Guardian"
+      "name": "Scott Gottlieb",
+      "count": 9,
+      "url": "https://www.cbsnews.com/video/face-the-nation-spanberger-gottlieb-johnson/",
+      "source": "CBS News"
     },
     {
-      "name": "Robert Jenrick",
-      "count": 5,
-      "url": "https://www.theguardian.com/world/2026/dec/20/the-empath-strikes-back",
-      "source": "The Guardian"
+      "name": "Kirsten Johnson",
+      "count": 9,
+      "url": "https://www.cbsnews.com/video/face-the-nation-spanberger-gottlieb-johnson/",
+      "source": "CBS News"
     },
     {
-      "name": "Gifts",
-      "count": 5,
-      "url": "https://www.theguardian.com/thefilter-us/2026/dec/17/best-holiday-food-gift-ideas",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Matthew Louis Wirgler",
-      "count": 5,
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
+      "name": "Gadi Eisenkot",
+      "count": 7,
+      "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
       "source": "The Guardian"
     }
   ],
   "ORG": [
     {
-      "name": "Trump Administration'S",
-      "count": 45,
-      "url": "https://www.cbsnews.com/video/watch-mike-waltz-talks-trump-administrations-plans-in-cuba/",
-      "source": "CBS News"
-    },
-    {
-      "name": "Us Senate",
-      "count": 31,
-      "url": "https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Ai",
-      "count": 20,
-      "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Congress Gives Final Approval",
-      "count": 18,
-      "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+      "name": "Trump White House",
+      "count": 55,
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
       "source": "NY Times"
     },
     {
-      "name": "Trump White House",
-      "count": 13,
-      "url": "https://www.politico.com/news/2026/12/09/vance-gruters-rnc-chair-fight-01203573",
-      "source": "Politico"
+      "name": "Senate Banking Committee",
+      "count": 34,
+      "url": "https://www.nbcnews.com/politics/congress/tim-scott-howard-lutnick-nvidia-megaspeed-chip-smuggling-china-rcna615593",
+      "source": "NBC News"
+    },
+    {
+      "name": "Ai",
+      "count": 24,
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+      "source": "The Guardian"
+    },
+    {
+      "name": "119Th Congress",
+      "count": 14,
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+      "source": "NPR"
     },
     {
       "name": "Guardian",
@@ -162,21 +156,21 @@
       "source": "The Guardian"
     },
     {
-      "name": "Nato",
-      "count": 7,
-      "url": "https://www.wsj.com/articles/suspected-sabotage-of-deep-sea-cable-triggers-first-nato-led-response-337119ba",
-      "source": "Wall St. Journal"
-    },
-    {
-      "name": "Ice",
-      "count": 7,
-      "url": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
-      "source": "Wall St. Journal"
+      "name": "Fda",
+      "count": 8,
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
+      "source": "The Guardian"
     },
     {
       "name": "Timothée Chalamet",
-      "count": 7,
-      "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+      "count": 8,
+      "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-16/dune-part-three-review-timothee-chalamet-zendaya-jason-momoa-anya-taylor-joy-denis-villeneuve",
+      "source": "LA Times"
+    },
+    {
+      "name": "Nfl",
+      "count": 6,
+      "url": "https://www.theguardian.com/sport/live/2026/dec/20/nfl-week-15-bengals-v-panthers-browns-v-giants-ravens-v-steelers-and-more-live",
       "source": "The Guardian"
     },
     {
@@ -184,38 +178,44 @@
       "count": 6,
       "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
       "source": "The Guardian"
+    },
+    {
+      "name": "Gop",
+      "count": 6,
+      "url": "https://www.latimes.com/business/story/2026-12-18/howard-lutnick-just-made-chips-scandal-look-even-worse",
+      "source": "LA Times"
     }
   ],
   "GPE": [
     {
       "name": "Us",
-      "count": 31,
-      "url": "https://www.theguardian.com/world/2026/dec/20/the-empath-strikes-back",
+      "count": 27,
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/ella-bruccoleri-the-other-bennet-sister-becoming-mrs-hayward-interview",
       "source": "The Guardian"
     },
     {
       "name": "U.S. Virgin Islands",
-      "count": 25,
+      "count": 16,
       "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
       "source": "NPR"
     },
     {
       "name": "Uk",
       "count": 13,
-      "url": "https://www.theguardian.com/world/2026/dec/20/the-empath-strikes-back",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/ella-bruccoleri-the-other-bennet-sister-becoming-mrs-hayward-interview",
       "source": "The Guardian"
     },
     {
-      "name": "Russia",
-      "count": 13,
-      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Romania",
+      "name": "Wisconsin",
       "count": 9,
-      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
-      "source": "The Guardian"
+      "url": "https://www.cbsnews.com/video/face-the-nation-spanberger-gottlieb-johnson/",
+      "source": "CBS News"
+    },
+    {
+      "name": "Florida",
+      "count": 8,
+      "url": "https://www.washingtonpost.com/nation/2026/12/19/four-men-arrested-connection-with-shooting-that-killed-florida-camper/",
+      "source": "Washington Post"
     },
     {
       "name": "Israel",
@@ -224,29 +224,29 @@
       "source": "Wall St. Journal"
     },
     {
-      "name": "Ukraine",
-      "count": 8,
-      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
-      "source": "The Guardian"
-    },
-    {
-      "name": "San Francisco",
-      "count": 8,
-      "url": "https://www.theguardian.com/sport/2026/dec/20/devin-haney-liam-paro-fight-report-welterweight-unification-ryan-garcia",
-      "source": "The Guardian"
-    },
-    {
       "name": "Hollywood Hills",
-      "count": 7,
+      "count": 8,
       "url": "https://www.latimes.com/lifestyle/story/2026-11-25/la-home-playboy-casting-agent-recording-studio-stylish-rental-hollywood-hills-west",
       "source": "LA Times"
     },
     {
-      "name": "California",
-      "count": 6,
-      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/20/giant-sequoia-tree-megafires",
+      "name": "Russia",
+      "count": 7,
+      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
       "source": "The Guardian"
+    },
+    {
+      "name": "New York City’S",
+      "count": 7,
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/immigration-restrictions-funerals-visas",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Cuba",
+      "count": 6,
+      "url": "https://www.washingtonpost.com/nation/2026/12/18/judge-forbids-trump-administration-sending-immigrants-guantnamo-bay/",
+      "source": "Washington Post"
     }
   ],
-  "updated": "2026-12-20T13:07:39Z"
+  "updated": "2026-12-20T22:12:11Z"
 };
