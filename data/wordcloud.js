@@ -2,143 +2,93 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "trump",
-    92,
-    "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html"
+    81,
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html"
   ],
   [
     "christmas",
-    59,
-    "https://www.nytimes.com/2026/12/21/weather/christmas-storm-travel-rain-snow.html"
+    42,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/22/ban-elf-on-the-shelf-keep-your-tree-up-until-march-12-hot-takes-christmas-arwa-mahdawi"
   ],
   [
     "president",
-    39,
-    "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html"
-  ],
-  [
-    "game",
-    39,
-    "https://www.theguardian.com/thefilter-us/2025/dec/22/best-family-board-games"
-  ],
-  [
-    "family",
-    32,
-    "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young"
-  ],
-  [
-    "congress",
-    27,
-    "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"
-  ],
-  [
-    "children",
-    27,
-    "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html"
-  ],
-  [
-    "accounts",
-    26,
-    "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html"
+    36,
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html"
   ],
   [
     "holiday",
-    26,
-    "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump"
+    32,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/22/ban-elf-on-the-shelf-keep-your-tree-up-until-march-12-hot-takes-christmas-arwa-mahdawi"
+  ],
+  [
+    "game",
+    27,
+    "https://www.theguardian.com/film/2026/dec/21/angry-birds-movie-3-review-jason-sudeikis-animation"
+  ],
+  [
+    "congress",
+    24,
+    "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html"
   ],
   [
     "gift",
-    26,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/21/mega-drive-dalek-bike-childhood-memories-favourite-christmas-gifts"
-  ],
-  [
-    "season",
-    25,
-    "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump"
-  ],
-  [
-    "senate",
-    23,
-    "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+    24,
+    "https://www.theguardian.com/thefilter-us/2026/dec/20/best-last-minute-holiday-gifts-ideas"
   ],
   [
     "california",
-    23,
-    "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform"
-  ],
-  [
-    "american",
-    21,
-    "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html"
-  ],
-  [
-    "york",
-    21,
-    "https://www.nytimes.com/2026/12/21/nyregion/suny-delhi-gabrielle-becker-missing-person-solved.html"
-  ],
-  [
-    "star",
-    21,
-    "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026"
-  ],
-  [
-    "food",
-    21,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/21/the-greatest-ever-tv-chefs"
-  ],
-  [
-    "frankie",
-    20,
-    "https://www.washingtonpost.com/obituaries/2026/12/21/frankie-valli-four-seasons-frontman-with-mighty-falsetto-dies-92/"
-  ],
-  [
-    "valli",
-    20,
-    "https://www.washingtonpost.com/obituaries/2026/12/21/frankie-valli-four-seasons-frontman-with-mighty-falsetto-dies-92/"
-  ],
-  [
-    "pop",
-    20,
-    "https://www.washingtonpost.com/obituaries/2026/12/21/frankie-valli-four-seasons-frontman-with-mighty-falsetto-dies-92/"
-  ],
-  [
-    "seasons",
-    18,
-    "https://www.washingtonpost.com/obituaries/2026/12/21/frankie-valli-four-seasons-frontman-with-mighty-falsetto-dies-92/"
-  ],
-  [
-    "china",
-    17,
-    "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html"
-  ],
-  [
-    "administration",
-    17,
-    "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html"
-  ],
-  [
-    "social",
-    17,
-    "https://www.nytimes.com/2026/12/21/nyregion/ice-arrest-immigrants-video-recording.html"
-  ],
-  [
-    "million",
-    17,
-    "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
+    22,
+    "https://www.theguardian.com/us-news/2026/dec/22/california-king-tides-high-surf-flooding"
   ],
   [
     "death",
-    17,
+    20,
     "https://www.washingtonpost.com/politics/2026/12/21/buffalo-shooter-convicted-federal-hate-crimes-prosecutors-seek-death-penalty/"
   ],
   [
-    "because",
-    17,
-    "https://www.theguardian.com/global/commentisfree/2026/dec/21/trump-truth-social-posts-2026"
+    "family",
+    20,
+    "https://www.theguardian.com/us-news/2026/dec/22/ice-detention-seatac-airport-release"
   ],
   [
-    "court",
+    "food",
+    20,
+    "https://www.theguardian.com/culture/ng-interactive/2026/dec/22/the-10-best-black-christmas-movies-of-all-time"
+  ],
+  [
+    "social",
+    19,
+    "https://www.theguardian.com/news/2026/dec/22/the-whatsapp-trap-have-hundreds-of-young-people-accused-of-blasphemy-in-pakistan-been-framed"
+  ],
+  [
+    "star",
+    19,
+    "https://www.theguardian.com/environment/2026/dec/22/ducks-geese-force-fed-foie-gras-cages-cowering-soiled"
+  ],
+  [
+    "american",
+    18,
+    "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
+  ],
+  [
+    "red",
+    18,
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html"
+  ],
+  [
+    "military",
+    18,
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
+  ],
+  [
+    "children",
+    18,
+    "https://www.washingtonpost.com/education/2026/12/21/us-parents-are-turning-russian-math-give-their-children-an-edge/"
+  ],
+  [
+    "series",
     17,
-    "https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting"
+    "https://www.theguardian.com/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans"
   ],
   [
     "gifts",
@@ -146,104 +96,149 @@
     "https://www.theguardian.com/thefilter-us/2026/dec/20/best-last-minute-holiday-gifts-ideas"
   ],
   [
-    "parents",
+    "country",
     16,
-    "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html"
-  ],
-  [
-    "full",
-    16,
-    "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
-  ],
-  [
-    "early",
-    16,
-    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
-  ],
-  [
-    "announced",
-    16,
-    "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026"
-  ],
-  [
-    "donald",
-    16,
-    "https://www.theguardian.com/commentisfree/2026/dec/21/trump-declaration-of-independence-history"
-  ],
-  [
-    "games",
-    16,
-    "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform"
-  ],
-  [
-    "kids",
-    16,
-    "https://www.theguardian.com/us-news/2026/dec/21/portland-tatas-for-toys-christmas-donations"
-  ],
-  [
-    "night",
-    15,
-    "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report"
-  ],
-  [
-    "hours",
-    15,
-    "https://www.theguardian.com/sport/2026/dec/21/protect-college-sports-act-ncaa-athletes-rights-pay-transfers"
-  ],
-  [
-    "company",
-    14,
-    "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html"
-  ],
-  [
-    "record",
-    14,
-    "https://www.washingtonpost.com/transportation/2026/12/20/84-month-loan-other-ways-people-are-managing-new-car-sticker-shock/"
-  ],
-  [
-    "film",
-    14,
-    "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026"
-  ],
-  [
-    "feel",
-    14,
-    "https://www.theguardian.com/music/2026/dec/21/under-our-skin-frankie-vallis-10-greatest-recordings"
-  ],
-  [
-    "case",
-    13,
-    "https://www.nytimes.com/2026/12/21/us/us-boat-strike-survivors.html"
-  ],
-  [
-    "spacex",
-    13,
-    "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html"
-  ],
-  [
-    "hospital",
-    13,
-    "https://www.nytimes.com/2026/12/21/us/north-dakota-hospital-switched-birth-lawsuit.html"
-  ],
-  [
-    "already",
-    13,
-    "https://www.washingtonpost.com/politics/2026/12/21/buffalo-shooter-convicted-federal-hate-crimes-prosecutors-seek-death-penalty/"
+    "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html"
   ],
   [
     "political",
+    16,
+    "https://www.washingtonpost.com/dc-md-va/2026/12/21/david-hearn-attorneys-file-federal-tort-claims-act-claim-after-reflecting-pool-arrest/"
+  ],
+  [
+    "era",
+    16,
+    "https://www.washingtonpost.com/education/2026/12/21/us-parents-are-turning-russian-math-give-their-children-an-edge/"
+  ],
+  [
+    "film",
+    16,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/22/ban-elf-on-the-shelf-keep-your-tree-up-until-march-12-hot-takes-christmas-arwa-mahdawi"
+  ],
+  [
+    "season",
+    16,
+    "https://www.theguardian.com/culture/ng-interactive/2026/dec/22/the-10-best-black-christmas-movies-of-all-time"
+  ],
+  [
+    "cross",
+    15,
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html"
+  ],
+  [
+    "war",
+    15,
+    "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html"
+  ],
+  [
+    "democrats",
+    15,
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
+  ],
+  [
+    "full",
+    15,
+    "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
+  ],
+  [
+    "frankie",
+    15,
+    "https://www.washingtonpost.com/obituaries/2026/12/21/frankie-valli-four-seasons-frontman-with-mighty-falsetto-dies-92/"
+  ],
+  [
+    "james",
+    15,
+    "https://www.theguardian.com/sport/2026/dec/22/kevin-durant-nike-lifetime-deal-youth-league"
+  ],
+  [
+    "administration",
+    14,
+    "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html"
+  ],
+  [
+    "million",
+    14,
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html"
+  ],
+  [
+    "iran",
+    14,
+    "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html"
+  ],
+  [
+    "near",
+    14,
+    "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
+  ],
+  [
+    "future",
+    14,
+    "https://www.washingtonpost.com/business/2026/12/21/hate-buying-car-maybe-ai-can-do-it-you/"
+  ],
+  [
+    "pop",
+    14,
+    "https://www.washingtonpost.com/obituaries/2026/12/21/frankie-valli-four-seasons-frontman-with-mighty-falsetto-dies-92/"
+  ],
+  [
+    "early",
+    14,
+    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
+  ],
+  [
+    "ice",
+    14,
+    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
+  ],
+  [
+    "least",
+    14,
+    "https://www.wsj.com/articles/hamas-hostages-israel-gaza-41432124"
+  ],
+  [
+    "donald",
+    14,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/22/ban-elf-on-the-shelf-keep-your-tree-up-until-march-12-hot-takes-christmas-arwa-mahdawi"
+  ],
+  [
+    "games",
+    14,
+    "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform"
+  ],
+  [
+    "black",
+    13,
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html"
+  ],
+  [
+    "republican",
+    13,
+    "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html"
+  ],
+  [
+    "china",
+    13,
+    "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
+  ],
+  [
+    "power",
+    13,
+    "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html"
+  ],
+  [
+    "arrested",
     13,
     "https://www.washingtonpost.com/dc-md-va/2026/12/21/david-hearn-attorneys-file-federal-tort-claims-act-claim-after-reflecting-pool-arrest/"
   ],
   [
-    "party",
+    "valli",
     13,
-    "https://www.washingtonpost.com/obituaries/2026/12/20/father-who-laughed-with-his-entire-body-other-lives-weve-lost/"
+    "https://www.washingtonpost.com/obituaries/2026/12/21/frankie-valli-four-seasons-frontman-with-mighty-falsetto-dies-92/"
   ],
   [
-    "air",
+    "seasons",
     13,
-    "https://www.wsj.com/articles/italy-supports-saudi-arabia-joining-gcap-fighter-jet-program-pm-meloni-says-bbd9cec1"
+    "https://www.washingtonpost.com/obituaries/2026/12/21/frankie-valli-four-seasons-frontman-with-mighty-falsetto-dies-92/"
   ],
   [
     "team",
@@ -251,64 +246,74 @@
     "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
   ],
   [
-    "something",
+    "don",
     13,
-    "https://www.theguardian.com/commentisfree/2026/dec/21/christmas-day-bereavement-husband-grief"
+    "https://www.theguardian.com/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans"
   ],
   [
-    "weekend",
+    "cuba",
     13,
-    "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
+    "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship"
   ],
   [
-    "export",
+    "kids",
+    13,
+    "https://www.theguardian.com/us-news/2026/dec/21/portland-tatas-for-toys-christmas-donations"
+  ],
+  [
+    "presidential",
+    13,
+    "https://www.theguardian.com/global/commentisfree/2026/dec/21/trump-truth-social-posts-2026"
+  ],
+  [
+    "board",
+    13,
+    "https://www.theguardian.com/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace"
+  ],
+  [
+    "americans",
+    12,
+    "https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html"
+  ],
+  [
+    "chinese",
     12,
     "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"
   ],
   [
-    "models",
+    "library",
     12,
-    "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html"
   ],
   [
-    "young",
+    "eisenkot",
     12,
-    "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html"
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
   ],
   [
-    "shares",
+    "senate",
     12,
-    "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html"
+    "https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html"
   ],
   [
-    "north",
+    "sentence",
     12,
-    "https://www.nytimes.com/2026/12/21/us/north-dakota-hospital-switched-birth-lawsuit.html"
+    "https://www.washingtonpost.com/nation/2026/12/22/judge-recommends-luigi-mangione-serve-prison-sentence-maryland/"
   ],
   [
-    "point",
+    "decades",
     12,
-    "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html"
+    "https://www.washingtonpost.com/education/2026/12/21/new-york-school-district-ignored-decades-sexual-harassment-state-ag-says/"
   ],
   [
-    "cold",
+    "killed",
     12,
-    "https://www.nytimes.com/2026/12/21/nyregion/suny-delhi-gabrielle-becker-missing-person-solved.html"
+    "https://www.washingtonpost.com/politics/2026/12/21/buffalo-shooter-convicted-federal-hate-crimes-prosecutors-seek-death-penalty/"
   ],
   [
-    "america",
+    "hollywood",
     12,
-    "https://www.nytimes.com/2026/12/21/opinion/minneapolis-ice-theyre-here-documentary.html"
-  ],
-  [
-    "whose",
-    12,
-    "https://www.washingtonpost.com/obituaries/2026/12/21/frankie-valli-four-seasons-frontman-with-mighty-falsetto-dies-92/"
-  ],
-  [
-    "lost",
-    12,
-    "https://www.washingtonpost.com/obituaries/2026/12/20/father-who-laughed-with-his-entire-body-other-lives-weve-lost/"
+    "https://www.wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de"
   ],
   [
     "released",
@@ -316,29 +321,39 @@
     "https://www.wsj.com/articles/israel-hamas-four-hostages-release-gaza-3ffd66f6"
   ],
   [
-    "several",
+    "young",
     12,
-    "https://www.wsj.com/articles/u-n-and-congolese-troops-struggle-to-halt-lightning-rebel-attack-705b481c"
+    "https://www.theguardian.com/news/2026/dec/22/the-whatsapp-trap-have-hundreds-of-young-people-accused-of-blasphemy-in-pakistan-been-framed"
   ],
   [
-    "series",
+    "travel",
     12,
-    "https://www.theguardian.com/film/2026/dec/21/the-parent-trap-feelgood-movie"
-  ],
-  [
-    "love",
-    12,
-    "https://www.theguardian.com/culture/2026/dec/21/impossible-puzzles-love-triangles-and-corpses-in-the-library-agatha-christies-greatest-mysteries-ranked"
-  ],
-  [
-    "died",
-    12,
-    "https://www.theguardian.com/us-news/2026/dec/21/nj-stafford-shooting-death-toll"
+    "https://www.theguardian.com/us-news/2026/dec/22/us-man-cancer-money-suicide"
   ],
   [
     "video",
     12,
-    "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement"
+    "https://www.theguardian.com/us-news/2026/dec/22/ice-detention-seatac-airport-release"
+  ],
+  [
+    "leaves",
+    12,
+    "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts"
+  ],
+  [
+    "sports",
+    12,
+    "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform"
+  ],
+  [
+    "lives",
+    12,
+    "https://www.theguardian.com/environment/2026/dec/22/ducks-geese-force-fed-foie-gras-cages-cowering-soiled"
+  ],
+  [
+    "culture",
+    12,
+    "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology"
   ],
   [
     "winter",
@@ -346,33 +361,18 @@
     "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis"
   ],
   [
-    "office",
+    "water",
     12,
-    "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case"
+    "https://www.theguardian.com/lifeandstyle/2026/dec/22/houseplant-hacks-does-the-viral-pothos-ring-actually-work"
   ],
   [
-    "board",
-    12,
-    "https://www.theguardian.com/thefilter-us/2025/dec/22/best-family-board-games"
+    "buy",
+    11,
+    "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
   ],
   [
-    "guide",
-    12,
-    "https://www.theguardian.com/thefilter-us/2026/dec/20/best-last-minute-holiday-gifts-ideas"
-  ],
-  [
-    "festive",
-    12,
-    "https://www.theguardian.com/thefilter-us/2026/nov/18/best-cozy-gifts-always-cold-person"
-  ],
-  [
-    "albums",
-    12,
-    "https://www.theguardian.com/music/2026/dec/21/ramblin-jack-elliott-rodeo-woody-guthrie-bob-dylan"
-  ],
-  [
-    "rep",
-    12,
-    "https://www.foxnews.com/politics/lauren-boebert-makes-surprise-exit-from-congress-after-losing-one-colorados-reddest-districts"
+    "headquarters",
+    11,
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html"
   ]
 ];
