@@ -2,20 +2,20 @@
 (window.newsData=window.newsData||{}).entities={
   "ORG": [
     {
-      "name": "Trump Weighs Turning Red Cross",
-      "count": 48,
-      "url": "https://www.today.com/video/trump-weighs-turning-red-cross-hq-into-his-presidential-library-275709509573",
-      "source": "NBC News"
-    },
-    {
       "name": "Ai",
-      "count": 35,
+      "count": 40,
       "url": "https://www.washingtonpost.com/education/2026/12/22/after-dozens-ivy-leaguers-used-ai-cheat-some-confessed-apologized/",
       "source": "Washington Post"
     },
     {
+      "name": "Target For Trump",
+      "count": 40,
+      "url": "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863",
+      "source": "Wall St. Journal"
+    },
+    {
       "name": "The 119Th Congress",
-      "count": 24,
+      "count": 18,
       "url": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
       "source": "NPR"
     },
@@ -26,109 +26,171 @@
       "source": "The Guardian"
     },
     {
-      "name": "Nike",
-      "count": 9,
-      "url": "https://www.theguardian.com/sport/2026/dec/22/kevin-durant-nike-lifetime-deal-youth-league",
+      "name": "The White House",
+      "count": 13,
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
       "source": "The Guardian"
     },
     {
-      "name": "Senate Banking Committee",
-      "count": 9,
-      "url": "https://www.foxnews.com/politics/trump-official-splits-lawmakers-whether-scandal-should-send-him-packing",
-      "source": "Fox News"
+      "name": "Cdc",
+      "count": 12,
+      "url": "https://www.washingtonpost.com/health/2026/12/22/cdc-outlines-strategic-plan-reverse-spread-measles/",
+      "source": "Washington Post"
     },
     {
-      "name": "House Unanimously Votes",
-      "count": 8,
-      "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Ice",
-      "count": 6,
-      "url": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
-      "source": "Wall St. Journal"
-    },
-    {
-      "name": "Nba",
-      "count": 6,
-      "url": "https://www.theguardian.com/sport/2026/dec/22/kevin-durant-nike-lifetime-deal-youth-league",
+      "name": "Nfl",
+      "count": 7,
+      "url": "https://www.theguardian.com/film/2026/dec/22/mr-irrelevant-movie-review-david-corenswet",
       "source": "The Guardian"
     },
     {
-      "name": "The Four Seasons Organization",
-      "count": 6,
-      "url": "https://www.latimes.com/entertainment-arts/music/story/2026-12-20/frankie-valli-dead-four-seasons-jersey-boys",
-      "source": "LA Times"
+      "name": "Wells Was Black",
+      "count": 7,
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/nolan-wells-congressional-investigation",
+      "source": "The Guardian"
+    },
+    {
+      "name": "The Supreme Court",
+      "count": 7,
+      "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+      "source": "The Guardian"
+    },
+    {
+      "name": "The Red Cross",
+      "count": 7,
+      "url": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/",
+      "source": "CBS News"
     }
   ],
   "GPE": [
     {
       "name": "Us",
-      "count": 47,
-      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-      "source": "The Guardian"
+      "count": 45,
+      "url": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
+      "source": "NY Times"
     },
     {
       "name": "U.S.",
-      "count": 29,
-      "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+      "count": 41,
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
       "source": "NY Times"
     },
     {
       "name": "California",
-      "count": 21,
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/california-king-tides-high-surf-flooding",
-      "source": "The Guardian"
+      "count": 17,
+      "url": "https://www.washingtonpost.com/climate-environment/2026/12/22/surfing-mountains-storms-set-up-contest-lake-tahoe/",
+      "source": "Washington Post"
     },
     {
       "name": "Iran",
-      "count": 14,
+      "count": 13,
       "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
       "source": "NY Times"
     },
     {
-      "name": "Cuba",
-      "count": 13,
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
-      "source": "The Guardian"
-    },
-    {
-      "name": "China",
-      "count": 11,
-      "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "West Hollywood",
-      "count": 11,
-      "url": "https://www.latimes.com/california/story/2026-12-22/2-violent-daytime-attacks-within-hours-in-west-hollywood-spur-outcry",
-      "source": "LA Times"
-    },
-    {
-      "name": "Uk",
-      "count": 9,
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-best-year-fashion-1997-cool-britannia-fendi-baguette-bag",
-      "source": "The Guardian"
-    },
-    {
-      "name": "L.A.",
-      "count": 9,
-      "url": "https://www.latimes.com/business/story/2026-12-22/arenas-anastasios-angelopoulos-stumbles-upon-multibillion-dollar-idea-while-studying-at-uc-berkeley",
-      "source": "LA Times"
+      "name": "Florida",
+      "count": 10,
+      "url": "https://www.washingtonpost.com/nation/2026/12/22/young-panther-who-lost-leg-vehicle-strike-is-now-recovering-zoo/",
+      "source": "Washington Post"
     },
     {
       "name": "Israel",
-      "count": 8,
-      "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+      "count": 9,
+      "url": "https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html",
       "source": "NY Times"
+    },
+    {
+      "name": "America",
+      "count": 9,
+      "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Texas",
+      "count": 8,
+      "url": "https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Northern Gaza",
+      "count": 8,
+      "url": "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db",
+      "source": "Wall St. Journal"
+    },
+    {
+      "name": "Washington Dc",
+      "count": 8,
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+      "source": "The Guardian"
+    }
+  ],
+  "PERSON": [
+    {
+      "name": "Donald Trump",
+      "count": 24,
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Gadi Eisenkot",
+      "count": 10,
+      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Jd Vance",
+      "count": 10,
+      "url": "https://www.foxnews.com/media/el-sayed-brushes-off-vance-attacks-says-he-has-swear-me-in-regardless-feud",
+      "source": "Fox News"
+    },
+    {
+      "name": "Janet Malcolm",
+      "count": 8,
+      "url": "https://www.theguardian.com/books/2026/dec/21/the-absent-woman-by-eve-sneider-review-who-was-janet-malcolm",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Lauren Boebert",
+      "count": 6,
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/lauren-boebert-cameo-congress",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Shahid",
+      "count": 6,
+      "url": "https://www.theguardian.com/news/2026/dec/22/the-whatsapp-trap-have-hundreds-of-young-people-accused-of-blasphemy-in-pakistan-been-framed",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Lance Henriksen",
+      "count": 6,
+      "url": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Ray Smith",
+      "count": 6,
+      "url": "https://www.theguardian.com/music/2026/dec/22/my-christmas-ritual-at-this-little-london-jazz-shop-has-brought-so-much-to-my-life",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Jarrod Agen",
+      "count": 5,
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Frankie Valli",
+      "count": 5,
+      "url": "https://www.washingtonpost.com/obituaries/2026/12/21/frankie-valli-four-seasons-frontman-with-mighty-falsetto-dies-92/",
+      "source": "Washington Post"
     }
   ],
   "EVENT": [
     {
-      "name": "Women’S World Cup",
-      "count": 4,
-      "url": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups",
+      "name": "The World Cup",
+      "count": 3,
+      "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
       "source": "The Guardian"
     },
     {
@@ -144,15 +206,15 @@
       "source": "The Guardian"
     },
     {
-      "name": "Year-End Foreign Policy",
-      "count": 1,
-      "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
-      "source": "NY Times"
+      "name": "Super Bowl Lx",
+      "count": 2,
+      "url": "https://www.foxnews.com/outkick-sports/two-fans-stormed-field-super-bowl-lx-plead-guilty-felony-banned-nfl-games",
+      "source": "Fox News"
     },
     {
-      "name": "The 2026",
+      "name": "Microplastics",
       "count": 1,
-      "url": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups",
+      "url": "https://www.theguardian.com/environment/2026/dec/22/sea-turtles-olive-ridley-at-risk-microplastics-eggs",
       "source": "The Guardian"
     },
     {
@@ -174,79 +236,17 @@
       "source": "The Guardian"
     },
     {
-      "name": "The Indiana Pacers",
+      "name": "The Maya Survive",
       "count": 1,
-      "url": "https://www.latimes.com/sports/lakers/story/2026-12-21/los-angeles-lakers-indiana-pacers-nba-game-recap",
-      "source": "LA Times"
+      "url": "https://www.theguardian.com/news/2026/feb/12/apocalypse-no-how-almost-everything-we-thought-we-knew-about-the-maya-is-wrong",
+      "source": "The Guardian"
     },
     {
-      "name": "No Watergate Moment",
+      "name": "New Year'S Day",
       "count": 1,
-      "url": "https://www.latimes.com/politics/story/2026-12-17/viral-videos-at-g20-expose-world-leaders-in-way-public-rarely-gets-to-see",
+      "url": "https://www.latimes.com/business/story/2026-12-21/in-a-monstrous-year-for-copyright-expirations-films-dracula-and-frankenstein-enter-the-public-domain-on-jan-1",
       "source": "LA Times"
     }
   ],
-  "PERSON": [
-    {
-      "name": "Donald Trump",
-      "count": 27,
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/ban-elf-on-the-shelf-keep-your-tree-up-until-march-12-hot-takes-christmas-arwa-mahdawi",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Jd Vance",
-      "count": 11,
-      "url": "https://www.theguardian.com/us-news/video/2026/dec/22/has-jd-vance-blown-his-chance-to-be-president-stateside-with-kai-and-carter",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Frankie Valli",
-      "count": 10,
-      "url": "https://www.washingtonpost.com/obituaries/2026/12/21/frankie-valli-four-seasons-frontman-with-mighty-falsetto-dies-92/",
-      "source": "Washington Post"
-    },
-    {
-      "name": "Janet Malcolm",
-      "count": 8,
-      "url": "https://www.theguardian.com/books/2026/dec/21/the-absent-woman-by-eve-sneider-review-who-was-janet-malcolm",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Lauren Boebert",
-      "count": 7,
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Gadi Eisenkot",
-      "count": 7,
-      "url": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda",
-      "source": "Fox News"
-    },
-    {
-      "name": "Shahid",
-      "count": 6,
-      "url": "https://www.theguardian.com/news/2026/dec/22/the-whatsapp-trap-have-hundreds-of-young-people-accused-of-blasphemy-in-pakistan-been-framed",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Elon Musk",
-      "count": 6,
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Ray Smith",
-      "count": 6,
-      "url": "https://www.theguardian.com/music/2026/dec/22/my-christmas-ritual-at-this-little-london-jazz-shop-has-brought-so-much-to-my-life",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Lebron James",
-      "count": 5,
-      "url": "https://www.theguardian.com/sport/2026/dec/22/kevin-durant-nike-lifetime-deal-youth-league",
-      "source": "The Guardian"
-    }
-  ],
-  "updated": "2026-12-22T14:52:09Z"
+  "updated": "2026-12-22T23:44:14Z"
 };
