@@ -2,128 +2,123 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "trump",
-    74,
-    "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
+    82,
+    "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html"
   ],
   [
     "christmas",
-    35,
-    "https://www.washingtonpost.com/nation/2026/12/22/former-nyc-santacon-organizer-pleads-guilty-tax-fraud/"
-  ],
-  [
-    "president",
-    34,
-    "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
-  ],
-  [
-    "game",
-    33,
-    "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit"
+    52,
+    "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
   ],
   [
     "eastwood",
-    32,
+    47,
     "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
   ],
   [
     "clint",
-    29,
+    38,
     "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
   ],
   [
-    "death",
+    "president",
+    35,
+    "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html"
+  ],
+  [
+    "holiday",
+    34,
+    "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html"
+  ],
+  [
+    "game",
+    32,
+    "https://www.theguardian.com/sport/2026/dec/23/mlb-lockout-salary-cap-baseball-owners-nfl-labor"
+  ],
+  [
+    "director",
+    28,
+    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+  ],
+  [
+    "hollywood",
     27,
-    "https://www.washingtonpost.com/nation/2026/12/22/young-panther-who-lost-leg-vehicle-strike-is-now-recovering-zoo/"
+    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
   ],
   [
     "family",
-    26,
+    24,
     "https://www.washingtonpost.com/immigration/2026/12/22/ice-fires-recruit-who-told-family-he-was-involved-fatal-maine-shooting/"
+  ],
+  [
+    "death",
+    24,
+    "https://www.washingtonpost.com/nation/2026/12/22/young-panther-who-lost-leg-vehicle-strike-is-now-recovering-zoo/"
+  ],
+  [
+    "games",
+    24,
+    "https://www.theguardian.com/games/2026/dec/22/20-best-video-games-of-2026"
   ],
   [
     "country",
     23,
-    "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html"
+    "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html"
   ],
   [
-    "team",
+    "gift",
     23,
-    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
-  ],
-  [
-    "holiday",
-    23,
-    "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology"
-  ],
-  [
-    "series",
-    22,
-    "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html"
-  ],
-  [
-    "food",
-    22,
-    "https://www.theguardian.com/culture/ng-interactive/2026/dec/22/the-10-best-black-christmas-movies-of-all-time"
-  ],
-  [
-    "iran",
-    21,
-    "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
-  ],
-  [
-    "american",
-    21,
-    "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html"
-  ],
-  [
-    "hollywood",
-    19,
-    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
-  ],
-  [
-    "star",
-    19,
-    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
-  ],
-  [
-    "status",
-    19,
-    "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html"
-  ],
-  [
-    "california",
-    19,
-    "https://www.washingtonpost.com/climate-environment/2026/12/22/surfing-mountains-storms-set-up-contest-lake-tahoe/"
-  ],
-  [
-    "political",
-    19,
-    "https://www.washingtonpost.com/dc-md-va/2026/12/21/david-hearn-attorneys-file-federal-tort-claims-act-claim-after-reflecting-pool-arrest/"
+    "https://www.theguardian.com/news/2026/dec/23/mackenzie-scott-gullah-geechee-south-carolina"
   ],
   [
     "actor",
-    19,
-    "https://www.theguardian.com/film/gallery/2026/dec/23/clint-eastwood-photos-gallery-life-in-pictures"
+    22,
+    "https://www.theguardian.com/film/2026/dec/22/clint-eastwood-a-monumental-figure-in-movie-making"
   ],
   [
-    "film",
-    19,
-    "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory"
+    "political",
+    21,
+    "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html"
   ],
   [
-    "social",
+    "series",
+    21,
+    "https://www.theguardian.com/tv-and-radio/2026/dec/23/justine-lupe-pregnancy-sex-anthems-nobody-wants-this"
+  ],
+  [
+    "season",
+    20,
+    "https://www.nytimes.com/2026/12/22/travel/holiday-travel-anxiety-cost.html"
+  ],
+  [
+    "red",
+    20,
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
+  ],
+  [
+    "don",
+    20,
+    "https://www.nytimes.com/2026/12/23/opinion/phone-speaker-tiktok-loud-headphones.html"
+  ],
+  [
+    "team",
+    20,
+    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
+  ],
+  [
+    "democrats",
     19,
-    "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory"
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
   ],
   [
     "died",
     19,
-    "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96"
+    "https://www.theguardian.com/us-news/2026/dec/23/jesus-molina-veya-death-georgia-ice"
   ],
   [
-    "director",
-    18,
-    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+    "food",
+    19,
+    "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest"
   ],
   [
     "decades",
@@ -131,44 +126,29 @@
     "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
   ],
   [
-    "administration",
+    "american",
     18,
-    "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
+    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-career-acting-characters.html"
   ],
   [
-    "dies",
+    "court",
+    18,
+    "https://www.washingtonpost.com/politics/2026/12/23/is-trumps-red-cross-property-deal-legalits-complicated/"
+  ],
+  [
+    "iran",
     17,
-    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
   ],
   [
-    "red",
+    "travel",
     17,
-    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
+    "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html"
   ],
   [
-    "cross",
+    "film",
     17,
-    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
-  ],
-  [
-    "measles",
-    17,
-    "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html"
-  ],
-  [
-    "military",
-    17,
-    "https://www.washingtonpost.com/politics/2026/12/21/congress-votes-ban-prediction-market-bets-war-terrorism-assassinations/"
-  ],
-  [
-    "government",
-    16,
-    "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html"
-  ],
-  [
-    "million",
-    16,
-    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
+    "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory"
   ],
   [
     "congress",
@@ -176,203 +156,223 @@
     "https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifecta.html"
   ],
   [
-    "least",
+    "cross",
     16,
-    "https://www.washingtonpost.com/nation/2026/12/22/utah-parole-board-denies-ruby-franke-parole/"
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
   ],
   [
-    "season",
-    16,
-    "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology"
-  ],
-  [
-    "court",
-    16,
-    "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit"
-  ],
-  [
-    "meeting",
+    "winning",
     15,
-    "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
+    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
   ],
   [
-    "democrats",
+    "york",
+    15,
+    "https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-after-jacky-liang-killing.html"
+  ],
+  [
+    "million",
     15,
     "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
   ],
   [
-    "full",
+    "california",
     15,
-    "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
+    "https://www.nytimes.com/2026/12/23/us/california-napa-christmas-tree-house.html"
   ],
   [
-    "night",
+    "strike",
     15,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/23/justine-lupe-pregnancy-sex-anthems-nobody-wants-this"
+    "https://www.washingtonpost.com/nation/2026/12/22/young-panther-who-lost-leg-vehicle-strike-is-now-recovering-zoo/"
   ],
   [
-    "presidential",
+    "war",
     15,
-    "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale"
+    "https://www.washingtonpost.com/politics/2026/12/21/congress-votes-ban-prediction-market-bets-war-terrorism-assassinations/"
   ],
   [
-    "party",
+    "bill",
     15,
-    "https://www.theguardian.com/music/2026/dec/21/under-our-skin-frankie-vallis-10-greatest-recordings"
+    "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest"
   ],
   [
-    "eisenkot",
-    14,
-    "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
+    "music",
+    15,
+    "https://www.theguardian.com/music/2026/dec/23/readers-favourite-lesser-known-christmas-songs-rare-obscure-music"
   ],
   [
-    "winning",
+    "dies",
     14,
     "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
   ],
   [
-    "america",
+    "star",
     14,
-    "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html"
+    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
   ],
   [
-    "space",
+    "harry",
     14,
-    "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html"
+    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
   ],
   [
-    "judge",
+    "eisenkot",
     14,
-    "https://www.washingtonpost.com/nation/2026/12/22/judge-recommends-luigi-mangione-serve-prison-sentence-maryland/"
+    "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
   ],
   [
-    "war",
+    "israel",
     14,
-    "https://www.washingtonpost.com/politics/2026/12/21/congress-votes-ban-prediction-market-bets-war-terrorism-assassinations/"
+    "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
   ],
   [
-    "agents",
+    "military",
     14,
-    "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated"
+    "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html"
   ],
   [
-    "music",
+    "law",
     14,
-    "https://www.theguardian.com/thefilter-us/2026/dec/22/retradisc-portable-cd-player"
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
   ],
   [
-    "nba",
+    "young",
     14,
-    "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball"
+    "https://www.washingtonpost.com/nation/2026/12/22/young-panther-who-lost-leg-vehicle-strike-is-now-recovering-zoo/"
+  ],
+  [
+    "love",
+    14,
+    "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie"
+  ],
+  [
+    "today",
+    14,
+    "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality"
+  ],
+  [
+    "chips",
+    14,
+    "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest"
   ],
   [
     "board",
     14,
-    "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball"
+    "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var"
   ],
   [
-    "games",
-    14,
-    "https://www.theguardian.com/games/2026/dec/22/20-best-video-games-of-2026"
-  ],
-  [
-    "healthcare",
-    14,
-    "https://www.theguardian.com/us-news/2026/dec/17/health-care-patient-provider-billing-experiences"
-  ],
-  [
-    "israeli",
+    "together",
     13,
-    "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html"
+    "https://www.nytimes.com/2026/12/23/opinion/phone-speaker-tiktok-loud-headphones.html"
   ],
   [
-    "media",
+    "school",
     13,
-    "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html"
+    "https://www.nytimes.com/2026/12/23/us/police-physical-force-houston-schools.html"
   ],
   [
-    "young",
-    13,
-    "https://www.washingtonpost.com/nation/2026/12/22/young-panther-who-lost-leg-vehicle-strike-is-now-recovering-zoo/"
-  ],
-  [
-    "children",
+    "least",
     13,
     "https://www.washingtonpost.com/nation/2026/12/22/utah-parole-board-denies-ruby-franke-parole/"
   ],
   [
-    "black",
+    "full",
     13,
-    "https://www.washingtonpost.com/politics/2026/12/21/buffalo-shooter-convicted-federal-hate-crimes-prosecutors-seek-death-penalty/"
-  ],
-  [
-    "released",
-    13,
-    "https://www.wsj.com/articles/israel-hamas-four-hostages-release-gaza-3ffd66f6"
-  ],
-  [
-    "online",
-    13,
-    "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory"
-  ],
-  [
-    "recipes",
-    13,
-    "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology"
-  ],
-  [
-    "water",
-    13,
-    "https://www.theguardian.com/wellness/2026/dec/22/herbal-tea-healthy"
-  ],
-  [
-    "announced",
-    13,
-    "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96"
-  ],
-  [
-    "control",
-    13,
-    "https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview"
-  ],
-  [
-    "son",
-    13,
-    "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai"
-  ],
-  [
-    "james",
-    13,
-    "https://www.theguardian.com/sport/2026/dec/22/kevin-durant-nike-lifetime-deal-youth-league"
-  ],
-  [
-    "minister",
-    12,
-    "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
-  ],
-  [
-    "forces",
-    12,
-    "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html"
+    "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
   ],
   [
     "china",
-    12,
-    "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html"
+    13,
+    "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863"
   ],
   [
-    "guilty",
-    12,
-    "https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html"
+    "south",
+    13,
+    "https://www.theguardian.com/us-news/2026/dec/23/jesus-molina-veya-death-georgia-ice"
   ],
   [
-    "security",
+    "killed",
     12,
-    "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html"
+    "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
   ],
   [
-    "together",
+    "play",
     12,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/23/justine-lupe-pregnancy-sex-anthems-nobody-wants-this"
+    "https://www.washingtonpost.com/politics/2026/12/23/is-trumps-red-cross-property-deal-legalits-complicated/"
+  ],
+  [
+    "medical",
+    12,
+    "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e"
+  ],
+  [
+    "led",
+    12,
+    "https://www.wsj.com/articles/suspected-sabotage-of-deep-sea-cable-triggers-first-nato-led-response-337119ba"
+  ],
+  [
+    "early",
+    12,
+    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
+  ],
+  [
+    "cold",
+    12,
+    "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather"
+  ],
+  [
+    "culture",
+    12,
+    "https://www.theguardian.com/news/2026/dec/23/mackenzie-scott-gullah-geechee-south-carolina"
+  ],
+  [
+    "video",
+    12,
+    "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var"
+  ],
+  [
+    "presidential",
+    12,
+    "https://www.cbsnews.com/news/2028-presidential-hopefuls-lay-groundwork/"
+  ],
+  [
+    "united",
+    11,
+    "https://www.nytimes.com/article/venezuela-government-us-trump.html"
+  ],
+  [
+    "movies",
+    11,
+    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-career-acting-characters.html"
+  ],
+  [
+    "several",
+    11,
+    "https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html"
+  ],
+  [
+    "library",
+    11,
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
+  ],
+  [
+    "black",
+    11,
+    "https://www.washingtonpost.com/politics/2026/12/21/buffalo-shooter-convicted-federal-hate-crimes-prosecutors-seek-death-penalty/"
+  ],
+  [
+    "chinese",
+    11,
+    "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863"
+  ],
+  [
+    "held",
+    11,
+    "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e"
+  ],
+  [
+    "released",
+    11,
+    "https://www.wsj.com/articles/israel-hamas-four-hostages-release-gaza-3ffd66f6"
   ]
 ];
