@@ -2,17 +2,17 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "trump",
-    82,
-    "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html"
+    94,
+    "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
   ],
   [
     "christmas",
-    52,
-    "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
+    49,
+    "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html"
   ],
   [
     "eastwood",
-    47,
+    43,
     "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
   ],
   [
@@ -21,179 +21,199 @@
     "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
   ],
   [
-    "president",
-    35,
-    "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html"
-  ],
-  [
     "holiday",
-    34,
+    35,
     "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html"
   ],
   [
-    "game",
+    "family",
     32,
+    "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html"
+  ],
+  [
+    "american",
+    30,
+    "https://www.nytimes.com/2026/12/23/opinion/luminos-education-south-sudan.html"
+  ],
+  [
+    "president",
+    29,
+    "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+  ],
+  [
+    "farm",
+    25,
+    "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+  ],
+  [
+    "administration",
+    25,
+    "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html"
+  ],
+  [
+    "game",
+    24,
     "https://www.theguardian.com/sport/2026/dec/23/mlb-lockout-salary-cap-baseball-owners-nfl-labor"
   ],
   [
-    "director",
-    28,
-    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+    "bill",
+    23,
+    "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
   ],
   [
-    "hollywood",
-    27,
-    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+    "democrats",
+    23,
+    "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html"
   ],
   [
-    "family",
-    24,
-    "https://www.washingtonpost.com/immigration/2026/12/22/ice-fires-recruit-who-told-family-he-was-involved-fatal-maine-shooting/"
-  ],
-  [
-    "death",
-    24,
-    "https://www.washingtonpost.com/nation/2026/12/22/young-panther-who-lost-leg-vehicle-strike-is-now-recovering-zoo/"
-  ],
-  [
-    "games",
-    24,
-    "https://www.theguardian.com/games/2026/dec/22/20-best-video-games-of-2026"
+    "league",
+    23,
+    "https://www.theguardian.com/sport/2026/dec/23/mlb-lockout-salary-cap-baseball-owners-nfl-labor"
   ],
   [
     "country",
-    23,
+    22,
     "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html"
   ],
   [
     "gift",
-    23,
-    "https://www.theguardian.com/news/2026/dec/23/mackenzie-scott-gullah-geechee-south-carolina"
-  ],
-  [
-    "actor",
     22,
-    "https://www.theguardian.com/film/2026/dec/22/clint-eastwood-a-monumental-figure-in-movie-making"
+    "https://www.theguardian.com/thefilter-us/2026/dec/23/best-splurge-holiday-foods"
   ],
   [
-    "political",
+    "law",
     21,
-    "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html"
-  ],
-  [
-    "series",
-    21,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/23/justine-lupe-pregnancy-sex-anthems-nobody-wants-this"
-  ],
-  [
-    "season",
-    20,
-    "https://www.nytimes.com/2026/12/22/travel/holiday-travel-anxiety-cost.html"
-  ],
-  [
-    "red",
-    20,
-    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
-  ],
-  [
-    "don",
-    20,
-    "https://www.nytimes.com/2026/12/23/opinion/phone-speaker-tiktok-loud-headphones.html"
-  ],
-  [
-    "team",
-    20,
-    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
-  ],
-  [
-    "democrats",
-    19,
-    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
-  ],
-  [
-    "died",
-    19,
-    "https://www.theguardian.com/us-news/2026/dec/23/jesus-molina-veya-death-georgia-ice"
+    "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
   ],
   [
     "food",
+    21,
+    "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+  ],
+  [
+    "season",
+    21,
+    "https://www.nytimes.com/2026/12/22/travel/holiday-travel-anxiety-cost.html"
+  ],
+  [
+    "games",
+    21,
+    "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino"
+  ],
+  [
+    "director",
     19,
-    "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest"
-  ],
-  [
-    "decades",
-    18,
     "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
   ],
   [
-    "american",
-    18,
-    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-career-acting-characters.html"
+    "china",
+    19,
+    "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
   ],
   [
-    "court",
-    18,
-    "https://www.washingtonpost.com/politics/2026/12/23/is-trumps-red-cross-property-deal-legalits-complicated/"
-  ],
-  [
-    "iran",
-    17,
-    "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
-  ],
-  [
-    "travel",
-    17,
-    "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html"
-  ],
-  [
-    "film",
-    17,
-    "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory"
-  ],
-  [
-    "congress",
-    16,
-    "https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifecta.html"
-  ],
-  [
-    "cross",
-    16,
-    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
-  ],
-  [
-    "winning",
-    15,
-    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
-  ],
-  [
-    "york",
-    15,
-    "https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-after-jacky-liang-killing.html"
-  ],
-  [
-    "million",
-    15,
-    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
+    "democratic",
+    19,
+    "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html"
   ],
   [
     "california",
-    15,
-    "https://www.nytimes.com/2026/12/23/us/california-napa-christmas-tree-house.html"
+    19,
+    "https://www.washingtonpost.com/climate-environment/2026/12/22/surfing-mountains-storms-set-up-contest-lake-tahoe/"
   ],
   [
-    "strike",
-    15,
-    "https://www.washingtonpost.com/nation/2026/12/22/young-panther-who-lost-leg-vehicle-strike-is-now-recovering-zoo/"
+    "york",
+    19,
+    "https://www.washingtonpost.com/education/2026/12/21/new-york-school-district-ignored-decades-sexual-harassment-state-ag-says/"
   ],
   [
-    "war",
-    15,
-    "https://www.washingtonpost.com/politics/2026/12/21/congress-votes-ban-prediction-market-bets-war-terrorism-assassinations/"
+    "dead",
+    18,
+    "https://www.washingtonpost.com/nation/2026/12/23/nypd-says-no-indication-pattern-after-missing-man-found-dead-creek/"
   ],
   [
-    "bill",
+    "hollywood",
+    17,
+    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+  ],
+  [
+    "star",
+    17,
+    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+  ],
+  [
+    "death",
+    17,
+    "https://www.washingtonpost.com/nation/2026/12/23/sister-details-christa-pikes-recovery-after-botched-execution-attempt/"
+  ],
+  [
+    "led",
+    16,
+    "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+  ],
+  [
+    "travel",
+    16,
+    "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html"
+  ],
+  [
+    "judge",
+    16,
+    "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html"
+  ],
+  [
+    "least",
+    16,
+    "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html"
+  ],
+  [
+    "shot",
+    16,
+    "https://www.washingtonpost.com/immigration/2026/12/22/ice-fires-recruit-who-told-family-he-was-involved-fatal-maine-shooting/"
+  ],
+  [
+    "military",
+    16,
+    "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
+  ],
+  [
+    "health",
+    16,
+    "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-10-best-movies"
+  ],
+  [
+    "actor",
+    16,
+    "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-10-best-movies"
+  ],
+  [
+    "don",
+    16,
+    "https://www.theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats"
+  ],
+  [
+    "congress",
     15,
-    "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest"
+    "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html"
+  ],
+  [
+    "political",
+    15,
+    "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html"
+  ],
+  [
+    "united",
+    15,
+    "https://www.nytimes.com/article/venezuela-government-us-trump.html"
+  ],
+  [
+    "ice",
+    15,
+    "https://www.washingtonpost.com/immigration/2026/12/21/how-traffic-stops-are-turning-deadly-during-trumps-deportation-campaign/"
+  ],
+  [
+    "full",
+    15,
+    "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
   ],
   [
     "music",
@@ -201,89 +221,119 @@
     "https://www.theguardian.com/music/2026/dec/23/readers-favourite-lesser-known-christmas-songs-rare-obscure-music"
   ],
   [
-    "dies",
+    "chinese",
     14,
-    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+    "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
   ],
   [
-    "star",
+    "department",
     14,
-    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+    "https://www.nytimes.com/2026/12/23/us/politics/trump-noncitizen-voter-fraud-election.html"
   ],
   [
-    "harry",
+    "government",
     14,
-    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+    "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html"
   ],
   [
-    "eisenkot",
+    "kids",
     14,
-    "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
-  ],
-  [
-    "israel",
-    14,
-    "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
-  ],
-  [
-    "military",
-    14,
-    "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html"
-  ],
-  [
-    "law",
-    14,
-    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
-  ],
-  [
-    "young",
-    14,
-    "https://www.washingtonpost.com/nation/2026/12/22/young-panther-who-lost-leg-vehicle-strike-is-now-recovering-zoo/"
-  ],
-  [
-    "love",
-    14,
-    "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie"
-  ],
-  [
-    "today",
-    14,
-    "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality"
-  ],
-  [
-    "chips",
-    14,
-    "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest"
-  ],
-  [
-    "board",
-    14,
-    "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var"
-  ],
-  [
-    "together",
-    13,
-    "https://www.nytimes.com/2026/12/23/opinion/phone-speaker-tiktok-loud-headphones.html"
+    "https://www.nytimes.com/2026/12/23/opinion/luminos-education-south-sudan.html"
   ],
   [
     "school",
-    13,
-    "https://www.nytimes.com/2026/12/23/us/police-physical-force-houston-schools.html"
+    14,
+    "https://www.nytimes.com/2026/12/23/opinion/luminos-education-south-sudan.html"
   ],
   [
-    "least",
-    13,
-    "https://www.washingtonpost.com/nation/2026/12/22/utah-parole-board-denies-ruby-franke-parole/"
+    "film",
+    14,
+    "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe"
   ],
   [
-    "full",
-    13,
-    "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
+    "because",
+    14,
+    "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe"
   ],
   [
-    "china",
+    "security",
+    14,
+    "https://www.theguardian.com/us-news/2026/dec/23/ice-fires-agent-fatally-shot-colombian-maine"
+  ],
+  [
+    "father",
+    14,
+    "https://www.theguardian.com/commentisfree/2026/dec/23/martin-luther-king-jr-watts-documentary"
+  ],
+  [
+    "baseball",
+    14,
+    "https://www.theguardian.com/sport/2026/dec/23/mlb-lockout-salary-cap-baseball-owners-nfl-labor"
+  ],
+  [
+    "video",
+    14,
+    "https://www.theguardian.com/games/2026/dec/22/20-best-video-games-of-2026"
+  ],
+  [
+    "decades",
     13,
-    "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863"
+    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+  ],
+  [
+    "chips",
+    13,
+    "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
+  ],
+  [
+    "million",
+    13,
+    "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html"
+  ],
+  [
+    "several",
+    13,
+    "https://www.nytimes.com/2026/12/22/travel/holiday-travel-anxiety-cost.html"
+  ],
+  [
+    "children",
+    13,
+    "https://www.nytimes.com/2026/12/23/opinion/luminos-education-south-sudan.html"
+  ],
+  [
+    "young",
+    13,
+    "https://www.washingtonpost.com/nation/2026/12/22/young-panther-who-lost-leg-vehicle-strike-is-now-recovering-zoo/"
+  ],
+  [
+    "sea",
+    13,
+    "https://www.wsj.com/articles/suspected-sabotage-of-deep-sea-cable-triggers-first-nato-led-response-337119ba"
+  ],
+  [
+    "program",
+    13,
+    "https://www.wsj.com/articles/italy-supports-saudi-arabia-joining-gcap-fighter-jet-program-pm-meloni-says-bbd9cec1"
+  ],
+  [
+    "past",
+    13,
+    "https://www.wsj.com/articles/u-n-and-congolese-troops-struggle-to-halt-lightning-rebel-attack-705b481c"
+  ],
+  [
+    "team",
+    13,
+    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
+  ],
+  [
+    "media",
+    13,
+    "https://www.theguardian.com/us-news/ng-interactive/2026/dec/23/conspiracy-theories-list-year-review"
+  ],
+  [
+    "died",
+    13,
+    "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-10-best-movies"
   ],
   [
     "south",
@@ -291,88 +341,38 @@
     "https://www.theguardian.com/us-news/2026/dec/23/jesus-molina-veya-death-georgia-ice"
   ],
   [
-    "killed",
-    12,
-    "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
-  ],
-  [
-    "play",
-    12,
-    "https://www.washingtonpost.com/politics/2026/12/23/is-trumps-red-cross-property-deal-legalits-complicated/"
-  ],
-  [
-    "medical",
-    12,
-    "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e"
-  ],
-  [
-    "led",
-    12,
-    "https://www.wsj.com/articles/suspected-sabotage-of-deep-sea-cable-triggers-first-nato-led-response-337119ba"
-  ],
-  [
-    "early",
-    12,
-    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
+    "nvidia",
+    13,
+    "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest"
   ],
   [
     "cold",
-    12,
+    13,
     "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather"
   ],
   [
-    "culture",
+    "together",
+    13,
+    "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling"
+  ],
+  [
+    "board",
+    13,
+    "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball"
+  ],
+  [
+    "dies",
     12,
-    "https://www.theguardian.com/news/2026/dec/23/mackenzie-scott-gullah-geechee-south-carolina"
+    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
   ],
   [
-    "video",
+    "secretary",
     12,
-    "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var"
+    "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html"
   ],
   [
-    "presidential",
+    "mayor",
     12,
-    "https://www.cbsnews.com/news/2028-presidential-hopefuls-lay-groundwork/"
-  ],
-  [
-    "united",
-    11,
-    "https://www.nytimes.com/article/venezuela-government-us-trump.html"
-  ],
-  [
-    "movies",
-    11,
-    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-career-acting-characters.html"
-  ],
-  [
-    "several",
-    11,
-    "https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html"
-  ],
-  [
-    "library",
-    11,
-    "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
-  ],
-  [
-    "black",
-    11,
-    "https://www.washingtonpost.com/politics/2026/12/21/buffalo-shooter-convicted-federal-hate-crimes-prosecutors-seek-death-penalty/"
-  ],
-  [
-    "chinese",
-    11,
-    "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863"
-  ],
-  [
-    "held",
-    11,
-    "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e"
-  ],
-  [
-    "released",
-    11,
-    "https://www.wsj.com/articles/israel-hamas-four-hostages-release-gaza-3ffd66f6"
+    "https://www.washingtonpost.com/nation/2026/12/23/50-cent-former-mayor-coldwater-kansas-pardoned/"
   ]
 ];
