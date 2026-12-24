@@ -3,20 +3,26 @@
   "PERSON": [
     {
       "name": "Donald Trump",
-      "count": 39,
-      "url": "https://www.theguardian.com/sport/2026/dec/24/the-2026-sports-time-capsule-20-stories-we-want-to-remember",
+      "count": 29,
+      "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
       "source": "The Guardian"
+    },
+    {
+      "name": "Jake Paul Beats Cédric Doumbé",
+      "count": 19,
+      "url": "https://www.foxnews.com/outkick-betting/fanduel-promo-code-bet-1-get-100-jake-paul-beats-cedric-doumbe",
+      "source": "Fox News"
     },
     {
       "name": "Clint Eastwood",
-      "count": 16,
-      "url": "https://www.theguardian.com/film/2026/dec/23/readers-remember-clint-eastwood",
+      "count": 7,
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/clint-eastwood-carmel-california-mayor",
       "source": "The Guardian"
     },
     {
-      "name": "Harry Potter",
-      "count": 8,
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/24/harry-potter-hbo-jk-rowling-world-gender-politics",
+      "name": "Jesus",
+      "count": 7,
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/24/baby-jesus-christmas-nativity",
       "source": "The Guardian"
     },
     {
@@ -26,71 +32,183 @@
       "source": "The Guardian"
     },
     {
-      "name": "Gadi Eisenkot",
-      "count": 6,
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Johan Sebastián Durán Guerrero",
+      "name": "Elizabeth Holmes",
       "count": 5,
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/ice-fires-agent-fatally-shot-colombian-maine",
+      "url": "https://www.theguardian.com/film/2026/dec/24/best-movie-moments-2026",
       "source": "The Guardian"
     },
     {
-      "name": "Jonathan Kolb",
+      "name": "Frankie Valli",
       "count": 5,
-      "url": "https://www.theguardian.com/sport/2026/dec/23/new-york-liberty-jonathan-kolb-arrest-amazon-driver-larceny",
+      "url": "https://www.theguardian.com/music/2026/dec/21/under-our-skin-frankie-vallis-10-greatest-recordings",
       "source": "The Guardian"
     },
     {
-      "name": "Sheikh Hasina",
+      "name": "Jd Vance",
+      "count": 5,
+      "url": "https://www.politico.com/news/2026/12/24/poll-voter-splits-2028-electability-ideology-01227066",
+      "source": "Politico"
+    },
+    {
+      "name": "Harry Potter",
       "count": 4,
-      "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/24/harry-potter-hbo-jk-rowling-world-gender-politics",
       "source": "The Guardian"
     },
     {
-      "name": "John Mcentee",
+      "name": "Sam Altman",
       "count": 4,
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/who-is-john-mcentee-republican",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+      "source": "The Guardian"
+    }
+  ],
+  "GPE": [
+    {
+      "name": "Us",
+      "count": 41,
+      "url": "https://www.theguardian.com/global-development/2026/dec/24/trump-wall-flood-us-mexico-border-skies-light",
       "source": "The Guardian"
     },
     {
-      "name": "Jensen Huang ‘",
-      "count": 4,
-      "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+      "name": "U.S.",
+      "count": 22,
+      "url": "https://www.washingtonpost.com/immigration/2026/12/22/dhs-secretary-markwayne-mullin-urges-somalis-leave-us-voluntarily/",
+      "source": "Washington Post"
+    },
+    {
+      "name": "Ukraine",
+      "count": 16,
+      "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Russia",
+      "count": 14,
+      "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Israel",
+      "count": 12,
+      "url": "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db",
+      "source": "Wall St. Journal"
+    },
+    {
+      "name": "Uk",
+      "count": 12,
+      "url": "https://www.theguardian.com/film/2026/dec/24/ive-never-simultaneously-hated-so-many-characters-but-enjoyed-a-movie-so-much-your-best-films-of-2026",
+      "source": "The Guardian"
+    },
+    {
+      "name": "West Hollywood",
+      "count": 12,
+      "url": "https://www.latimes.com/california/story/2026-12-22/2-violent-daytime-attacks-within-hours-in-west-hollywood-spur-outcry",
+      "source": "LA Times"
+    },
+    {
+      "name": "Singapore",
+      "count": 11,
+      "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Texas",
+      "count": 11,
+      "url": "https://www.washingtonpost.com/nation/2026/12/23/day-service-public-concert-part-hinojosa-inauguration-festivities/",
+      "source": "Washington Post"
+    },
+    {
+      "name": "The United States",
+      "count": 8,
+      "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+      "source": "NY Times"
+    }
+  ],
+  "ORG": [
+    {
+      "name": "Target For Trump",
+      "count": 31,
+      "url": "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863",
+      "source": "Wall St. Journal"
+    },
+    {
+      "name": "Ai",
+      "count": 25,
+      "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Congress",
+      "count": 14,
+      "url": "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/the-guardian-view-on-us-threats-to-havana-trump-wants-an-easy-win-cubans-are-likely-to-lose-either-way",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Guardian",
+      "count": 13,
+      "url": "https://www.theguardian.com/film/2026/dec/24/best-movie-moments-2026",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Nfl",
+      "count": 13,
+      "url": "https://www.theguardian.com/sport/2026/dec/24/ceedee-lamb-dallas-cowboys-nfl-fines-200000",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Clint Eastwood        Clint Eastwood",
+      "count": 9,
+      "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Nba",
+      "count": 9,
+      "url": "https://www.theguardian.com/sport/2026/dec/24/oklahoma-city-thunder-injury-crisis-nba-shai-gilgeous-alexander",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Pentagon Seeks Bigger Role For Industry In Military Cyber Operations",
+      "count": 8,
+      "url": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Nbc News",
+      "count": 8,
+      "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+      "source": "CBS News"
+    },
+    {
+      "name": "Epa",
+      "count": 7,
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
       "source": "The Guardian"
     }
   ],
   "EVENT": [
     {
-      "name": "World Cup",
-      "count": 3,
-      "url": "https://www.theguardian.com/sport/2026/dec/24/the-2026-sports-time-capsule-20-stories-we-want-to-remember",
-      "source": "The Guardian"
+      "name": "The World Cup",
+      "count": 7,
+      "url": "https://www.latimes.com/sports/soccer/story/2026-12-24/u-s-soccer-leagues-suffer-world-cup-hangover-eight-teams-fold",
+      "source": "LA Times"
     },
     {
-      "name": "Hurricane Helene",
+      "name": "Cold War",
       "count": 2,
-      "url": "https://www.washingtonpost.com/health/2026/12/21/two-years-after-hurricane-helene-some-nc-homeowners-secure-buyouts/",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+      "source": "NPR"
+    },
+    {
+      "name": "The Great Depression",
+      "count": 1,
+      "url": "https://www.washingtonpost.com/nation/2026/12/24/when-workers-building-rockefeller-center-set-up-christmas-tree/",
       "source": "Washington Post"
     },
     {
-      "name": "Black Christmas",
-      "count": 2,
-      "url": "https://www.theguardian.com/culture/ng-interactive/2026/dec/22/the-10-best-black-christmas-movies-of-all-time",
-      "source": "The Guardian"
-    },
-    {
-      "name": "New Year’S Eve",
-      "count": 2,
-      "url": "https://thehill.com/homenews/administration/6300750-doj-requests-texas-voter-rolls/",
-      "source": "The Hill"
-    },
-    {
-      "name": "Hurricane Katrina",
+      "name": "Paris Event",
       "count": 1,
-      "url": "https://www.theguardian.com/environment/2026/dec/23/mirliton-squash-new-orleans-hurricane-katrina",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix",
       "source": "The Guardian"
     },
     {
@@ -100,153 +218,35 @@
       "source": "The Guardian"
     },
     {
-      "name": "Microplastics",
+      "name": "Pslf",
       "count": 1,
-      "url": "https://www.theguardian.com/environment/2026/dec/22/sea-turtles-olive-ridley-at-risk-microplastics-eggs",
+      "url": "https://www.theguardian.com/money/2026/dec/24/they-were-promised-student-loan-forgiveness-then-nothing-happened",
       "source": "The Guardian"
     },
     {
-      "name": "New Year'S Day",
+      "name": "Iran War",
       "count": 1,
-      "url": "https://www.latimes.com/business/story/2026-12-21/in-a-monstrous-year-for-copyright-expirations-films-dracula-and-frankenstein-enter-the-public-domain-on-jan-1",
+      "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Black Friday     I Am",
+      "count": 1,
+      "url": "https://www.theguardian.com/thefilter-us/2025/oct/01/best-best-bath-towels-us",
+      "source": "The Guardian"
+    },
+    {
+      "name": "L.A. Summer Olympics",
+      "count": 1,
+      "url": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
       "source": "LA Times"
     },
     {
-      "name": "World Cups",
+      "name": "Summer Games",
       "count": 1,
-      "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-23/netflix-world-cup-deal-lawmakers-free-tv",
-      "source": "LA Times"
-    },
-    {
-      "name": "No Watergate Moment",
-      "count": 1,
-      "url": "https://www.latimes.com/politics/story/2026-12-17/viral-videos-at-g20-expose-world-leaders-in-way-public-rarely-gets-to-see",
+      "url": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
       "source": "LA Times"
     }
   ],
-  "GPE": [
-    {
-      "name": "Us",
-      "count": 52,
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/jesus-molina-veya-death-georgia-ice",
-      "source": "The Guardian"
-    },
-    {
-      "name": "U.S.",
-      "count": 34,
-      "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "China",
-      "count": 21,
-      "url": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Ukraine",
-      "count": 19,
-      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Texas",
-      "count": 15,
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-winter-storms-christmas",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Hollywood Bowl",
-      "count": 15,
-      "url": "https://www.latimes.com/lifestyle/image/story/2026-08-11/los-angeles-ballet-rehearsals",
-      "source": "LA Times"
-    },
-    {
-      "name": "California",
-      "count": 13,
-      "url": "https://www.washingtonpost.com/climate-environment/2026/12/22/surfing-mountains-storms-set-up-contest-lake-tahoe/",
-      "source": "Washington Post"
-    },
-    {
-      "name": "Israel",
-      "count": 11,
-      "url": "https://www.nytimes.com/2026/12/24/opinion/israel-eisenkot-democracy.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Russia",
-      "count": 11,
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Brooklyn",
-      "count": 9,
-      "url": "https://www.washingtonpost.com/nation/2026/12/23/nypd-says-no-indication-pattern-after-missing-man-found-dead-creek/",
-      "source": "Washington Post"
-    }
-  ],
-  "ORG": [
-    {
-      "name": "Trump Administration Effort",
-      "count": 55,
-      "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Ai",
-      "count": 27,
-      "url": "https://www.washingtonpost.com/education/2026/12/22/after-dozens-ivy-leaguers-used-ai-cheat-some-confessed-apologized/",
-      "source": "Washington Post"
-    },
-    {
-      "name": "The Us Congress",
-      "count": 19,
-      "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Clint Eastwood        Clint Eastwood",
-      "count": 16,
-      "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Guardian",
-      "count": 15,
-      "url": "https://www.theguardian.com/music/2026/dec/23/readers-favourite-lesser-known-christmas-songs-rare-obscure-music",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Nfl",
-      "count": 9,
-      "url": "https://www.theguardian.com/sport/2026/dec/23/mlb-lockout-salary-cap-baseball-owners-nfl-labor",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Taliban",
-      "count": 8,
-      "url": "https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Nike",
-      "count": 7,
-      "url": "https://www.theguardian.com/sport/2026/dec/22/kevin-durant-nike-lifetime-deal-youth-league",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Nvidia",
-      "count": 7,
-      "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Senate",
-      "count": 7,
-      "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
-      "source": "The Guardian"
-    }
-  ],
-  "updated": "2026-12-24T07:12:06Z"
+  "updated": "2026-12-24T19:27:15Z"
 };
