@@ -2,248 +2,238 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "christmas",
-    121,
-    "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html"
+    152,
+    "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html"
   ],
   [
     "trump",
-    83,
-    "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html"
+    68,
+    "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html"
   ],
   [
     "holiday",
-    35,
-    "https://www.washingtonpost.com/nation/2026/12/24/storm-disrupts-holiday-travel-canceling-hundreds-flights-delaying-thousands/"
-  ],
-  [
-    "president",
-    32,
-    "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html"
-  ],
-  [
-    "eve",
-    30,
-    "https://www.washingtonpost.com/world/2026/12/24/earthrise-unplanned-snapshot-that-changed-how-we-see-ourselves/"
+    40,
+    "https://www.nytimes.com/2026/12/25/briefing/christmas-wishes.html"
   ],
   [
     "family",
-    29,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/25/the-gift-that-changed-me-my-mother-made-me-a-recipe-book-for-my-21st-and-gave-me-a-new-sense-of-self"
+    33,
+    "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html"
   ],
   [
-    "game",
+    "political",
     27,
-    "https://www.theguardian.com/sport/2026/dec/25/houston-texans-philadelphia-eagles-marvin-harrison-jr-nfl-christmas-eve"
+    "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans"
+  ],
+  [
+    "president",
+    26,
+    "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html"
   ],
   [
     "food",
+    26,
+    "https://www.washingtonpost.com/nation/2026/12/25/portland-benevolent-curmudgeon-collects-cans-keep-her-neighbors-fed/"
+  ],
+  [
+    "game",
     25,
-    "https://www.theguardian.com/food/2026/dec/25/the-christmas-i-broke-the-rules-i-had-covid-and-spent-the-day-alone-with-a-vegan-cheeseboard"
+    "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026"
   ],
   [
-    "games",
-    24,
-    "https://www.theguardian.com/world/2026/dec/24/if-the-commonwealth-must-change-to-survive-what-could-it-become"
-  ],
-  [
-    "country",
+    "children",
     23,
-    "https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html"
+    "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html"
   ],
   [
     "eastwood",
     23,
-    "https://www.nytimes.com/2026/12/24/opinion/clint-eastwood-bro-culture-white-man.html"
+    "https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html"
   ],
   [
-    "star",
+    "gift",
     23,
-    "https://www.theguardian.com/thefilter-us/2026/dec/24/shop-with-me-gail-simmons"
+    "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia"
   ],
   [
-    "bill",
-    21,
-    "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html"
-  ],
-  [
-    "mother",
-    20,
-    "https://www.washingtonpost.com/business/2026/12/24/spacex-denied-medical-leave-employee-working-80-hour-weeks-lawsuit-claims/"
-  ],
-  [
-    "military",
-    19,
-    "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
-  ],
-  [
-    "because",
-    19,
-    "https://www.theguardian.com/food/2026/dec/25/the-christmas-i-broke-the-rules-i-had-covid-and-spent-the-day-alone-with-a-vegan-cheeseboard"
-  ],
-  [
-    "administration",
-    17,
-    "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html"
-  ],
-  [
-    "hours",
-    17,
-    "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html"
-  ],
-  [
-    "rain",
-    17,
-    "https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html"
-  ],
-  [
-    "clint",
-    17,
-    "https://www.nytimes.com/2026/12/24/opinion/clint-eastwood-bro-culture-white-man.html"
-  ],
-  [
-    "season",
-    17,
-    "https://www.washingtonpost.com/health/2026/12/24/want-an-unforgettable-christmas-heres-what-brain-science-suggests/"
-  ],
-  [
-    "american",
-    17,
-    "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
-  ],
-  [
-    "santa",
-    17,
-    "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality"
-  ],
-  [
-    "films",
-    16,
-    "https://www.nytimes.com/2026/12/24/opinion/clint-eastwood-bro-culture-white-man.html"
-  ],
-  [
-    "children",
-    16,
-    "https://www.washingtonpost.com/nation/2026/12/24/judge-rules-education-dept-wrongly-cut-134m-grants-low-income-students/"
-  ],
-  [
-    "political",
-    16,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix"
+    "games",
+    23,
+    "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026"
   ],
   [
     "music",
-    16,
-    "https://www.theguardian.com/thefilter-us/2026/dec/24/how-to-regift"
+    23,
+    "https://www.theguardian.com/world/2026/dec/25/brazil-carnival-groups-british-invasion-queen-bowie-beatles-blocos"
   ],
   [
-    "democrats",
-    16,
-    "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/the-guardian-view-on-us-threats-to-havana-trump-wants-an-easy-win-cubans-are-likely-to-lose-either-way"
+    "country",
+    20,
+    "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d"
   ],
   [
-    "control",
-    15,
-    "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html"
+    "american",
+    18,
+    "https://www.nytimes.com/2026/12/25/opinion/farm-bill-fuel-prices.html"
+  ],
+  [
+    "films",
+    18,
+    "https://www.washingtonpost.com/nation/2026/12/24/how-hot-frosty-writer-went-horror-films-hallmark-holiday-movies/"
+  ],
+  [
+    "season",
+    18,
+    "https://www.washingtonpost.com/health/2026/12/24/want-an-unforgettable-christmas-heres-what-brain-science-suggests/"
   ],
   [
     "war",
+    17,
+    "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+  ],
+  [
+    "human",
+    17,
+    "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia"
+  ],
+  [
+    "bill",
+    17,
+    "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans"
+  ],
+  [
+    "americans",
+    17,
+    "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
+  ],
+  [
+    "politics",
+    16,
+    "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html"
+  ],
+  [
+    "clint",
+    16,
+    "https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html"
+  ],
+  [
+    "harry",
+    16,
+    "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html"
+  ],
+  [
+    "santa",
+    16,
+    "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html"
+  ],
+  [
+    "travel",
+    16,
+    "https://www.washingtonpost.com/nation/2026/12/24/storm-disrupts-holiday-travel-canceling-hundreds-flights-delaying-thousands/"
+  ],
+  [
+    "message",
     15,
-    "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html"
+    "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
   ],
   [
-    "california",
+    "storm",
     15,
-    "https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html"
+    "https://www.washingtonpost.com/nation/2026/12/24/storm-disrupts-holiday-travel-canceling-hundreds-flights-delaying-thousands/"
   ],
   [
-    "died",
+    "service",
     15,
-    "https://www.nytimes.com/2026/12/24/nyregion/caverly-lee-stringer-dead.html"
-  ],
-  [
-    "film",
-    15,
-    "https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted"
-  ],
-  [
-    "league",
-    15,
-    "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend"
-  ],
-  [
-    "far",
-    15,
-    "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend"
-  ],
-  [
-    "york",
-    14,
-    "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html"
-  ],
-  [
-    "held",
-    14,
-    "https://www.washingtonpost.com/nation/2026/12/24/when-workers-building-rockefeller-center-set-up-christmas-tree/"
+    "https://www.washingtonpost.com/nation/2026/12/23/day-service-public-concert-part-hinojosa-inauguration-festivities/"
   ],
   [
     "gaza",
-    14,
+    15,
     "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
   ],
   [
-    "families",
+    "ukraine",
     14,
-    "https://www.wsj.com/articles/the-next-hostages-to-be-freed-women-whose-hamas-warnings-were-ignored-f17682a0"
+    "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
   ],
   [
-    "don",
+    "kids",
     14,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/24/working-christmas-waiting-tables-holidays"
+    "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html"
+  ],
+  [
+    "mother",
+    14,
+    "https://www.washingtonpost.com/business/2026/12/24/spacex-denied-medical-leave-employee-working-80-hour-weeks-lawsuit-claims/"
+  ],
+  [
+    "administration",
+    14,
+    "https://www.washingtonpost.com/education/2026/12/24/undocumented-students-maryland-qualify-in-state-tuition-judge-rules/"
+  ],
+  [
+    "democrats",
+    14,
+    "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans"
+  ],
+  [
+    "because",
+    14,
+    "https://www.theguardian.com/food/2026/dec/25/the-christmas-i-broke-the-rules-i-had-covid-and-spent-the-day-alone-with-a-vegan-cheeseboard"
   ],
   [
     "something",
     14,
-    "https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes"
+    "https://www.theguardian.com/thefilter-us/2026/dec/25/best-subscription-gifts"
   ],
   [
-    "fans",
-    14,
-    "https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted"
-  ],
-  [
-    "travel",
+    "experts",
     13,
-    "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html"
+    "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html"
   ],
   [
-    "death",
+    "united",
     13,
-    "https://www.washingtonpost.com/nation/2026/12/23/sister-details-christa-pikes-recovery-after-botched-execution-attempt/"
+    "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html"
   ],
   [
-    "already",
+    "intelligence",
     13,
-    "https://www.wsj.com/articles/italy-supports-saudi-arabia-joining-gcap-fighter-jet-program-pm-meloni-says-bbd9cec1"
+    "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html"
   ],
   [
-    "past",
+    "eve",
     13,
-    "https://www.wsj.com/articles/u-n-and-congolese-troops-struggle-to-halt-lightning-rebel-attack-705b481c"
+    "https://www.washingtonpost.com/world/2026/12/24/earthrise-unplanned-snapshot-that-changed-how-we-see-ourselves/"
   ],
   [
-    "donald",
+    "line",
     13,
-    "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia"
+    "https://www.wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de"
   ],
   [
     "series",
     13,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix"
+    "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review"
   ],
   [
-    "kids",
+    "presidential",
     13,
-    "https://www.theguardian.com/thefilter-us/2026/apr/29/anyday-anydeli-container-review"
+    "https://www.theguardian.com/us-news/2026/dec/25/presidential-candidate-books"
+  ],
+  [
+    "today",
+    13,
+    "https://www.theguardian.com/us-news/2026/dec/25/presidential-candidate-books"
+  ],
+  [
+    "don",
+    13,
+    "https://www.theguardian.com/thefilter-us/2026/dec/25/best-subscription-gifts"
+  ],
+  [
+    "star",
+    13,
+    "https://www.theguardian.com/commentisfree/2026/dec/24/the-best-year-umm-kulthum-cairo-1959"
   ],
   [
     "china",
@@ -251,59 +241,64 @@
     "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html"
   ],
   [
-    "despite",
+    "inside",
     12,
-    "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html"
+    "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html"
   ],
   [
-    "judge",
+    "washington",
     12,
-    "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html"
+    "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html"
   ],
   [
-    "workers",
+    "king",
     12,
-    "https://www.washingtonpost.com/nation/2026/12/24/when-workers-building-rockefeller-center-set-up-christmas-tree/"
+    "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html"
   ],
   [
-    "feel",
+    "california",
     12,
-    "https://www.washingtonpost.com/education/2026/12/24/college-republicans-mizzou-boost-focus-christian-nationalism/"
+    "https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html"
   ],
   [
-    "play",
+    "potter",
     12,
-    "https://www.washingtonpost.com/politics/2026/12/23/is-trumps-red-cross-property-deal-legalits-complicated/"
+    "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html"
   ],
   [
-    "early",
+    "love",
     12,
-    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
+    "https://www.washingtonpost.com/nation/2026/12/24/how-hot-frosty-writer-went-horror-films-hallmark-holiday-movies/"
   ],
   [
-    "gift",
+    "rain",
+    12,
+    "https://www.washingtonpost.com/nation/2026/12/24/storm-disrupts-holiday-travel-canceling-hundreds-flights-delaying-thousands/"
+  ],
+  [
+    "military",
+    12,
+    "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
+  ],
+  [
+    "already",
+    12,
+    "https://www.wsj.com/articles/italy-supports-saudi-arabia-joining-gcap-fighter-jet-program-pm-meloni-says-bbd9cec1"
+  ],
+  [
+    "past",
+    12,
+    "https://www.wsj.com/articles/u-n-and-congolese-troops-struggle-to-halt-lightning-rebel-attack-705b481c"
+  ],
+  [
+    "hope",
     12,
     "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia"
   ],
   [
-    "congress",
+    "power",
     12,
-    "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
-  ],
-  [
-    "cuba",
-    12,
-    "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
-  ],
-  [
-    "export",
-    12,
-    "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
-  ],
-  [
-    "government",
-    12,
-    "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal"
+    "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
   ],
   [
     "cold",
@@ -311,9 +306,34 @@
     "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement"
   ],
   [
-    "presidential",
+    "again",
     12,
-    "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building"
+    "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement"
+  ],
+  [
+    "health",
+    12,
+    "https://www.theguardian.com/us-news/2026/dec/25/presidential-candidate-books"
+  ],
+  [
+    "play",
+    12,
+    "https://www.theguardian.com/books/2026/dec/25/childrens-and-teens-roundup-the-best-new-picture-books-and-novels"
+  ],
+  [
+    "favorite",
+    12,
+    "https://www.theguardian.com/thefilter-us/2026/dec/23/best-splurge-holiday-foods"
+  ],
+  [
+    "film",
+    12,
+    "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling"
+  ],
+  [
+    "john",
+    12,
+    "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend"
   ],
   [
     "russia",
@@ -321,19 +341,29 @@
     "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
   ],
   [
-    "friends",
+    "pope",
     11,
-    "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
+    "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html"
   ],
   [
-    "questions",
+    "leo",
     11,
-    "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
+    "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html"
   ],
   [
-    "states",
+    "hours",
     11,
-    "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html"
+    "https://www.washingtonpost.com/nation/2026/12/25/christmas-truce-when-western-front-broke-out-soccer/"
+  ],
+  [
+    "voters",
+    11,
+    "https://www.washingtonpost.com/nation/2026/12/25/doj-wants-texas-voters-personal-information/"
+  ],
+  [
+    "cut",
+    11,
+    "https://www.washingtonpost.com/nation/2026/12/25/portland-benevolent-curmudgeon-collects-cans-keep-her-neighbors-fed/"
   ],
   [
     "rules",
@@ -341,38 +371,8 @@
     "https://www.washingtonpost.com/nation/2026/12/24/judge-rules-education-dept-wrongly-cut-134m-grants-low-income-students/"
   ],
   [
-    "experts",
+    "died",
     11,
-    "https://www.washingtonpost.com/health/2026/12/24/experts-raise-alarm-after-fda-permits-trial-treat-cancer-with-bleach/"
-  ],
-  [
-    "county",
-    11,
-    "https://www.washingtonpost.com/investigations/2026/12/23/people-were-dying-waiting-ambulances-ems-pickens-county-alabama/"
-  ],
-  [
-    "night",
-    11,
-    "https://www.washingtonpost.com/nation/2026/12/23/nypd-says-no-indication-pattern-after-missing-man-found-dead-creek/"
-  ],
-  [
-    "several",
-    11,
-    "https://www.washingtonpost.com/politics/2026/12/23/is-trumps-red-cross-property-deal-legalits-complicated/"
-  ],
-  [
-    "law",
-    11,
-    "https://www.washingtonpost.com/immigration/2026/12/21/how-traffic-stops-are-turning-deadly-during-trumps-deportation-campaign/"
-  ],
-  [
-    "million",
-    11,
-    "https://www.wsj.com/articles/rwanda-backed-rebels-enter-congo-safe-haven-city-aid-hub-09fdccb8"
-  ],
-  [
-    "inside",
-    11,
-    "https://www.wsj.com/articles/rwanda-backed-rebels-enter-congo-safe-haven-city-aid-hub-09fdccb8"
+    "https://www.washingtonpost.com/business/2026/12/24/spacex-denied-medical-leave-employee-working-80-hour-weeks-lawsuit-claims/"
   ]
 ];
