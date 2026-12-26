@@ -3,77 +3,77 @@
   "PERSON": [
     {
       "name": "Donald Trump",
-      "count": 22,
+      "count": 21,
       "url": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia",
       "source": "The Guardian"
     },
     {
-      "name": "Clint Eastwood",
-      "count": 9,
-      "url": "https://www.nytimes.com/2026/12/25/arts/clint-eastwood-movies-oscars.html",
-      "source": "NY Times"
-    },
-    {
       "name": "Harry Potter",
-      "count": 9,
+      "count": 13,
       "url": "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html",
       "source": "NY Times"
     },
     {
-      "name": "Pope Leo",
-      "count": 8,
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Bud Selig",
-      "count": 6,
-      "url": "https://www.theguardian.com/sport/2026/dec/23/mlb-lockout-salary-cap-baseball-owners-nfl-labor",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Luka Doncic",
-      "count": 6,
-      "url": "https://www.latimes.com/sports/lakers/story/2026-12-19/los-angeles-lakers-denver-nuggets-nba-game-recap",
+      "name": "Lebron James",
+      "count": 10,
+      "url": "https://www.latimes.com/sports/lakers/story/2026-12-25/lakers-lebron-james-mirjam-swanson",
       "source": "LA Times"
     },
     {
+      "name": "Bronny James Jr.",
+      "count": 6,
+      "url": "https://www.latimes.com/sports/lakers/story/2026-12-25/lakers-bronny-james-lebron-james-sixers",
+      "source": "LA Times"
+    },
+    {
+      "name": "Jeffrey Epstein",
+      "count": 5,
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Paul Nurse",
+      "count": 5,
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes",
+      "source": "The Guardian"
+    },
+    {
+      "name": "King Charles",
+      "count": 5,
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Josh Allen",
+      "count": 5,
+      "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup",
+      "source": "The Guardian"
+    },
+    {
       "name": "Jd Vance",
-      "count": 6,
-      "url": "https://www.foxnews.com/media/james-carville-says-marco-rubio-more-skill-than-i-thought-ahead-2028-republican-race",
-      "source": "Fox News"
-    },
-    {
-      "name": "Bruce Willis",
-      "count": 6,
-      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/bruce-willis-dementia-battle-update-wife-op-ed-plea-rcna616365",
-      "source": "NBC News"
-    },
-    {
-      "name": "Charles Warns",
       "count": 5,
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Matt Wuerker",
-      "count": 5,
-      "url": "https://www.politico.com/gallery/2026/12/25/the-nations-cartoonists-on-the-week-in-politics-01227303",
+      "url": "https://www.politico.com/news/2026/12/24/poll-voter-splits-2028-electability-ideology-01227066",
       "source": "Politico"
+    },
+    {
+      "name": "Kamala Harris",
+      "count": 4,
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/presidential-candidate-books",
+      "source": "The Guardian"
     }
   ],
   "ORG": [
-    {
-      "name": "Target For Trump",
-      "count": 40,
-      "url": "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863",
-      "source": "Wall St. Journal"
-    },
     {
       "name": "Ai",
       "count": 36,
       "url": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia",
       "source": "The Guardian"
+    },
+    {
+      "name": "Target For Trump",
+      "count": 35,
+      "url": "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863",
+      "source": "Wall St. Journal"
     },
     {
       "name": "Guardian",
@@ -82,46 +82,46 @@
       "source": "The Guardian"
     },
     {
+      "name": "Hbo",
+      "count": 8,
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/24/harry-potter-hbo-jk-rowling-world-gender-politics",
+      "source": "The Guardian"
+    },
+    {
       "name": "Congress",
-      "count": 9,
+      "count": 7,
       "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
       "source": "The Guardian"
     },
     {
-      "name": "Clint Eastwood        Clint Eastwood",
-      "count": 9,
-      "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
+      "name": "Nba",
+      "count": 7,
+      "url": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Pentagon",
+      "count": 6,
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Nfl",
+      "count": 6,
+      "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Clint Eastwood",
+      "count": 6,
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/clint-eastwood-carmel-california-mayor",
       "source": "The Guardian"
     },
     {
       "name": "Gop",
-      "count": 7,
+      "count": 5,
       "url": "https://www.washingtonpost.com/education/2026/12/24/college-republicans-mizzou-boost-focus-christian-nationalism/",
       "source": "Washington Post"
-    },
-    {
-      "name": "Nfl Players Association",
-      "count": 7,
-      "url": "https://www.foxnews.com/outkick-sports/three-nfl-teams-nfl-players-association-wish-fans-happy-holiday-leaving-christmas-out-christmas-day",
-      "source": "Fox News"
-    },
-    {
-      "name": "Santa Claus",
-      "count": 7,
-      "url": "https://www.nbcnews.com/video/santa-tracker-follow-the-sleigh-s-christmas-eve-journey-around-the-globe-275842117932",
-      "source": "NBC News"
-    },
-    {
-      "name": "Nba",
-      "count": 6,
-      "url": "https://www.theguardian.com/sport/2026/dec/24/karl-anthony-towns-new-york-knicks-contract-extension-nba",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Nbc News",
-      "count": 6,
-      "url": "https://www.nbcnews.com/nightly-news/video/there-s-good-news-tonight-amazon-delivery-driver-hides-christmas-gift-275872837965",
-      "source": "NBC News"
     }
   ],
   "GPE": [
@@ -133,57 +133,57 @@
     },
     {
       "name": "U.S.",
-      "count": 26,
+      "count": 25,
       "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
       "source": "NY Times"
     },
     {
-      "name": "China",
-      "count": 12,
-      "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+      "name": "Russia",
+      "count": 22,
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
       "source": "NY Times"
     },
     {
       "name": "Ukraine",
-      "count": 12,
-      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+      "count": 17,
+      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
       "source": "The Guardian"
     },
     {
-      "name": "Russia",
-      "count": 11,
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+      "name": "Cuba",
+      "count": 13,
+      "url": "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/the-guardian-view-on-us-threats-to-havana-trump-wants-an-easy-win-cubans-are-likely-to-lose-either-way",
+      "source": "The Guardian"
+    },
+    {
+      "name": "L.A.",
+      "count": 10,
+      "url": "https://www.latimes.com/travel/story/2026-12-25/sunday-funday-jennette-mccurdy-things-to-do-los-angeles",
+      "source": "LA Times"
+    },
+    {
+      "name": "New York City '",
+      "count": 9,
+      "url": "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/",
+      "source": "The Hill"
+    },
+    {
+      "name": "China",
+      "count": 8,
+      "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
       "source": "NY Times"
     },
     {
-      "name": "West Virginia",
-      "count": 10,
-      "url": "https://www.foxnews.com/us/west-virginia-man-arrested-stealing-semi-truck-tennessee-overturning-pickup-police-say",
-      "source": "Fox News"
-    },
-    {
-      "name": "Northern Gaza",
-      "count": 9,
-      "url": "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db",
-      "source": "Wall St. Journal"
-    },
-    {
       "name": "Washington",
-      "count": 9,
+      "count": 8,
       "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
       "source": "The Guardian"
     },
     {
-      "name": "Serbia",
-      "count": 7,
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Hollywood",
-      "count": 7,
-      "url": "https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html",
-      "source": "NY Times"
+      "name": "Virginia",
+      "count": 8,
+      "url": "https://www.foxnews.com/us/virginia-doctor-shot-beaten-hammer-allegedly-ex-patient-chilling-manifesto-police",
+      "source": "Fox News"
     }
   ],
   "EVENT": [
@@ -194,10 +194,10 @@
       "source": "The Guardian"
     },
     {
-      "name": "Cold War",
+      "name": "New Year’S Eve",
       "count": 2,
-      "url": "https://www.cbsnews.com/video/inside-norads-santa-tracker/",
-      "source": "CBS News"
+      "url": "https://www.theguardian.com/world/2026/dec/26/ukraine-war-briefing-finland-reports-new-suspected-airspace-russian-violation",
+      "source": "The Guardian"
     },
     {
       "name": "The Great Depression",
@@ -206,15 +206,15 @@
       "source": "Washington Post"
     },
     {
-      "name": "Super Bowl",
+      "name": "Tomorrow Always Fingers",
       "count": 1,
-      "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
+      "url": "https://www.theguardian.com/sport/2026/dec/25/frightening-year-sport-mattered-more-than-ever",
       "source": "The Guardian"
     },
     {
-      "name": "Post-Christmas",
+      "name": "Boxing Day",
       "count": 1,
-      "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
+      "url": "https://www.theguardian.com/sport/2026/dec/25/frightening-year-sport-mattered-more-than-ever",
       "source": "The Guardian"
     },
     {
@@ -230,23 +230,17 @@
       "source": "The Guardian"
     },
     {
-      "name": "Boxing Day",
-      "count": 1,
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/what-should-gardeners-do-at-twixmas-take-a-breath-and-relish-the-peace",
-      "source": "The Guardian"
-    },
-    {
       "name": "World Cups",
       "count": 1,
       "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-23/netflix-world-cup-deal-lawmakers-free-tv",
       "source": "LA Times"
     },
     {
-      "name": "New Year’S Eve",
+      "name": "Cold War",
       "count": 1,
-      "url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
-      "source": "The Hill"
+      "url": "https://www.politico.com/video/2026/12/11/vance-and-rubios-cold-war-2252652",
+      "source": "Politico"
     }
   ],
-  "updated": "2026-12-25T19:14:45Z"
+  "updated": "2026-12-26T07:04:16Z"
 };

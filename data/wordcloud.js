@@ -2,68 +2,63 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "christmas",
-    152,
+    130,
     "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html"
   ],
   [
     "trump",
-    68,
-    "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html"
+    59,
+    "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
   ],
   [
     "holiday",
-    40,
-    "https://www.nytimes.com/2026/12/25/briefing/christmas-wishes.html"
+    36,
+    "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
   ],
   [
     "family",
-    33,
-    "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html"
+    30,
+    "https://www.washingtonpost.com/nation/2026/12/25/when-berlin-wall-came-down-christmas-allowing-brief-reunions/"
   ],
   [
     "political",
-    27,
+    29,
     "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans"
   ],
   [
     "president",
-    26,
-    "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html"
+    25,
+    "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
   ],
   [
     "food",
-    26,
+    23,
     "https://www.washingtonpost.com/nation/2026/12/25/portland-benevolent-curmudgeon-collects-cans-keep-her-neighbors-fed/"
   ],
   [
-    "game",
-    25,
-    "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026"
+    "russia",
+    22,
+    "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
   ],
   [
-    "children",
-    23,
-    "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html"
+    "military",
+    22,
+    "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
   ],
   [
-    "eastwood",
-    23,
-    "https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html"
-  ],
-  [
-    "gift",
-    23,
+    "human",
+    21,
     "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia"
   ],
   [
-    "games",
-    23,
-    "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026"
+    "children",
+    20,
+    "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html"
   ],
   [
-    "music",
-    23,
-    "https://www.theguardian.com/world/2026/dec/25/brazil-carnival-groups-british-invasion-queen-bowie-beatles-blocos"
+    "harry",
+    20,
+    "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html"
   ],
   [
     "country",
@@ -71,19 +66,34 @@
     "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d"
   ],
   [
-    "american",
-    18,
-    "https://www.nytimes.com/2026/12/25/opinion/farm-bill-fuel-prices.html"
+    "games",
+    20,
+    "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup"
   ],
   [
     "films",
-    18,
+    19,
     "https://www.washingtonpost.com/nation/2026/12/24/how-hot-frosty-writer-went-horror-films-hallmark-holiday-movies/"
   ],
   [
-    "season",
+    "gift",
+    19,
+    "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia"
+  ],
+  [
+    "music",
+    19,
+    "https://www.theguardian.com/thefilter-us/2026/dec/22/retradisc-portable-cd-player"
+  ],
+  [
+    "game",
+    19,
+    "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026"
+  ],
+  [
+    "ukraine",
     18,
-    "https://www.washingtonpost.com/health/2026/12/24/want-an-unforgettable-christmas-heres-what-brain-science-suggests/"
+    "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
   ],
   [
     "war",
@@ -91,49 +101,24 @@
     "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
   ],
   [
-    "human",
+    "mother",
     17,
-    "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia"
+    "https://www.washingtonpost.com/business/2026/12/24/spacex-denied-medical-leave-employee-working-80-hour-weeks-lawsuit-claims/"
   ],
   [
-    "bill",
-    17,
-    "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans"
-  ],
-  [
-    "americans",
-    17,
-    "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
-  ],
-  [
-    "politics",
-    16,
-    "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html"
-  ],
-  [
-    "clint",
-    16,
-    "https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html"
-  ],
-  [
-    "harry",
+    "potter",
     16,
     "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html"
   ],
   [
-    "santa",
+    "something",
     16,
-    "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html"
+    "https://www.theguardian.com/lifeandstyle/2026/dec/26/the-party-that-went-wrong-quirky-people-and-strong-cocktails-a-terrible-mix-for-christmas-drinks"
   ],
   [
-    "travel",
-    16,
-    "https://www.washingtonpost.com/nation/2026/12/24/storm-disrupts-holiday-travel-canceling-hundreds-flights-delaying-thousands/"
-  ],
-  [
-    "message",
+    "politics",
     15,
-    "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
+    "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html"
   ],
   [
     "storm",
@@ -141,34 +126,34 @@
     "https://www.washingtonpost.com/nation/2026/12/24/storm-disrupts-holiday-travel-canceling-hundreds-flights-delaying-thousands/"
   ],
   [
-    "service",
+    "presidential",
     15,
-    "https://www.washingtonpost.com/nation/2026/12/23/day-service-public-concert-part-hinojosa-inauguration-festivities/"
+    "https://www.theguardian.com/us-news/2026/dec/25/presidential-candidate-books"
   ],
   [
-    "gaza",
-    15,
-    "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
-  ],
-  [
-    "ukraine",
+    "experts",
     14,
-    "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+    "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html"
   ],
   [
-    "kids",
+    "message",
     14,
-    "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html"
+    "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
   ],
   [
-    "mother",
+    "because",
     14,
-    "https://www.washingtonpost.com/business/2026/12/24/spacex-denied-medical-leave-employee-working-80-hour-weeks-lawsuit-claims/"
+    "https://www.theguardian.com/commentisfree/2026/dec/26/marriage-20-years-divorce-advice-reasons-why"
   ],
   [
-    "administration",
+    "series",
     14,
-    "https://www.washingtonpost.com/education/2026/12/24/undocumented-students-maryland-qualify-in-state-tuition-judge-rules/"
+    "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review"
+  ],
+  [
+    "epstein",
+    14,
+    "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans"
   ],
   [
     "democrats",
@@ -176,54 +161,59 @@
     "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans"
   ],
   [
-    "because",
+    "american",
     14,
-    "https://www.theguardian.com/food/2026/dec/25/the-christmas-i-broke-the-rules-i-had-covid-and-spent-the-day-alone-with-a-vegan-cheeseboard"
+    "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
   ],
   [
-    "something",
+    "americans",
     14,
-    "https://www.theguardian.com/thefilter-us/2026/dec/25/best-subscription-gifts"
+    "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
   ],
   [
-    "experts",
+    "john",
+    14,
+    "https://www.theguardian.com/stage/2026/dec/24/adrienne-warren-lynn-nottage-imitation-of-life-interview"
+  ],
+  [
+    "season",
     13,
-    "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html"
+    "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
   ],
   [
-    "united",
+    "east",
     13,
-    "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html"
+    "https://www.washingtonpost.com/nation/2026/12/25/when-berlin-wall-came-down-christmas-allowing-brief-reunions/"
   ],
   [
-    "intelligence",
+    "least",
     13,
-    "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html"
+    "https://www.wsj.com/articles/hamas-hostages-israel-gaza-41432124"
   ],
   [
-    "eve",
-    13,
-    "https://www.washingtonpost.com/world/2026/12/24/earthrise-unplanned-snapshot-that-changed-how-we-see-ourselves/"
-  ],
-  [
-    "line",
-    13,
-    "https://www.wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de"
-  ],
-  [
-    "series",
+    "far",
     13,
     "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review"
   ],
   [
-    "presidential",
+    "power",
+    13,
+    "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs"
+  ],
+  [
+    "son",
     13,
     "https://www.theguardian.com/us-news/2026/dec/25/presidential-candidate-books"
   ],
   [
-    "today",
+    "police",
     13,
-    "https://www.theguardian.com/us-news/2026/dec/25/presidential-candidate-books"
+    "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting"
+  ],
+  [
+    "intelligence",
+    13,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot"
   ],
   [
     "don",
@@ -231,14 +221,24 @@
     "https://www.theguardian.com/thefilter-us/2026/dec/25/best-subscription-gifts"
   ],
   [
-    "star",
-    13,
-    "https://www.theguardian.com/commentisfree/2026/dec/24/the-best-year-umm-kulthum-cairo-1959"
+    "york",
+    12,
+    "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html"
   ],
   [
-    "china",
+    "fire",
     12,
-    "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html"
+    "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+  ],
+  [
+    "administration",
+    12,
+    "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+  ],
+  [
+    "russian",
+    12,
+    "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
   ],
   [
     "inside",
@@ -246,29 +246,14 @@
     "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html"
   ],
   [
-    "washington",
+    "social",
     12,
-    "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html"
+    "https://www.nytimes.com/2026/12/25/opinion/tech-ceos-taste-fashion.html"
   ],
   [
-    "king",
+    "travel",
     12,
-    "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html"
-  ],
-  [
-    "california",
-    12,
-    "https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html"
-  ],
-  [
-    "potter",
-    12,
-    "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html"
-  ],
-  [
-    "love",
-    12,
-    "https://www.washingtonpost.com/nation/2026/12/24/how-hot-frosty-writer-went-horror-films-hallmark-holiday-movies/"
+    "https://www.washingtonpost.com/nation/2026/12/24/storm-disrupts-holiday-travel-canceling-hundreds-flights-delaying-thousands/"
   ],
   [
     "rain",
@@ -276,7 +261,17 @@
     "https://www.washingtonpost.com/nation/2026/12/24/storm-disrupts-holiday-travel-canceling-hundreds-flights-delaying-thousands/"
   ],
   [
-    "military",
+    "coast",
+    12,
+    "https://www.washingtonpost.com/nation/2026/12/24/storm-disrupts-holiday-travel-canceling-hundreds-flights-delaying-thousands/"
+  ],
+  [
+    "service",
+    12,
+    "https://www.washingtonpost.com/nation/2026/12/23/day-service-public-concert-part-hinojosa-inauguration-festivities/"
+  ],
+  [
+    "gaza",
     12,
     "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
   ],
@@ -296,59 +291,49 @@
     "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia"
   ],
   [
-    "power",
+    "book",
+    12,
+    "https://www.theguardian.com/commentisfree/2026/dec/26/marriage-20-years-divorce-advice-reasons-why"
+  ],
+  [
+    "morning",
     12,
     "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
   ],
   [
-    "cold",
+    "mayor",
     12,
-    "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement"
+    "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
   ],
   [
-    "again",
+    "shot",
     12,
-    "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement"
+    "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting"
   ],
   [
-    "health",
+    "late",
     12,
-    "https://www.theguardian.com/us-news/2026/dec/25/presidential-candidate-books"
+    "https://www.theguardian.com/thefilter-us/2026/dec/25/best-subscription-gifts"
   ],
   [
-    "play",
+    "media",
     12,
-    "https://www.theguardian.com/books/2026/dec/25/childrens-and-teens-roundup-the-best-new-picture-books-and-novels"
+    "https://www.theguardian.com/thefilter-us/2026/dec/22/retradisc-portable-cd-player"
   ],
   [
-    "favorite",
+    "king",
     12,
-    "https://www.theguardian.com/thefilter-us/2026/dec/23/best-splurge-holiday-foods"
+    "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human"
   ],
   [
-    "film",
-    12,
-    "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling"
-  ],
-  [
-    "john",
-    12,
-    "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend"
-  ],
-  [
-    "russia",
+    "kids",
     11,
-    "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
+    "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html"
   ],
   [
-    "pope",
+    "santa",
     11,
-    "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html"
-  ],
-  [
-    "leo",
-    11,
-    "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html"
+    "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html"
   ],
   [
     "hours",
@@ -356,23 +341,38 @@
     "https://www.washingtonpost.com/nation/2026/12/25/christmas-truce-when-western-front-broke-out-soccer/"
   ],
   [
-    "voters",
+    "hour",
     11,
-    "https://www.washingtonpost.com/nation/2026/12/25/doj-wants-texas-voters-personal-information/"
-  ],
-  [
-    "cut",
-    11,
-    "https://www.washingtonpost.com/nation/2026/12/25/portland-benevolent-curmudgeon-collects-cans-keep-her-neighbors-fed/"
-  ],
-  [
-    "rules",
-    11,
-    "https://www.washingtonpost.com/nation/2026/12/24/judge-rules-education-dept-wrongly-cut-134m-grants-low-income-students/"
+    "https://www.washingtonpost.com/business/2026/12/24/spacex-denied-medical-leave-employee-working-80-hour-weeks-lawsuit-claims/"
   ],
   [
     "died",
     11,
     "https://www.washingtonpost.com/business/2026/12/24/spacex-denied-medical-leave-employee-working-80-hour-weeks-lawsuit-claims/"
+  ],
+  [
+    "accused",
+    11,
+    "https://www.washingtonpost.com/business/2026/12/24/spacex-denied-medical-leave-employee-working-80-hour-weeks-lawsuit-claims/"
+  ],
+  [
+    "control",
+    11,
+    "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia"
+  ],
+  [
+    "history",
+    11,
+    "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review"
+  ],
+  [
+    "bill",
+    11,
+    "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans"
+  ],
+  [
+    "killed",
+    11,
+    "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
   ]
 ];
