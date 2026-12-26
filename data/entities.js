@@ -3,113 +3,101 @@
   "PERSON": [
     {
       "name": "Donald Trump",
-      "count": 21,
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Harry Potter",
-      "count": 13,
-      "url": "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Lebron James",
-      "count": 10,
-      "url": "https://www.latimes.com/sports/lakers/story/2026-12-25/lakers-lebron-james-mirjam-swanson",
-      "source": "LA Times"
-    },
-    {
-      "name": "Bronny James Jr.",
-      "count": 6,
-      "url": "https://www.latimes.com/sports/lakers/story/2026-12-25/lakers-bronny-james-lebron-james-sixers",
-      "source": "LA Times"
-    },
-    {
-      "name": "Jeffrey Epstein",
-      "count": 5,
+      "count": 17,
       "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
       "source": "The Guardian"
     },
     {
-      "name": "Paul Nurse",
+      "name": "Harry Potter",
+      "count": 9,
+      "url": "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Lebron James",
+      "count": 9,
+      "url": "https://www.latimes.com/sports/lakers/story/2026-12-25/lakers-lebron-james-mirjam-swanson",
+      "source": "LA Times"
+    },
+    {
+      "name": "Vance Makes",
+      "count": 7,
+      "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Jeffrey Epstein",
       "count": 5,
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
       "source": "The Guardian"
     },
     {
-      "name": "King Charles",
+      "name": "Jake Paul",
       "count": 5,
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+      "url": "https://www.theguardian.com/sport/2026/dec/25/jake-paul-retirement-cedric-doumbe-knockout-ksi-boxing",
       "source": "The Guardian"
     },
     {
-      "name": "Josh Allen",
+      "name": "Matt Wuerker",
       "count": 5,
-      "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Jd Vance",
-      "count": 5,
-      "url": "https://www.politico.com/news/2026/12/24/poll-voter-splits-2028-electability-ideology-01227066",
+      "url": "https://www.politico.com/gallery/2026/12/25/the-nations-cartoonists-on-the-week-in-politics-01227303",
       "source": "Politico"
     },
     {
-      "name": "Kamala Harris",
+      "name": "Carla",
       "count": 4,
-      "url": "https://www.theguardian.com/us-news/2026/dec/25/presidential-candidate-books",
+      "url": "https://www.theguardian.com/society/2026/dec/26/she-said-your-eyes-just-took-my-breath-away-the-women-groomed-by-their-female-therapists",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Robert Garcia",
+      "count": 4,
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Tenesha Lewis",
+      "count": 4,
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/black-preppers",
       "source": "The Guardian"
     }
   ],
   "ORG": [
     {
       "name": "Ai",
-      "count": 36,
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia",
-      "source": "The Guardian"
+      "count": 39,
+      "url": "https://www.washingtonpost.com/nation/2026/12/26/she-sold-her-likeness-an-ai-firm-then-watched-her-bot-go-viral/",
+      "source": "Washington Post"
     },
     {
       "name": "Target For Trump",
-      "count": 35,
+      "count": 30,
       "url": "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863",
       "source": "Wall St. Journal"
     },
     {
-      "name": "Guardian",
-      "count": 11,
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Hbo",
-      "count": 8,
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/24/harry-potter-hbo-jk-rowling-world-gender-politics",
-      "source": "The Guardian"
-    },
-    {
       "name": "Congress",
-      "count": 7,
-      "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
+      "count": 12,
+      "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Guardian",
+      "count": 12,
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/black-preppers",
       "source": "The Guardian"
     },
     {
-      "name": "Nba",
+      "name": "El Niño",
       "count": 7,
-      "url": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
+      "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
       "source": "The Guardian"
     },
     {
       "name": "Pentagon",
       "count": 6,
-      "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Nfl",
-      "count": 6,
-      "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup",
-      "source": "The Guardian"
+      "url": "https://www.washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/",
+      "source": "Washington Post"
     },
     {
       "name": "Clint Eastwood",
@@ -118,72 +106,22 @@
       "source": "The Guardian"
     },
     {
-      "name": "Gop",
-      "count": 5,
-      "url": "https://www.washingtonpost.com/education/2026/12/24/college-republicans-mizzou-boost-focus-christian-nationalism/",
-      "source": "Washington Post"
-    }
-  ],
-  "GPE": [
-    {
-      "name": "Us",
-      "count": 34,
-      "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
-      "source": "The Guardian"
-    },
-    {
-      "name": "U.S.",
-      "count": 25,
-      "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Russia",
-      "count": 22,
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Ukraine",
-      "count": 17,
-      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Cuba",
-      "count": 13,
-      "url": "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/the-guardian-view-on-us-threats-to-havana-trump-wants-an-easy-win-cubans-are-likely-to-lose-either-way",
-      "source": "The Guardian"
-    },
-    {
-      "name": "L.A.",
-      "count": 10,
-      "url": "https://www.latimes.com/travel/story/2026-12-25/sunday-funday-jennette-mccurdy-things-to-do-los-angeles",
+      "name": "Hbo",
+      "count": 6,
+      "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-23/with-harry-potter-tv-series-hbo-seeks-to-cast-streaming-spell",
       "source": "LA Times"
     },
     {
-      "name": "New York City '",
-      "count": 9,
-      "url": "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/",
-      "source": "The Hill"
+      "name": "Brandi Carlile",
+      "count": 5,
+      "url": "https://www.cbsnews.com/video/saturday-sessions-brandi-carlile-plays-returning-to-myself/",
+      "source": "CBS News"
     },
     {
-      "name": "China",
-      "count": 8,
-      "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Washington",
-      "count": 8,
-      "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
+      "name": "Nba",
+      "count": 4,
+      "url": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
       "source": "The Guardian"
-    },
-    {
-      "name": "Virginia",
-      "count": 8,
-      "url": "https://www.foxnews.com/us/virginia-doctor-shot-beaten-hammer-allegedly-ex-patient-chilling-manifesto-police",
-      "source": "Fox News"
     }
   ],
   "EVENT": [
@@ -194,16 +132,22 @@
       "source": "The Guardian"
     },
     {
-      "name": "New Year’S Eve",
+      "name": "Hurricane Melissa",
       "count": 2,
-      "url": "https://www.theguardian.com/world/2026/dec/26/ukraine-war-briefing-finland-reports-new-suspected-airspace-russian-violation",
+      "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
       "source": "The Guardian"
     },
     {
-      "name": "The Great Depression",
+      "name": "The Iran War",
       "count": 1,
-      "url": "https://www.washingtonpost.com/nation/2026/12/24/when-workers-building-rockefeller-center-set-up-christmas-tree/",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/",
       "source": "Washington Post"
+    },
+    {
+      "name": "Series",
+      "count": 1,
+      "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+      "source": "The Guardian"
     },
     {
       "name": "Tomorrow Always Fingers",
@@ -236,11 +180,73 @@
       "source": "LA Times"
     },
     {
-      "name": "Cold War",
+      "name": "The Sentinel Icbm",
       "count": 1,
-      "url": "https://www.politico.com/video/2026/12/11/vance-and-rubios-cold-war-2252652",
-      "source": "Politico"
+      "url": "https://www.foxnews.com/opinion/sentinel-icbm-green-light-china-races-expand-nuclear-arsenal",
+      "source": "Fox News"
     }
   ],
-  "updated": "2026-12-26T07:04:16Z"
+  "GPE": [
+    {
+      "name": "Us",
+      "count": 35,
+      "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Cuba",
+      "count": 24,
+      "url": "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/the-guardian-view-on-us-threats-to-havana-trump-wants-an-easy-win-cubans-are-likely-to-lose-either-way",
+      "source": "The Guardian"
+    },
+    {
+      "name": "U.S.",
+      "count": 21,
+      "url": "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d",
+      "source": "Wall St. Journal"
+    },
+    {
+      "name": "Russia",
+      "count": 19,
+      "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Iran",
+      "count": 13,
+      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Ukraine",
+      "count": 12,
+      "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "California",
+      "count": 12,
+      "url": "https://www.washingtonpost.com/nation/2026/12/26/she-sold-her-likeness-an-ai-firm-then-watched-her-bot-go-viral/",
+      "source": "Washington Post"
+    },
+    {
+      "name": "L.A.",
+      "count": 11,
+      "url": "https://www.latimes.com/travel/story/2026-12-25/sunday-funday-jennette-mccurdy-things-to-do-los-angeles",
+      "source": "LA Times"
+    },
+    {
+      "name": "Northern Gaza",
+      "count": 10,
+      "url": "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db",
+      "source": "Wall St. Journal"
+    },
+    {
+      "name": "Italy Supports",
+      "count": 8,
+      "url": "https://www.wsj.com/articles/italy-supports-saudi-arabia-joining-gcap-fighter-jet-program-pm-meloni-says-bbd9cec1",
+      "source": "Wall St. Journal"
+    }
+  ],
+  "updated": "2026-12-26T17:57:37Z"
 };
