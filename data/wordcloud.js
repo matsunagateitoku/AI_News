@@ -2,83 +2,88 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "christmas",
-    73,
-    "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html"
+    56,
+    "https://www.washingtonpost.com/nation/2026/12/25/christmas-truce-when-western-front-broke-out-soccer/"
   ],
   [
     "trump",
-    43,
+    46,
     "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html"
   ],
   [
     "family",
-    31,
+    34,
     "https://www.washingtonpost.com/nation/2026/12/25/when-berlin-wall-came-down-christmas-allowing-brief-reunions/"
+  ],
+  [
+    "military",
+    31,
+    "https://www.washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/"
   ],
   [
     "political",
     29,
-    "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis"
+    "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
   ],
   [
-    "military",
+    "killed",
+    27,
+    "https://www.theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children"
+  ],
+  [
+    "cuba",
     25,
-    "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
+    "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers"
+  ],
+  [
+    "game",
+    24,
+    "https://www.theguardian.com/sport/2026/dec/27/bill-belichick-north-carolina-illinois-dukes-mayo-bowl-college-football"
   ],
   [
     "food",
-    25,
+    23,
     "https://www.washingtonpost.com/nation/2026/12/25/portland-benevolent-curmudgeon-collects-cans-keep-her-neighbors-fed/"
   ],
   [
     "games",
-    24,
+    23,
     "https://www.theguardian.com/thefilter-us/2025/nov/16/best-jigsaw-puzzles-adults-children-us"
   ],
   [
-    "killed",
-    22,
-    "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
-  ],
-  [
-    "russia",
-    20,
-    "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html"
-  ],
-  [
-    "holiday",
-    20,
-    "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html"
-  ],
-  [
     "president",
-    20,
+    21,
     "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
   ],
   [
-    "presidential",
-    19,
-    "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html"
+    "police",
+    20,
+    "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
   ],
   [
-    "something",
-    19,
+    "children",
+    20,
     "https://www.theguardian.com/lifeandstyle/2026/dec/26/what-guardian-journalists-learned-in-2026"
   ],
   [
-    "harry",
-    18,
-    "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html"
+    "holiday",
+    19,
+    "https://www.washingtonpost.com/nation/2026/12/24/how-hot-frosty-writer-went-horror-films-hallmark-holiday-movies/"
   ],
   [
-    "music",
+    "least",
     18,
-    "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human"
+    "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html"
   ],
   [
-    "series",
-    17,
-    "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html"
+    "country",
+    18,
+    "https://www.washingtonpost.com/obituaries/2026/12/26/school-busing-advocate-built-network-civil-rights-researchers/"
+  ],
+  [
+    "something",
+    18,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/27/my-libido-is-high-but-my-wife-sees-sex-as-something-to-cross-off-her-to-do-list"
   ],
   [
     "politics",
@@ -86,79 +91,139 @@
     "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
   ],
   [
-    "cuba",
-    17,
-    "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/the-guardian-view-on-us-threats-to-havana-trump-wants-an-easy-win-cubans-are-likely-to-lose-either-way"
-  ],
-  [
-    "gaza",
+    "presidential",
     16,
-    "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html"
+    "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html"
   ],
   [
-    "least",
-    16,
-    "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html"
-  ],
-  [
-    "potter",
+    "series",
     16,
     "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html"
   ],
   [
-    "california",
+    "democrats",
     16,
-    "https://www.washingtonpost.com/nation/2026/12/26/she-sold-her-likeness-an-ai-firm-then-watched-her-bot-go-viral/"
+    "https://www.washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/"
   ],
   [
-    "country",
+    "fire",
     16,
-    "https://www.washingtonpost.com/obituaries/2026/12/26/school-busing-advocate-built-network-civil-rights-researchers/"
-  ],
-  [
-    "night",
-    16,
-    "https://www.theguardian.com/food/2026/dec/27/christmas-festive-leftovers"
-  ],
-  [
-    "game",
-    16,
-    "https://www.theguardian.com/books/2026/dec/25/childrens-and-teens-roundup-the-best-new-picture-books-and-novels"
-  ],
-  [
-    "children",
-    15,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/26/what-guardian-journalists-learned-in-2026"
+    "https://www.wsj.com/articles/israel-hamas-four-hostages-release-gaza-3ffd66f6"
   ],
   [
     "americans",
-    15,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards"
+    16,
+    "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration"
   ],
   [
-    "democrats",
+    "music",
+    16,
+    "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human"
+  ],
+  [
+    "government",
+    15,
+    "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
+  ],
+  [
+    "israeli",
+    15,
+    "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e"
+  ],
+  [
+    "experts",
+    15,
+    "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans"
+  ],
+  [
+    "harry",
     14,
-    "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html"
+    "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html"
+  ],
+  [
+    "potter",
+    14,
+    "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html"
+  ],
+  [
+    "post",
+    14,
+    "https://www.washingtonpost.com/investigations/2026/12/26/five-takeaways-posts-ambulance-investigation/"
   ],
   [
     "war",
     14,
-    "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html"
+    "https://www.washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/"
   ],
   [
-    "police",
+    "california",
     14,
+    "https://www.washingtonpost.com/nation/2026/12/26/she-sold-her-likeness-an-ai-firm-then-watched-her-bot-go-viral/"
+  ],
+  [
+    "texas",
+    14,
+    "https://www.washingtonpost.com/nation/2026/12/25/doj-wants-texas-voters-personal-information/"
+  ],
+  [
+    "gaza",
+    14,
+    "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
+  ],
+  [
+    "night",
+    14,
+    "https://www.theguardian.com/food/2026/dec/27/christmas-festive-leftovers"
+  ],
+  [
+    "late",
+    14,
+    "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents"
+  ],
+  [
+    "israel",
+    13,
     "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
   ],
   [
+    "early",
+    13,
+    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
+  ],
+  [
     "past",
-    14,
+    13,
     "https://www.wsj.com/articles/u-n-and-congolese-troops-struggle-to-halt-lightning-rebel-attack-705b481c"
   ],
   [
-    "experts",
-    14,
-    "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis"
+    "health",
+    13,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/27/my-libido-is-high-but-my-wife-sees-sex-as-something-to-cross-off-her-to-do-list"
+  ],
+  [
+    "party",
+    13,
+    "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump"
+  ],
+  [
+    "season",
+    13,
+    "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger"
+  ],
+  [
+    "washington",
+    13,
+    "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration"
+  ],
+  [
+    "coast",
+    13,
+    "https://www.theguardian.com/us-news/2026/dec/24/clint-eastwood-carmel-california-mayor"
+  ],
+  [
+    "because",
+    13,
+    "https://www.theguardian.com/food/2026/dec/27/12-best-restaurants-from-2026-grace-dent-reviews"
   ],
   [
     "death",
@@ -166,44 +231,14 @@
     "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
   ],
   [
-    "don",
-    13,
-    "https://www.theguardian.com/commentisfree/2026/dec/26/social-media-addiction-mental-health-evidence"
-  ],
-  [
-    "video",
-    13,
-    "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026"
-  ],
-  [
-    "human",
-    12,
-    "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html"
-  ],
-  [
-    "change",
-    12,
-    "https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html"
-  ],
-  [
     "actor",
     12,
     "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html"
   ],
   [
-    "american",
+    "york",
     12,
-    "https://www.nytimes.com/2026/12/26/opinion/poverty-education-math.html"
-  ],
-  [
-    "kids",
-    12,
-    "https://www.nytimes.com/2026/12/26/opinion/poverty-education-math.html"
-  ],
-  [
-    "texas",
-    12,
-    "https://www.washingtonpost.com/nation/2026/12/25/doj-wants-texas-voters-personal-information/"
+    "https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html"
   ],
   [
     "films",
@@ -211,49 +246,19 @@
     "https://www.washingtonpost.com/nation/2026/12/24/how-hot-frosty-writer-went-horror-films-hallmark-holiday-movies/"
   ],
   [
-    "love",
+    "loss",
     12,
-    "https://www.washingtonpost.com/nation/2026/12/24/how-hot-frosty-writer-went-horror-films-hallmark-holiday-movies/"
+    "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863"
   ],
   [
-    "already",
+    "american",
     12,
-    "https://www.wsj.com/articles/italy-supports-saudi-arabia-joining-gcap-fighter-jet-program-pm-meloni-says-bbd9cec1"
+    "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration"
   ],
   [
-    "fire",
-    12,
-    "https://www.wsj.com/articles/israel-hamas-four-hostages-release-gaza-3ffd66f6"
-  ],
-  [
-    "latest",
-    12,
-    "https://www.wsj.com/articles/the-next-hostages-to-be-freed-women-whose-hamas-warnings-were-ignored-f17682a0"
-  ],
-  [
-    "today",
-    12,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards"
-  ],
-  [
-    "because",
-    12,
-    "https://www.theguardian.com/commentisfree/2026/dec/26/marriage-20-years-divorce-advice-reasons-why"
-  ],
-  [
-    "administration",
+    "congress",
     12,
     "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents"
-  ],
-  [
-    "late",
-    12,
-    "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents"
-  ],
-  [
-    "bill",
-    12,
-    "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans"
   ],
   [
     "board",
@@ -261,34 +266,49 @@
     "https://www.theguardian.com/us-news/2026/dec/27/john-wayne-airport-ronald-reagan-controversy"
   ],
   [
-    "health",
+    "culture",
     12,
-    "https://www.theguardian.com/commentisfree/2026/dec/26/social-media-addiction-mental-health-evidence"
+    "https://www.theguardian.com/culture/audio/2026/dec/27/what-should-you-watch-during-betwixtmas-the-close-up-culture-swap"
   ],
   [
-    "government",
-    11,
-    "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html"
+    "win",
+    12,
+    "https://www.theguardian.com/thefilter-us/2026/dec/26/best-hot-chocolate"
   ],
   [
-    "ukraine",
-    11,
-    "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html"
+    "authorities",
+    12,
+    "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
   ],
   [
-    "israel",
-    11,
-    "https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html"
+    "video",
+    12,
+    "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026"
   ],
   [
-    "million",
+    "history",
     11,
-    "https://www.washingtonpost.com/investigations/2026/12/26/five-takeaways-posts-ambulance-investigation/"
+    "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html"
   ],
   [
-    "loss",
+    "died",
     11,
-    "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863"
+    "https://www.washingtonpost.com/obituaries/2026/12/26/school-busing-advocate-built-network-civil-rights-researchers/"
+  ],
+  [
+    "love",
+    11,
+    "https://www.washingtonpost.com/nation/2026/12/24/how-hot-frosty-writer-went-horror-films-hallmark-holiday-movies/"
+  ],
+  [
+    "soldiers",
+    11,
+    "https://www.washingtonpost.com/nation/2026/12/25/christmas-truce-when-western-front-broke-out-soccer/"
+  ],
+  [
+    "already",
+    11,
+    "https://www.wsj.com/articles/italy-supports-saudi-arabia-joining-gcap-fighter-jet-program-pm-meloni-says-bbd9cec1"
   ],
   [
     "despite",
@@ -296,9 +316,24 @@
     "https://www.wsj.com/articles/shippers-wary-of-red-sea-routes-despite-houthi-pledge-to-end-targeting-4dde35c2"
   ],
   [
-    "young",
+    "strike",
     11,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards"
+    "https://www.wsj.com/articles/jeju-air-crash-probe-focuses-on-engine-damage-after-bird-strike-3bafc2ff"
+  ],
+  [
+    "latest",
+    11,
+    "https://www.wsj.com/articles/the-next-hostages-to-be-freed-women-whose-hamas-warnings-were-ignored-f17682a0"
+  ],
+  [
+    "together",
+    11,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/27/my-libido-is-high-but-my-wife-sees-sex-as-something-to-cross-off-her-to-do-list"
+  ],
+  [
+    "having",
+    11,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/26/what-guardian-journalists-learned-in-2026"
   ],
   [
     "democratic",
@@ -306,73 +341,38 @@
     "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents"
   ],
   [
-    "poll",
-    11,
-    "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
-  ],
-  [
-    "kyiv",
-    11,
-    "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
-  ],
-  [
-    "mayor",
-    11,
-    "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
-  ],
-  [
-    "hope",
-    11,
-    "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio"
-  ],
-  [
     "trust",
     11,
     "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
   ],
   [
-    "black",
+    "kids",
     11,
-    "https://www.theguardian.com/us-news/2026/dec/27/john-wayne-airport-ronald-reagan-controversy"
+    "https://www.theguardian.com/thefilter-us/2025/nov/16/best-jigsaw-puzzles-adults-children-us"
   ],
   [
-    "son",
+    "don",
     11,
-    "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers"
+    "https://www.theguardian.com/commentisfree/2026/dec/26/social-media-addiction-mental-health-evidence"
   ],
   [
-    "car",
+    "bath",
     11,
-    "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany"
+    "https://www.theguardian.com/sport/2026/dec/27/bill-belichick-north-carolina-illinois-dukes-mayo-bowl-college-football"
   ],
   [
-    "coast",
+    "bowl",
     11,
-    "https://www.theguardian.com/environment/2026/dec/26/italy-how-operation-red-deer-bringing-back-endemic-species-rewilding-aoe"
+    "https://www.theguardian.com/sport/2026/dec/27/bill-belichick-north-carolina-illinois-dukes-mayo-bowl-college-football"
   ],
   [
-    "culture",
+    "poll",
     11,
-    "https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026"
+    "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
   ],
   [
     "vance",
     10,
     "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html"
-  ],
-  [
-    "record",
-    10,
-    "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html"
-  ],
-  [
-    "congress",
-    10,
-    "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html"
-  ],
-  [
-    "israeli",
-    10,
-    "https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html"
   ]
 ];
