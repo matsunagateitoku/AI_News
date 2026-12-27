@@ -2,58 +2,58 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "trump",
-    44,
-    "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html"
+    58,
+    "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html"
   ],
   [
     "christmas",
-    37,
+    34,
     "https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out"
   ],
   [
-    "military",
-    32,
-    "https://www.washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/"
+    "president",
+    33,
+    "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html"
   ],
   [
-    "family",
-    29,
-    "https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html"
+    "military",
+    26,
+    "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html"
   ],
   [
     "cuba",
-    27,
-    "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers"
+    25,
+    "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html"
   ],
   [
-    "president",
-    25,
-    "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html"
+    "family",
+    24,
+    "https://www.theguardian.com/us-news/2026/dec/27/oregon-police-fatally-shot-woman-video"
   ],
   [
     "games",
-    23,
-    "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live"
-  ],
-  [
-    "country",
-    22,
-    "https://www.washingtonpost.com/obituaries/2026/12/26/school-busing-advocate-built-network-civil-rights-researchers/"
+    24,
+    "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football"
   ],
   [
     "game",
-    22,
-    "https://www.theguardian.com/sport/2026/dec/27/bill-belichick-north-carolina-illinois-dukes-mayo-bowl-college-football"
+    23,
+    "https://www.theguardian.com/sport/2026/dec/27/nfl-roundup-sunday-football-scores"
   ],
   [
-    "political",
+    "war",
     21,
-    "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
+    "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html"
   ],
   [
     "food",
     21,
-    "https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.html"
+    "https://www.theguardian.com/food/2026/dec/27/top-chefs-predictions"
+  ],
+  [
+    "political",
+    21,
+    "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party"
   ],
   [
     "series",
@@ -61,318 +61,318 @@
     "https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out"
   ],
   [
-    "police",
+    "morning",
+    20,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-party-that-went-wrong-it-started-at-11am-and-no-one-wanted-to-be-there-welcome-to-hell"
+  ],
+  [
+    "night",
     19,
-    "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
-  ],
-  [
-    "because",
-    19,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-resolution-i-kept-i-found-the-secret-to-reading-more-books"
-  ],
-  [
-    "killed",
-    19,
-    "https://www.theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children"
-  ],
-  [
-    "post",
-    17,
-    "https://www.washingtonpost.com/immigration/2026/12/27/rushed-into-job-some-ice-recruits-made-unlawful-arrests-used-deadly-force/"
-  ],
-  [
-    "war",
-    17,
-    "https://www.washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/"
-  ],
-  [
-    "experts",
-    17,
-    "https://www.theguardian.com/society/2026/dec/27/measles-outbreak-vaccination-rates"
-  ],
-  [
-    "presidential",
-    17,
-    "https://www.theguardian.com/us-news/2026/dec/27/ron-desantis-maga-heir"
-  ],
-  [
-    "children",
-    17,
-    "https://www.theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children"
-  ],
-  [
-    "russian",
-    17,
-    "https://www.theguardian.com/world/2026/dec/27/there-is-nothing-left-a-ukrainian-womans-escape-from-russian-occupied-oleshky"
-  ],
-  [
-    "american",
-    16,
-    "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html"
-  ],
-  [
-    "action",
-    16,
-    "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers"
-  ],
-  [
-    "past",
-    15,
-    "https://www.wsj.com/articles/u-n-and-congolese-troops-struggle-to-halt-lightning-rebel-attack-705b481c"
-  ],
-  [
-    "ukraine",
-    14,
-    "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html"
-  ],
-  [
-    "video",
-    14,
-    "https://www.nytimes.com/2026/12/27/briefing/year-in-video.html"
-  ],
-  [
-    "democratic",
-    14,
-    "https://www.washingtonpost.com/politics/2026/12/27/trumps-reshaping-judiciary-is-winding-down-impact-will-last/"
+    "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
   ],
   [
     "democrats",
-    14,
-    "https://www.washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/"
+    18,
+    "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html"
   ],
   [
-    "least",
-    14,
-    "https://www.wsj.com/articles/hamas-hostages-israel-gaza-41432124"
+    "experts",
+    18,
+    "https://www.theguardian.com/food/2026/dec/27/top-chefs-predictions"
   ],
   [
-    "don",
-    14,
+    "american",
+    17,
+    "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html"
+  ],
+  [
+    "israel",
+    17,
+    "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html"
+  ],
+  [
+    "past",
+    17,
+    "https://www.wsj.com/articles/u-n-and-congolese-troops-struggle-to-halt-lightning-rebel-attack-705b481c"
+  ],
+  [
+    "season",
+    17,
+    "https://www.theguardian.com/us-news/2026/dec/28/super-el-nino-california-climate"
+  ],
+  [
+    "because",
+    17,
     "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-resolution-i-kept-i-found-the-secret-to-reading-more-books"
   ],
   [
-    "films",
-    14,
-    "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film"
+    "law",
+    16,
+    "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html"
+  ],
+  [
+    "don",
+    16,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-resolution-i-kept-i-found-the-secret-to-reading-more-books"
   ],
   [
     "party",
-    14,
-    "https://www.theguardian.com/us-news/2026/dec/27/ron-desantis-maga-heir"
+    16,
+    "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party"
   ],
   [
-    "health",
+    "cbs",
+    16,
+    "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-cover-your-chiefs-vs-49ers-bet-up-1500"
+  ],
+  [
+    "country",
+    15,
+    "https://www.washingtonpost.com/obituaries/2026/12/26/school-busing-advocate-built-network-civil-rights-researchers/"
+  ],
+  [
+    "holiday",
+    15,
+    "https://www.theguardian.com/commentisfree/2026/dec/27/new-years-eve-expectations"
+  ],
+  [
+    "police",
+    15,
+    "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+  ],
+  [
+    "nation",
     14,
-    "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages"
+    "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season"
+  ],
+  [
+    "mother",
+    14,
+    "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting"
+  ],
+  [
+    "presidential",
+    14,
+    "https://www.theguardian.com/us-news/2026/dec/27/ron-desantis-maga-heir"
   ],
   [
     "something",
     14,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/27/my-libido-is-high-but-my-wife-sees-sex-as-something-to-cross-off-her-to-do-list"
+    "https://www.theguardian.com/wellness/2026/dec/28/vulva-garden-well-actually"
   ],
   [
-    "music",
+    "late",
     14,
-    "https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026"
+    "https://www.theguardian.com/sport/2026/dec/26/nfl-broncos-bills-pat-bryant-fumble-photo-controversy"
   ],
   [
-    "dementia",
-    13,
-    "https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.html"
+    "children",
+    14,
+    "https://www.theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children"
   ],
   [
-    "death",
+    "bill",
     13,
-    "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html"
+    "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html"
   ],
   [
-    "america",
+    "early",
     13,
-    "https://www.washingtonpost.com/transportation/2026/12/27/last-cheap-new-car-america-is-about-be-sold/"
+    "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html"
   ],
   [
-    "israeli",
+    "california",
     13,
-    "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e"
+    "https://www.washingtonpost.com/nation/2026/12/26/she-sold-her-likeness-an-ai-firm-then-watched-her-bot-go-viral/"
+  ],
+  [
+    "films",
+    13,
+    "https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out"
+  ],
+  [
+    "harry",
+    13,
+    "https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out"
   ],
   [
     "film",
     13,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-resolution-i-kept-i-found-the-secret-to-reading-more-books"
-  ],
-  [
-    "holiday",
-    13,
-    "https://www.theguardian.com/commentisfree/2026/dec/27/new-years-eve-expectations"
-  ],
-  [
-    "night",
-    13,
-    "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
-  ],
-  [
-    "late",
-    13,
-    "https://www.theguardian.com/sport/2026/dec/26/nfl-bengals-colts-commanders-vikings-week-16-roundup"
-  ],
-  [
-    "government",
-    12,
-    "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
-  ],
-  [
-    "play",
-    12,
-    "https://www.washingtonpost.com/lifestyle/2026/12/27/his-service-9-juan-juan-will-rescue-your-cat-if-its-stuck-tree/"
-  ],
-  [
-    "team",
-    12,
-    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
-  ],
-  [
-    "sex",
-    12,
-    "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film"
-  ],
-  [
-    "york",
-    12,
-    "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york"
-  ],
-  [
-    "harry",
-    12,
     "https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out"
-  ],
-  [
-    "lawmakers",
-    12,
-    "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers"
-  ],
-  [
-    "morning",
-    12,
-    "https://www.theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children"
-  ],
-  [
-    "always",
-    12,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/27/nostalgia-is-in-but-constantly-hankering-for-the-past-has-made-me-miserable"
-  ],
-  [
-    "culture",
-    12,
-    "https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026"
-  ],
-  [
-    "russia",
-    11,
-    "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html"
-  ],
-  [
-    "record",
-    11,
-    "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html"
-  ],
-  [
-    "israel",
-    11,
-    "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
-  ],
-  [
-    "minister",
-    11,
-    "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
-  ],
-  [
-    "california",
-    11,
-    "https://www.washingtonpost.com/nation/2026/12/26/she-sold-her-likeness-an-ai-firm-then-watched-her-bot-go-viral/"
-  ],
-  [
-    "change",
-    11,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-resolution-i-kept-i-found-the-secret-to-reading-more-books"
-  ],
-  [
-    "potter",
-    11,
-    "https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out"
-  ],
-  [
-    "florida",
-    11,
-    "https://www.theguardian.com/us-news/2026/dec/27/ron-desantis-maga-heir"
-  ],
-  [
-    "texas",
-    11,
-    "https://www.theguardian.com/us-news/2026/dec/27/ron-desantis-maga-heir"
-  ],
-  [
-    "season",
-    11,
-    "https://www.theguardian.com/thefilter-us/2026/dec/26/best-hot-chocolate"
-  ],
-  [
-    "americans",
-    11,
-    "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration"
-  ],
-  [
-    "congress",
-    11,
-    "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents"
   ],
   [
     "hope",
-    11,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry"
-  ],
-  [
-    "mark",
-    10,
-    "https://www.washingtonpost.com/politics/2026/12/27/trumps-reshaping-judiciary-is-winding-down-impact-will-last/"
-  ],
-  [
-    "died",
-    10,
-    "https://www.washingtonpost.com/obituaries/2026/12/26/school-busing-advocate-built-network-civil-rights-researchers/"
-  ],
-  [
-    "gaza",
-    10,
-    "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
-  ],
-  [
-    "loss",
-    10,
-    "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863"
-  ],
-  [
-    "early",
-    10,
-    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
+    13,
+    "https://www.theguardian.com/food/2026/dec/27/top-chefs-predictions"
   ],
   [
     "books",
-    10,
+    13,
     "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-resolution-i-kept-i-found-the-secret-to-reading-more-books"
+  ],
+  [
+    "donald",
+    13,
+    "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+  ],
+  [
+    "culture",
+    13,
+    "https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026"
+  ],
+  [
+    "music",
+    13,
+    "https://www.theguardian.com/commentisfree/2026/dec/27/secret-tip-christmas-spirit-german-kosmische-music"
+  ],
+  [
+    "death",
+    12,
+    "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html"
+  ],
+  [
+    "powerful",
+    12,
+    "https://www.wsj.com/articles/cocaine-funded-gangs-shake-colombia-years-after-peace-pact-a45a28da"
+  ],
+  [
+    "potter",
+    12,
+    "https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out"
   ],
   [
     "lot",
-    10,
+    12,
     "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-resolution-i-kept-i-found-the-secret-to-reading-more-books"
   ],
   [
-    "really",
-    10,
+    "video",
+    12,
     "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-resolution-i-kept-i-found-the-secret-to-reading-more-books"
   ],
   [
-    "running",
+    "killed",
+    12,
+    "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting"
+  ],
+  [
+    "son",
+    12,
+    "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party"
+  ],
+  [
+    "iran",
+    11,
+    "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html"
+  ],
+  [
+    "arrested",
+    11,
+    "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html"
+  ],
+  [
+    "israeli",
+    11,
+    "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e"
+  ],
+  [
+    "attack",
+    11,
+    "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e"
+  ],
+  [
+    "coast",
+    11,
+    "https://www.theguardian.com/us-news/2026/dec/28/super-el-nino-california-climate"
+  ],
+  [
+    "east",
+    11,
+    "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season"
+  ],
+  [
+    "weekend",
+    11,
+    "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season"
+  ],
+  [
+    "republican",
+    11,
+    "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party"
+  ],
+  [
+    "father",
+    11,
+    "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party"
+  ],
+  [
+    "york",
+    11,
+    "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york"
+  ],
+  [
+    "league",
+    11,
+    "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report"
+  ],
+  [
+    "young",
+    11,
+    "https://www.theguardian.com/sport/2026/dec/27/livvy-dunne-paul-skenes-engagement"
+  ],
+  [
+    "health",
+    11,
+    "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages"
+  ],
+  [
+    "security",
+    11,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-moment-i-knew-new-years-eve-circus"
+  ],
+  [
+    "government",
     10,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-resolution-i-kept-i-found-the-secret-to-reading-more-books"
+    "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html"
+  ],
+  [
+    "leader",
+    10,
+    "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html"
+  ],
+  [
+    "action",
+    10,
+    "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html"
+  ],
+  [
+    "americans",
+    10,
+    "https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.html"
+  ],
+  [
+    "already",
+    10,
+    "https://www.wsj.com/articles/italy-supports-saudi-arabia-joining-gcap-fighter-jet-program-pm-meloni-says-bbd9cec1"
+  ],
+  [
+    "star",
+    10,
+    "https://www.theguardian.com/food/2026/dec/27/top-chefs-predictions"
+  ],
+  [
+    "lost",
+    10,
+    "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+  ],
+  [
+    "sex",
+    10,
+    "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film"
+  ],
+  [
+    "biggest",
+    10,
+    "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film"
   ]
 ];
