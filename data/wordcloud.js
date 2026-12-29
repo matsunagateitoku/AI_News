@@ -3,77 +3,72 @@
   [
     "cuba",
     117,
-    "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html"
+    "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
   ],
   [
     "trump",
-    102,
-    "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
+    104,
+    "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
   ],
   [
     "strikes",
-    50,
-    "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html"
+    61,
+    "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
   ],
   [
     "president",
-    48,
-    "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
-  ],
-  [
-    "christmas",
-    39,
-    "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review"
+    55,
+    "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
   ],
   [
     "military",
-    37,
-    "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html"
-  ],
-  [
-    "war",
-    35,
-    "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html"
+    50,
+    "https://www.washingtonpost.com/nation/2026/12/28/miami-support-us-military-action-cuba-spans-generations/"
   ],
   [
     "cuban",
-    32,
-    "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
+    37,
+    "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
   ],
   [
-    "family",
+    "war",
     31,
-    "https://www.nytimes.com/2026/12/28/us/frontotemporal-dementia-mutation-linde-jacobs.html"
-  ],
-  [
-    "strike",
-    25,
-    "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html"
-  ],
-  [
-    "social",
-    24,
-    "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html"
+    "https://www.wsj.com/articles/trump-says-he-wants-to-clean-out-gaza-send-refugees-to-egypt-and-jordan-d90beccc"
   ],
   [
     "attack",
-    23,
-    "https://www.nytimes.com/2026/12/28/opinion/cuba-attack-trump-congress.html"
+    30,
+    "https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html"
   ],
   [
-    "political",
+    "christmas",
+    29,
+    "https://www.theguardian.com/thefilter-us/2026/dec/28/after-christmas-sales"
+  ],
+  [
+    "family",
+    28,
+    "https://www.nytimes.com/2026/12/28/us/frontotemporal-dementia-mutation-linde-jacobs.html"
+  ],
+  [
+    "havana",
+    26,
+    "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
+  ],
+  [
+    "california",
     23,
-    "https://www.theguardian.com/world/2026/dec/28/serbia-student-movement-president-radomir-saicic-election"
+    "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html"
   ],
   [
     "game",
     23,
-    "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time"
+    "https://www.theguardian.com/sport/2026/dec/28/detroit-lions-new-york-giants-jahmyr-gibbs-monday-night-football"
   ],
   [
-    "california",
+    "political",
     22,
-    "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html"
+    "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html"
   ],
   [
     "games",
@@ -81,14 +76,29 @@
     "https://www.theguardian.com/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba"
   ],
   [
-    "havana",
-    21,
-    "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/"
+    "social",
+    22,
+    "https://www.theguardian.com/commentisfree/2026/dec/29/80-generation-hope-had-it-all-wealth-health-polly-toynbee"
   ],
   [
-    "administration",
+    "miami",
+    21,
+    "https://www.washingtonpost.com/nation/2026/12/28/miami-support-us-military-action-cuba-spans-generations/"
+  ],
+  [
+    "strike",
     20,
-    "https://www.washingtonpost.com/politics/2026/12/28/trump-administration-asks-supreme-court-allow-overhaul-homeless-policy/"
+    "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
+  ],
+  [
+    "killed",
+    20,
+    "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html"
+  ],
+  [
+    "mother",
+    20,
+    "https://www.nytimes.com/2024/12/22/health/frontotemporal-dementia-genetic-mutation-linde-jacobs.html"
   ],
   [
     "early",
@@ -96,139 +106,164 @@
     "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
   ],
   [
-    "food",
-    20,
-    "https://www.theguardian.com/commentisfree/2026/dec/28/trump-cuba-war"
+    "administration",
+    18,
+    "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
+  ],
+  [
+    "country",
+    18,
+    "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
+  ],
+  [
+    "drone",
+    18,
+    "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html"
   ],
   [
     "party",
-    19,
+    18,
     "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html"
   ],
   [
-    "because",
-    19,
-    "https://www.nytimes.com/2026/12/28/us/cold-cases-dna.html"
+    "power",
+    18,
+    "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html"
+  ],
+  [
+    "attacks",
+    18,
+    "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html"
   ],
   [
     "american",
-    19,
+    18,
     "https://www.washingtonpost.com/nation/2026/12/27/this-room-was-once-called-embodiment-american-dream-is-magic-still-alive/"
   ],
   [
-    "donald",
-    19,
-    "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+    "night",
+    18,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/29/the-relationship-that-made-me-miriam-my-fitness-instructor-who-taught-me-the-secret-of-commitment"
+  ],
+  [
+    "because",
+    17,
+    "https://www.nytimes.com/2026/12/28/us/cold-cases-dna.html"
+  ],
+  [
+    "americans",
+    17,
+    "https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html"
   ],
   [
     "law",
-    18,
+    17,
     "https://www.washingtonpost.com/politics/2026/12/28/emboldened-congressional-democrats-are-eager-reshape-supreme-court/"
   ],
   [
     "past",
-    18,
+    17,
     "https://www.wsj.com/articles/u-n-and-congolese-troops-struggle-to-halt-lightning-rebel-attack-705b481c"
   ],
   [
-    "morning",
-    18,
-    "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
-  ],
-  [
-    "international",
-    18,
-    "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks"
-  ],
-  [
-    "media",
+    "ukraine",
     17,
-    "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html"
+    "https://www.theguardian.com/lifeandstyle/2026/dec/28/photographs-defined-2026-stories-behind-them"
   ],
   [
-    "country",
+    "food",
     17,
-    "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d"
+    "https://www.theguardian.com/world/2026/dec/29/violence-against-women-south-africa-johannesburg"
   ],
   [
-    "democrats",
-    16,
-    "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html"
+    "lions",
+    17,
+    "https://www.theguardian.com/sport/2026/dec/28/detroit-lions-new-york-giants-jahmyr-gibbs-monday-night-football"
   ],
   [
-    "attacks",
+    "threat",
     16,
-    "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html"
+    "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
   ],
   [
-    "americans",
+    "hope",
     16,
-    "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html"
+    "https://www.nytimes.com/2026/12/28/us/cold-cases-dna.html"
   ],
   [
-    "something",
+    "released",
     16,
-    "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen"
+    "https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html"
   ],
   [
-    "series",
+    "holiday",
     16,
-    "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
+    "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
   ],
   [
-    "young",
+    "giants",
     16,
-    "https://www.theguardian.com/sport/2026/dec/27/livvy-dunne-paul-skenes-engagement"
+    "https://www.theguardian.com/sport/2026/dec/28/detroit-lions-new-york-giants-jahmyr-gibbs-monday-night-football"
   ],
   [
     "presidential",
     15,
-    "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html"
+    "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html"
   ],
   [
-    "shooting",
+    "authorities",
     15,
-    "https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html"
+    "https://www.nytimes.com/2026/12/29/world/americas/2026-was-a-year-of-gold-fueled-chaos.html"
   ],
   [
-    "miami",
+    "democrats",
     15,
-    "https://www.washingtonpost.com/nation/2026/12/28/miami-support-us-military-action-cuba-spans-generations/"
+    "https://www.washingtonpost.com/politics/2026/12/28/emboldened-congressional-democrats-are-eager-reshape-supreme-court/"
   ],
   [
-    "season",
+    "don",
     15,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026"
+    "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover"
   ],
   [
-    "lost",
+    "feel",
     15,
-    "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype"
+    "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen"
   ],
   [
-    "democratic",
-    14,
-    "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html"
+    "drones",
+    15,
+    "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
   ],
   [
-    "holiday",
-    14,
-    "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html"
+    "little",
+    15,
+    "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
   ],
   [
-    "mother",
-    14,
-    "https://www.nytimes.com/2024/12/22/health/frontotemporal-dementia-genetic-mutation-linde-jacobs.html"
+    "donald",
+    15,
+    "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
   ],
   [
-    "power",
+    "missile",
     14,
-    "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html"
+    "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html"
   ],
   [
-    "hope",
+    "post",
     14,
-    "https://www.nytimes.com/2026/12/28/us/cold-cases-dna.html"
+    "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html"
+  ],
+  [
+    "iran",
+    14,
+    "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html"
+  ],
+  [
+    "death",
+    14,
+    "https://www.nytimes.com/2026/12/28/us/frontotemporal-dementia-mutation-linde-jacobs.html"
   ],
   [
     "temple",
@@ -241,138 +276,103 @@
     "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover"
   ],
   [
-    "iran",
-    14,
-    "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover"
-  ],
-  [
-    "feel",
+    "something",
     14,
     "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen"
   ],
   [
     "government",
     14,
-    "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+    "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
   ],
   [
-    "little",
+    "media",
     14,
-    "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
+    "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks"
   ],
   [
-    "congress",
-    13,
-    "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html"
-  ],
-  [
-    "island",
-    13,
-    "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html"
-  ],
-  [
-    "released",
-    13,
-    "https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html"
-  ],
-  [
-    "authorities",
-    13,
-    "https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html"
-  ],
-  [
-    "don",
-    13,
-    "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover"
-  ],
-  [
-    "killed",
-    13,
-    "https://www.theguardian.com/sport/2026/dec/28/pedro-montero-marlins-pitcher-dies-mlb"
-  ],
-  [
-    "love",
-    12,
-    "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html"
-  ],
-  [
-    "loss",
-    12,
-    "https://www.washingtonpost.com/health/2026/12/28/clue-rare-glp-1-linked-vision-loss-may-be-visible-during-an-eye-exam/"
-  ],
-  [
-    "remain",
-    12,
-    "https://www.washingtonpost.com/transportation/2026/12/27/last-cheap-new-car-america-is-about-be-sold/"
-  ],
-  [
-    "already",
-    12,
-    "https://www.wsj.com/articles/italy-supports-saudi-arabia-joining-gcap-fighter-jet-program-pm-meloni-says-bbd9cec1"
-  ],
-  [
-    "star",
-    12,
-    "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen"
-  ],
-  [
-    "film",
-    12,
-    "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen"
-  ],
-  [
-    "black",
-    12,
-    "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review"
+    "russian",
+    14,
+    "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland"
   ],
   [
     "video",
-    12,
-    "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time"
+    14,
+    "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland"
   ],
   [
-    "night",
-    12,
-    "https://www.theguardian.com/sport/2026/dec/28/jones-has-never-felt-stronger-about-making-changes-amid-wreckage-of-cowboys-season"
+    "season",
+    14,
+    "https://www.theguardian.com/us-news/2026/dec/28/super-el-nino-california-climate"
   ],
   [
-    "vlad",
-    12,
-    "https://www.cbsnews.com/video/celebrity-comebacks-round-girls-gotta-eat-straight-up-with-vlad-and-kelly/"
-  ],
-  [
-    "kelly",
-    12,
-    "https://www.cbsnews.com/video/celebrity-comebacks-round-girls-gotta-eat-straight-up-with-vlad-and-kelly/"
-  ],
-  [
-    "threat",
-    11,
-    "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
+    "young",
+    14,
+    "https://www.theguardian.com/sport/2026/dec/27/livvy-dunne-paul-skenes-engagement"
   ],
   [
     "experts",
-    11,
-    "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
+    13,
+    "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
   ],
   [
-    "china",
-    11,
+    "democratic",
+    13,
+    "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html"
+  ],
+  [
+    "love",
+    13,
+    "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html"
+  ],
+  [
+    "dead",
+    13,
+    "https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html"
+  ],
+  [
+    "shooting",
+    13,
+    "https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html"
+  ],
+  [
+    "loss",
+    13,
+    "https://www.washingtonpost.com/health/2026/12/28/clue-rare-glp-1-linked-vision-loss-may-be-visible-during-an-eye-exam/"
+  ],
+  [
+    "star",
+    13,
+    "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen"
+  ],
+  [
+    "series",
+    13,
+    "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
+  ],
+  [
+    "morning",
+    13,
+    "https://www.theguardian.com/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba"
+  ],
+  [
+    "board",
+    13,
+    "https://www.theguardian.com/us-news/2026/dec/27/john-wayne-airport-ronald-reagan-controversy"
+  ],
+  [
+    "claims",
+    12,
     "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html"
   ],
   [
-    "others",
-    11,
-    "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/"
+    "york",
+    12,
+    "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html"
   ],
   [
-    "today",
-    11,
-    "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover"
-  ],
-  [
-    "further",
-    11,
-    "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover"
+    "sea",
+    12,
+    "https://www.wsj.com/articles/suspected-sabotage-of-deep-sea-cable-triggers-first-nato-led-response-337119ba"
   ]
 ];
