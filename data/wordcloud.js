@@ -2,377 +2,377 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "trump",
-    77,
-    "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html"
-  ],
-  [
-    "cuba",
-    66,
-    "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html"
+    84,
+    "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html"
   ],
   [
     "president",
-    31,
-    "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html"
+    42,
+    "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html"
   ],
   [
-    "military",
-    29,
-    "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html"
-  ],
-  [
-    "family",
-    29,
-    "https://www.washingtonpost.com/nation/2026/12/28/victims-family-sues-mother-oregon-school-shooter/"
-  ],
-  [
-    "strikes",
-    28,
-    "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/"
-  ],
-  [
-    "games",
-    28,
-    "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim"
+    "cuba",
+    41,
+    "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html"
   ],
   [
     "california",
-    27,
-    "https://www.nytimes.com/2026/12/29/us/newsom-california-president-campaign.html"
+    29,
+    "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
   ],
   [
-    "game",
+    "games",
+    29,
+    "https://www.theguardian.com/culture/ng-interactive/2026/dec/31/the-best-of-the-best-2026s-most-unmissable-books-shows-films-music-and-games"
+  ],
+  [
+    "family",
     25,
-    "https://www.nytimes.com/2026/12/30/opinion/middle-east-gaza-peace-israel.html"
-  ],
-  [
-    "social",
-    25,
-    "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
-  ],
-  [
-    "killed",
-    23,
-    "https://www.theguardian.com/us-news/2026/dec/29/san-francisco-autopsy-educator-fatally-shot-by-officer"
-  ],
-  [
-    "cuban",
-    22,
-    "https://www.washingtonpost.com/nation/2026/12/28/miami-support-us-military-action-cuba-spans-generations/"
-  ],
-  [
-    "officer",
-    20,
-    "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html"
-  ],
-  [
-    "christmas",
-    20,
-    "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
-  ],
-  [
-    "food",
-    20,
-    "https://www.theguardian.com/commentisfree/2026/dec/29/ukraine-modern-warfare-drones-technology-military-transform"
-  ],
-  [
-    "attack",
-    19,
-    "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e"
-  ],
-  [
-    "air",
-    18,
-    "https://www.washingtonpost.com/nation/2026/12/29/why-an-air-force-officer-left-military-over-iran-war/"
-  ],
-  [
-    "court",
-    18,
-    "https://www.washingtonpost.com/politics/2026/12/28/trump-administration-asks-supreme-court-allow-overhaul-homeless-policy/"
-  ],
-  [
-    "threat",
-    18,
-    "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us"
-  ],
-  [
-    "war",
-    17,
-    "https://www.washingtonpost.com/nation/2026/12/29/why-an-air-force-officer-left-military-over-iran-war/"
+    "https://www.nytimes.com/2026/12/30/us/kohberger-family-idaho-murders.html"
   ],
   [
     "mother",
-    17,
-    "https://www.washingtonpost.com/nation/2026/12/28/victims-family-sues-mother-oregon-school-shooter/"
+    24,
+    "https://www.theguardian.com/us-news/2026/dec/30/route-66-historic-designation"
   ],
   [
     "country",
-    17,
-    "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d"
+    22,
+    "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html"
   ],
   [
-    "something",
-    17,
-    "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim"
+    "social",
+    22,
+    "https://www.nytimes.com/2026/12/30/nyregion/the-wire-cast-harlem-photo-shoot-police.html"
   ],
   [
-    "don",
-    16,
-    "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html"
+    "strikes",
+    22,
+    "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/"
   ],
   [
-    "chow",
-    16,
-    "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html"
+    "black",
+    22,
+    "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument"
   ],
   [
-    "storm",
-    16,
-    "https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html"
-  ],
-  [
-    "powerful",
-    16,
-    "https://www.wsj.com/articles/cocaine-funded-gangs-shake-colombia-years-after-peace-pact-a45a28da"
-  ],
-  [
-    "early",
-    16,
-    "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
-  ],
-  [
-    "party",
-    16,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/30/the-party-that-went-wrong-i-spoke-to-no-one-and-ate-16-crabsticks"
+    "christmas",
+    19,
+    "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html"
   ],
   [
     "because",
+    19,
+    "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott"
+  ],
+  [
+    "food",
+    19,
+    "https://www.theguardian.com/wellness/2026/dec/30/health-ai-slopaganda"
+  ],
+  [
+    "storm",
+    18,
+    "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html"
+  ],
+  [
+    "health",
+    18,
+    "https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html"
+  ],
+  [
+    "star",
+    18,
+    "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis"
+  ],
+  [
+    "young",
+    17,
+    "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html"
+  ],
+  [
+    "attack",
+    17,
+    "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html"
+  ],
+  [
+    "death",
+    17,
+    "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html"
+  ],
+  [
+    "judge",
+    17,
+    "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court"
+  ],
+  [
+    "cuban",
     16,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/30/the-party-that-went-wrong-i-spoke-to-no-one-and-ate-16-crabsticks"
+    "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html"
+  ],
+  [
+    "york",
+    16,
+    "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html"
   ],
   [
     "media",
     16,
-    "https://www.theguardian.com/us-news/2026/dec/29/san-francisco-autopsy-educator-fatally-shot-by-officer"
+    "https://www.nytimes.com/2026/12/30/nyregion/the-wire-cast-harlem-photo-shoot-police.html"
   ],
   [
-    "china",
-    15,
-    "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html"
+    "film",
+    16,
+    "https://www.theguardian.com/uk-news/2026/dec/30/who-is-living-there-argentine-film-makers-passion-project-reveals-falkland-islanders-as-they-are"
   ],
   [
-    "american",
-    15,
-    "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
+    "political",
+    16,
+    "https://www.theguardian.com/artanddesign/2026/dec/30/guardian-us-best-photos"
   ],
   [
-    "security",
+    "game",
+    16,
+    "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report"
+  ],
+  [
+    "court",
     15,
-    "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html"
+    "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html"
+  ],
+  [
+    "military",
+    15,
+    "https://www.washingtonpost.com/nation/2026/12/29/why-an-air-force-officer-left-military-over-iran-war/"
+  ],
+  [
+    "water",
+    15,
+    "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second"
+  ],
+  [
+    "don",
+    15,
+    "https://www.theguardian.com/thefilter-us/2025/nov/03/best-meditation-apps"
+  ],
+  [
+    "video",
+    15,
+    "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court"
+  ],
+  [
+    "america",
+    14,
+    "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html"
+  ],
+  [
+    "children",
+    14,
+    "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html"
+  ],
+  [
+    "threat",
+    14,
+    "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html"
+  ],
+  [
+    "experts",
+    14,
+    "https://www.nytimes.com/2026/10/15/well/biological-age-tests.html"
+  ],
+  [
+    "season",
+    14,
+    "https://www.nytimes.com/2026/12/30/nyregion/the-wire-cast-harlem-photo-shoot-police.html"
+  ],
+  [
+    "park",
+    14,
+    "https://www.washingtonpost.com/nation/2026/12/30/georgia-gets-its-first-national-park/"
   ],
   [
     "past",
-    15,
-    "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html"
-  ],
-  [
-    "havana",
-    15,
-    "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/"
-  ],
-  [
-    "shot",
-    15,
-    "https://www.washingtonpost.com/nation/2026/12/29/woman-fatally-shot-by-oregon-police-was-unarmed-investigators-say/"
-  ],
-  [
-    "power",
-    15,
-    "https://www.washingtonpost.com/investigations/2026/12/28/speed-secrecy-subterfuge-how-trump-upended-washington-get-his-ballroom/"
-  ],
-  [
-    "administration",
-    15,
-    "https://www.washingtonpost.com/politics/2026/12/28/trump-administration-asks-supreme-court-allow-overhaul-homeless-policy/"
-  ],
-  [
-    "holiday",
-    15,
-    "https://www.theguardian.com/food/2026/dec/29/festive-cocktail-mocktail-recipes"
-  ],
-  [
-    "series",
     14,
-    "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html"
+    "https://www.wsj.com/articles/u-n-and-congolese-troops-struggle-to-halt-lightning-rebel-attack-705b481c"
   ],
   [
-    "death",
+    "music",
     14,
-    "https://www.nytimes.com/2026/12/29/us/newsom-california-president-campaign.html"
+    "https://www.theguardian.com/culture/ng-interactive/2026/dec/31/the-best-of-the-best-2026s-most-unmissable-books-shows-films-music-and-games"
   ],
   [
-    "police",
+    "donald",
     14,
-    "https://www.washingtonpost.com/nation/2026/12/29/woman-fatally-shot-by-oregon-police-was-unarmed-investigators-say/"
+    "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument"
   ],
   [
-    "york",
+    "meeting",
     14,
-    "https://www.washingtonpost.com/nation/2026/12/28/episcopal-church-sells-its-new-york-headquarters-membership-declines/"
+    "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
   ],
   [
-    "review",
+    "something",
     14,
-    "https://www.theguardian.com/commentisfree/2026/dec/30/the-best-year-1176bce-downfall-civilisation-freedom-bronze-age-collapse"
+    "https://www.theguardian.com/food/2026/dec/30/comforting-winter-recipes-jose-andres"
   ],
   [
-    "judge",
-    14,
-    "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
-  ],
-  [
-    "night",
-    14,
-    "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report"
-  ],
-  [
-    "presidential",
+    "air",
     13,
-    "https://www.nytimes.com/2026/12/29/us/newsom-california-president-campaign.html"
+    "https://www.washingtonpost.com/nation/2026/12/29/why-an-air-force-officer-left-military-over-iran-war/"
   ],
   [
-    "already",
+    "states",
     13,
-    "https://www.wsj.com/articles/italy-supports-saudi-arabia-joining-gcap-fighter-jet-program-pm-meloni-says-bbd9cec1"
+    "https://www.theguardian.com/books/2026/dec/30/occult-magic-new-age-spirituality-culture"
   ],
   [
-    "strike",
+    "humans",
     13,
-    "https://www.wsj.com/articles/jeju-air-crash-probe-focuses-on-engine-damage-after-bird-strike-3bafc2ff"
-  ],
-  [
-    "team",
-    13,
-    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
+    "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026"
   ],
   [
     "history",
     13,
-    "https://www.theguardian.com/commentisfree/2026/dec/30/the-best-year-1176bce-downfall-civilisation-freedom-bronze-age-collapse"
+    "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott"
   ],
   [
-    "cause",
+    "holiday",
     13,
-    "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack"
+    "https://www.theguardian.com/commentisfree/2026/dec/30/the-guardian-view-on-loneliness-we-ignore-the-need-for-social-connection-at-our-peril"
+  ],
+  [
+    "actor",
+    13,
+    "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite"
+  ],
+  [
+    "culture",
+    13,
+    "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite"
+  ],
+  [
+    "party",
+    13,
+    "https://www.theguardian.com/culture/2026/dec/30/aaron-sorkin-the-newsroom-hbo-journalism-series-review"
+  ],
+  [
+    "code",
+    13,
+    "https://www.latimes.com/business/story/2026-12-30/ai-encryption-fears-grow-as-google-investigates-gemini-code-theft"
+  ],
+  [
+    "american",
+    12,
+    "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html"
   ],
   [
     "government",
     12,
-    "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html"
+    "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html"
   ],
   [
-    "puppy",
+    "americans",
     12,
-    "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html"
+    "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html"
   ],
   [
-    "vatican",
+    "police",
     12,
-    "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html"
+    "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html"
   ],
   [
-    "east",
+    "series",
     12,
-    "https://www.nytimes.com/2026/12/30/opinion/middle-east-gaza-peace-israel.html"
+    "https://www.nytimes.com/2026/12/30/nyregion/the-wire-cast-harlem-photo-shoot-police.html"
   ],
   [
-    "friends",
+    "war",
     12,
-    "https://www.washingtonpost.com/business/2026/12/29/extra-bedrooms-are-all-time-high-houses-grow-families-shrink/"
+    "https://www.washingtonpost.com/nation/2026/12/29/why-an-air-force-officer-left-military-over-iran-war/"
   ],
   [
-    "likely",
+    "medical",
     12,
-    "https://www.washingtonpost.com/business/2026/12/29/extra-bedrooms-are-all-time-high-houses-grow-families-shrink/"
+    "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e"
   ],
   [
-    "far",
+    "million",
     12,
-    "https://www.washingtonpost.com/investigations/2026/12/28/speed-secrecy-subterfuge-how-trump-upended-washington-get-his-ballroom/"
+    "https://www.wsj.com/articles/rwanda-backed-rebels-enter-congo-safe-haven-city-aid-hub-09fdccb8"
+  ],
+  [
+    "started",
+    12,
+    "https://www.theguardian.com/food/2026/dec/30/foods-lucky-new-year"
+  ],
+  [
+    "hundreds",
+    12,
+    "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026"
+  ],
+  [
+    "cbs",
+    12,
+    "https://www.theguardian.com/commentisfree/2026/dec/30/60-minutes-viewership-cbs"
+  ],
+  [
+    "career",
+    12,
+    "https://www.theguardian.com/food/2026/dec/30/comforting-winter-recipes-jose-andres"
+  ],
+  [
+    "match",
+    12,
+    "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees"
+  ],
+  [
+    "presidential",
+    12,
+    "https://www.nbcnews.com/politics/politics-news/what-to-watch-for-2027-politics-desk-rcna615203"
+  ],
+  [
+    "democrats",
+    11,
+    "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html"
   ],
   [
     "democratic",
-    12,
-    "https://www.washingtonpost.com/politics/2026/12/28/emboldened-congressional-democrats-are-eager-reshape-supreme-court/"
-  ],
-  [
-    "released",
-    12,
-    "https://www.wsj.com/articles/israel-hamas-four-hostages-release-gaza-3ffd66f6"
-  ],
-  [
-    "video",
-    12,
-    "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim"
-  ],
-  [
-    "recipes",
-    12,
-    "https://www.theguardian.com/food/2026/dec/29/festive-cocktail-mocktail-recipes"
-  ],
-  [
-    "meeting",
-    12,
-    "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
-  ],
-  [
-    "donald",
-    12,
-    "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
-  ],
-  [
-    "black",
-    12,
-    "https://www.theguardian.com/thefilter-us/2026/dec/28/after-christmas-sales"
-  ],
-  [
-    "husband",
-    12,
-    "https://www.theguardian.com/commentisfree/2026/dec/29/grandparents-wartime-letters-prewar-resilience-britain"
-  ],
-  [
-    "star",
-    12,
-    "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis"
-  ],
-  [
-    "having",
-    12,
-    "https://www.theguardian.com/artanddesign/2026/dec/29/tom-jenkinss-best-sport-photographs-of-2026"
-  ],
-  [
-    "holmes",
-    12,
-    "https://www.theguardian.com/us-news/2026/dec/29/elizabeth-holmes-lawyers-bid-overturn-conviction"
-  ],
-  [
-    "crime",
-    12,
-    "https://www.theguardian.com/books/2026/dec/29/crime-fiction-fans-read-for-the-people-not-the-puzzle"
-  ],
-  [
-    "bid",
-    12,
-    "https://www.latimes.com/entertainment-arts/business/story/2026-12-29/after-federal-film-tax-credit-stalls-schiff-vows-to-try-again-in-2027"
-  ],
-  [
-    "pope",
     11,
-    "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html"
+    "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html"
   ],
   [
-    "leo",
+    "rose",
     11,
-    "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html"
+    "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
+  ],
+  [
+    "held",
+    11,
+    "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
+  ],
+  [
+    "eve",
+    11,
+    "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html"
+  ],
+  [
+    "mystery",
+    11,
+    "https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html"
+  ],
+  [
+    "human",
+    11,
+    "https://www.washingtonpost.com/nation/2026/12/30/georgia-gets-its-first-national-park/"
+  ],
+  [
+    "wearing",
+    11,
+    "https://www.washingtonpost.com/nation/2026/12/29/woman-fatally-shot-by-oregon-police-was-unarmed-investigators-say/"
+  ],
+  [
+    "began",
+    11,
+    "https://www.washingtonpost.com/nation/2026/12/29/why-an-air-force-officer-left-military-over-iran-war/"
   ]
 ];
