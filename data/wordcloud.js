@@ -2,303 +2,288 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "trump",
-    101,
+    76,
+    "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
+  ],
+  [
+    "california",
+    39,
+    "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html"
+  ],
+  [
+    "eve",
+    35,
+    "https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html"
+  ],
+  [
+    "family",
+    32,
+    "https://www.theguardian.com/us-news/2026/dec/29/woman-fatally-shot-oregon-police-unarmed"
+  ],
+  [
+    "president",
+    30,
     "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
   ],
   [
     "cuba",
-    54,
-    "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html"
+    28,
+    "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/"
   ],
   [
-    "president",
-    45,
-    "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
+    "american",
+    24,
+    "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
+  ],
+  [
+    "year's",
+    24,
+    "https://www.latimes.com/california/story/2026-12-30/rose-parade-postponed"
+  ],
+  [
+    "readers",
+    21,
+    "https://www.nytimes.com/2026/12/31/opinion/new-years-resolutions.html"
+  ],
+  [
+    "died",
+    21,
+    "https://www.theguardian.com/news/2026/dec/31/the-bomb-maker-next-door"
   ],
   [
     "games",
-    30,
-    "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology"
+    21,
+    "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott"
   ],
   [
-    "family",
-    27,
-    "https://www.nytimes.com/2026/12/30/us/kohberger-family-idaho-murders.html"
-  ],
-  [
-    "strikes",
-    26,
-    "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
-  ],
-  [
-    "mother",
-    26,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/31/the-relationship-that-made-me-my-mother-who-almost-died-then-ran-54-marathons"
-  ],
-  [
-    "california",
-    25,
-    "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
-  ],
-  [
-    "iran",
-    24,
-    "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html"
+    "star",
+    21,
+    "https://www.theguardian.com/culture/2026/dec/31/the-musicians-you-need-to-know-in-2027-dleesa"
   ],
   [
     "storm",
-    23,
-    "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html"
-  ],
-  [
-    "military",
-    22,
-    "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html"
-  ],
-  [
-    "black",
-    22,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver"
-  ],
-  [
-    "police",
-    21,
-    "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html"
-  ],
-  [
-    "country",
-    21,
-    "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d"
-  ],
-  [
-    "because",
-    21,
-    "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology"
-  ],
-  [
-    "rose",
     20,
-    "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
-  ],
-  [
-    "donald",
-    20,
-    "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+    "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html"
   ],
   [
     "war",
-    19,
-    "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html"
+    20,
+    "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
   ],
   [
-    "attack",
-    19,
-    "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html"
-  ],
-  [
-    "administration",
-    19,
+    "strikes",
+    20,
     "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
   ],
   [
-    "parade",
-    19,
-    "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
+    "music",
+    20,
+    "https://www.washingtonpost.com/nation/2026/12/31/city-that-never-sleeps-is-getting-69-hour-new-years-eve-party/"
   ],
   [
-    "christmas",
+    "country",
+    20,
+    "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d"
+  ],
+  [
+    "iran",
     19,
-    "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html"
+    "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
   ],
   [
     "something",
     19,
-    "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology"
-  ],
-  [
-    "game",
-    19,
-    "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report"
-  ],
-  [
-    "death",
-    18,
-    "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html"
-  ],
-  [
-    "social",
-    18,
-    "https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html"
-  ],
-  [
-    "music",
-    18,
-    "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver"
+    "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards"
   ],
   [
     "food",
-    18,
-    "https://www.theguardian.com/travel/2026/dec/31/berlin-moabit-neighbourhood-tour-river-island"
+    19,
+    "https://www.theguardian.com/lifeandstyle/2027/jan/01/my-mother-got-us-ill-at-christmas-should-i-tell-her-how-disappointed-i-am"
   ],
   [
-    "star",
-    18,
-    "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis"
-  ],
-  [
-    "point",
+    "military",
     17,
-    "https://www.theguardian.com/news/2026/dec/31/the-bomb-maker-next-door"
+    "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
   ],
   [
-    "party",
+    "least",
     17,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/31/the-party-that-went-wrong-i-was-18-it-was-new-year-and-my-friends-paired-off-and-left-me-alone"
-  ],
-  [
-    "york",
-    17,
-    "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
-  ],
-  [
-    "eve",
-    16,
-    "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html"
-  ],
-  [
-    "media",
-    16,
-    "https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html"
-  ],
-  [
-    "air",
-    16,
-    "https://www.washingtonpost.com/nation/2026/12/29/why-an-air-force-officer-left-military-over-iran-war/"
+    "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
   ],
   [
     "past",
-    16,
+    17,
     "https://www.wsj.com/articles/u-n-and-congolese-troops-struggle-to-halt-lightning-rebel-attack-705b481c"
   ],
   [
-    "don",
+    "political",
+    17,
+    "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/31/the-guardian-us-best-illustrations"
+  ],
+  [
+    "books",
+    17,
+    "https://www.theguardian.com/lifeandstyle/2027/jan/01/personal-curriculums-learning-new-year-resolutions"
+  ],
+  [
+    "christmas",
+    17,
+    "https://www.theguardian.com/lifeandstyle/2027/jan/01/my-mother-got-us-ill-at-christmas-should-i-tell-her-how-disappointed-i-am"
+  ],
+  [
+    "early",
     16,
-    "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology"
+    "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
   ],
   [
-    "young",
+    "park",
     16,
-    "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch"
-  ],
-  [
-    "water",
-    16,
-    "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading"
-  ],
-  [
-    "film",
-    16,
-    "https://www.theguardian.com/culture/video/2026/dec/23/best-of-2026-the-year-in-film-tv-music-and-pop-culture-the-close-up"
-  ],
-  [
-    "cuban",
-    15,
-    "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html"
-  ],
-  [
-    "power",
-    15,
-    "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html"
-  ],
-  [
-    "rain",
-    15,
-    "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html"
+    "https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html"
   ],
   [
     "security",
-    15,
+    16,
     "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html"
   ],
   [
-    "court",
-    15,
-    "https://www.washingtonpost.com/nation/2026/12/30/washington-supreme-court-upholds-pause-trans-sports-ban/"
+    "million",
+    16,
+    "https://www.wsj.com/articles/rwanda-backed-rebels-enter-congo-safe-haven-city-aid-hub-09fdccb8"
   ],
   [
-    "health",
-    15,
-    "https://www.washingtonpost.com/nation/2026/12/30/washington-supreme-court-upholds-pause-trans-sports-ban/"
+    "donald",
+    16,
+    "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
   ],
   [
-    "fire",
-    15,
-    "https://www.wsj.com/articles/israel-hamas-four-hostages-release-gaza-3ffd66f6"
-  ],
-  [
-    "presidential",
-    15,
-    "https://www.theguardian.com/commentisfree/2026/dec/31/trump-cuba-iran-war-disaster-2027-democrats"
-  ],
-  [
-    "history",
-    15,
-    "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis"
-  ],
-  [
-    "season",
-    15,
-    "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report"
+    "money",
+    16,
+    "https://www.theguardian.com/thefilter-us/2026/dec/27/fsa-flexible-spending-account"
   ],
   [
     "america",
-    14,
-    "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html"
+    16,
+    "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott"
   ],
   [
-    "died",
-    14,
-    "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html"
+    "dies",
+    16,
+    "https://www.latimes.com/entertainment-arts/tv/story/2026-12-30/eve-brenner-dead-great-mouse-detective-star-trek-baskets-actor"
   ],
   [
-    "series",
-    14,
-    "https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html"
+    "mother",
+    15,
+    "https://www.nytimes.com/2026/12/31/well/an-imaginary-future-where-i-am-not-als-strikes-a-young-mother.html"
   ],
   [
-    "human",
-    14,
-    "https://www.washingtonpost.com/nation/2026/12/30/georgia-gets-its-first-national-park/"
+    "russia",
+    15,
+    "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html"
   ],
   [
-    "mexico",
+    "trump's",
+    15,
+    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
+  ],
+  [
+    "black",
+    15,
+    "https://www.theguardian.com/us-news/2026/dec/31/black-bear-california"
+  ],
+  [
+    "ceasefire",
+    15,
+    "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates"
+  ],
+  [
+    "film",
+    15,
+    "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters"
+  ],
+  [
+    "actor",
+    15,
+    "https://www.theguardian.com/commentisfree/2026/dec/31/me-diagnosis-science-women-dismissed-medical-profession"
+  ],
+  [
+    "game",
+    15,
+    "https://www.theguardian.com/sport/2026/dec/31/falcons-release-james-pearce-jr-zadarius-smith"
+  ],
+  [
+    "southern",
     14,
-    "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863"
+    "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html"
+  ],
+  [
+    "attack",
+    14,
+    "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
+  ],
+  [
+    "ukraine",
+    14,
+    "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html"
+  ],
+  [
+    "because",
+    14,
+    "https://www.washingtonpost.com/nation/2026/12/31/severe-weather-prompts-first-ever-postponement-rose-bowl-parade/"
+  ],
+  [
+    "party",
+    14,
+    "https://www.washingtonpost.com/nation/2026/12/31/city-that-never-sleeps-is-getting-69-hour-new-years-eve-party/"
   ],
   [
     "night",
     14,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/31/the-party-that-went-wrong-i-was-18-it-was-new-year-and-my-friends-paired-off-and-left-me-alone"
+    "https://www.washingtonpost.com/nation/2026/12/31/city-that-never-sleeps-is-getting-69-hour-new-years-eve-party/"
   ],
   [
-    "culture",
+    "spent",
     14,
-    "https://www.theguardian.com/culture/video/2026/dec/23/best-of-2026-the-year-in-film-tv-music-and-pop-culture-the-close-up"
+    "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e"
   ],
   [
-    "video",
+    "police",
     14,
-    "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video"
+    "https://www.theguardian.com/us-news/2026/dec/29/woman-fatally-shot-oregon-police-unarmed"
   ],
   [
-    "far",
-    13,
-    "https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html"
+    "power",
+    14,
+    "https://www.theguardian.com/fashion/2026/dec/30/soft-power-dressing-and-the-jacket-that-tanked-the-stock-market-2026-in-best-looks"
   ],
   [
-    "americans",
+    "members",
+    14,
+    "https://www.theguardian.com/us-news/2026/dec/31/trump-construction-projects-special-meeting"
+  ],
+  [
+    "israeli",
     13,
-    "https://www.washingtonpost.com/business/2026/12/29/extra-bedrooms-are-all-time-high-houses-grow-families-shrink/"
+    "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
+  ],
+  [
+    "board",
+    13,
+    "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
+  ],
+  [
+    "don",
+    13,
+    "https://www.nytimes.com/2025/11/19/us/politics/hoa-politics.html"
+  ],
+  [
+    "red",
+    13,
+    "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html"
+  ],
+  [
+    "self",
+    13,
+    "https://www.washingtonpost.com/obituaries/interactive/2026/12/31/life-lessons-dolly-parton-gloria-steinem-jesse-jackson-more/"
   ],
   [
     "released",
@@ -306,73 +291,88 @@
     "https://www.wsj.com/articles/israel-hamas-four-hostages-release-gaza-3ffd66f6"
   ],
   [
-    "living",
+    "love",
     13,
-    "https://www.theguardian.com/news/2026/dec/31/the-bomb-maker-next-door"
+    "https://www.theguardian.com/thefilter-us/2026/dec/31/readers-favorite-products"
   ],
   [
-    "hundreds",
+    "officer",
     13,
-    "https://www.theguardian.com/lifeandstyle/2026/dec/31/the-relationship-that-made-me-my-mother-who-almost-died-then-ran-54-marathons"
+    "https://www.theguardian.com/us-news/2026/dec/29/san-francisco-autopsy-educator-fatally-shot-by-officer"
   ],
   [
-    "los",
+    "hard",
     13,
-    "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm"
+    "https://www.theguardian.com/fashion/2026/dec/30/soft-power-dressing-and-the-jacket-that-tanked-the-stock-market-2026-in-best-looks"
+  ],
+  [
+    "plans",
+    12,
+    "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
+  ],
+  [
+    "minister",
+    12,
+    "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
+  ],
+  [
+    "projects",
+    12,
+    "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
   ],
   [
     "meeting",
-    13,
-    "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
-  ],
-  [
-    "american",
     12,
-    "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html"
+    "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
   ],
   [
-    "readers",
+    "children",
     12,
-    "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html"
+    "https://www.nytimes.com/2026/12/31/well/an-imaginary-future-where-i-am-not-als-strikes-a-young-mother.html"
   ],
   [
-    "held",
+    "rose",
     12,
-    "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
+    "https://www.washingtonpost.com/nation/2026/12/31/severe-weather-prompts-first-ever-postponement-rose-bowl-parade/"
   ],
   [
-    "havana",
+    "parade",
     12,
-    "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/"
+    "https://www.washingtonpost.com/nation/2026/12/31/severe-weather-prompts-first-ever-postponement-rose-bowl-parade/"
   ],
   [
-    "inside",
+    "book",
     12,
-    "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/"
+    "https://www.washingtonpost.com/health/2026/12/30/one-womans-unlikely-tool-fight-measles-among-amish-coloring-book/"
   ],
   [
-    "friends",
+    "gaza",
     12,
-    "https://www.washingtonpost.com/business/2026/12/29/extra-bedrooms-are-all-time-high-houses-grow-families-shrink/"
+    "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
   ],
   [
-    "attacks",
-    12,
-    "https://www.wsj.com/articles/cocaine-funded-gangs-shake-colombia-years-after-peace-pact-a45a28da"
-  ],
-  [
-    "latest",
+    "whose",
     12,
     "https://www.wsj.com/articles/the-next-hostages-to-be-freed-women-whose-hamas-warnings-were-ignored-f17682a0"
   ],
   [
-    "experts",
+    "cuban",
     12,
-    "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine"
+    "https://www.theguardian.com/world/2026/dec/31/obama-cuba-negotiator-ricardo-zuniga-trump-airstrikes-escalation"
   ],
   [
-    "political",
-    12,
-    "https://www.theguardian.com/artanddesign/2026/dec/30/guardian-us-best-photos"
+    "hundreds",
+    11,
+    "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html"
+  ],
+  [
+    "los",
+    11,
+    "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html"
+  ],
+  [
+    "killed",
+    11,
+    "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
   ]
 ];
