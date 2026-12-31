@@ -2,58 +2,108 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "trump",
-    84,
-    "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html"
-  ],
-  [
-    "president",
-    42,
-    "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html"
+    101,
+    "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
   ],
   [
     "cuba",
-    41,
-    "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html"
+    54,
+    "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html"
   ],
   [
-    "california",
-    29,
-    "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
+    "president",
+    45,
+    "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
   ],
   [
     "games",
-    29,
-    "https://www.theguardian.com/culture/ng-interactive/2026/dec/31/the-best-of-the-best-2026s-most-unmissable-books-shows-films-music-and-games"
+    30,
+    "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology"
   ],
   [
     "family",
-    25,
+    27,
     "https://www.nytimes.com/2026/12/30/us/kohberger-family-idaho-murders.html"
   ],
   [
-    "mother",
-    24,
-    "https://www.theguardian.com/us-news/2026/dec/30/route-66-historic-designation"
-  ],
-  [
-    "country",
-    22,
-    "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html"
-  ],
-  [
-    "social",
-    22,
-    "https://www.nytimes.com/2026/12/30/nyregion/the-wire-cast-harlem-photo-shoot-police.html"
-  ],
-  [
     "strikes",
+    26,
+    "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
+  ],
+  [
+    "mother",
+    26,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/31/the-relationship-that-made-me-my-mother-who-almost-died-then-ran-54-marathons"
+  ],
+  [
+    "california",
+    25,
+    "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
+  ],
+  [
+    "iran",
+    24,
+    "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html"
+  ],
+  [
+    "storm",
+    23,
+    "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html"
+  ],
+  [
+    "military",
     22,
-    "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/"
+    "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html"
   ],
   [
     "black",
     22,
-    "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument"
+    "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver"
+  ],
+  [
+    "police",
+    21,
+    "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html"
+  ],
+  [
+    "country",
+    21,
+    "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d"
+  ],
+  [
+    "because",
+    21,
+    "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology"
+  ],
+  [
+    "rose",
+    20,
+    "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
+  ],
+  [
+    "donald",
+    20,
+    "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+  ],
+  [
+    "war",
+    19,
+    "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html"
+  ],
+  [
+    "attack",
+    19,
+    "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html"
+  ],
+  [
+    "administration",
+    19,
+    "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
+  ],
+  [
+    "parade",
+    19,
+    "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
   ],
   [
     "christmas",
@@ -61,24 +111,34 @@
     "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html"
   ],
   [
-    "because",
+    "something",
     19,
-    "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott"
+    "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology"
+  ],
+  [
+    "game",
+    19,
+    "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report"
+  ],
+  [
+    "death",
+    18,
+    "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html"
+  ],
+  [
+    "social",
+    18,
+    "https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html"
+  ],
+  [
+    "music",
+    18,
+    "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver"
   ],
   [
     "food",
-    19,
-    "https://www.theguardian.com/wellness/2026/dec/30/health-ai-slopaganda"
-  ],
-  [
-    "storm",
     18,
-    "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html"
-  ],
-  [
-    "health",
-    18,
-    "https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html"
+    "https://www.theguardian.com/travel/2026/dec/31/berlin-moabit-neighbourhood-tour-river-island"
   ],
   [
     "star",
@@ -86,293 +146,233 @@
     "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis"
   ],
   [
-    "young",
+    "point",
     17,
-    "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html"
+    "https://www.theguardian.com/news/2026/dec/31/the-bomb-maker-next-door"
   ],
   [
-    "attack",
+    "party",
     17,
-    "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html"
-  ],
-  [
-    "death",
-    17,
-    "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html"
-  ],
-  [
-    "judge",
-    17,
-    "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court"
-  ],
-  [
-    "cuban",
-    16,
-    "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html"
+    "https://www.theguardian.com/lifeandstyle/2026/dec/31/the-party-that-went-wrong-i-was-18-it-was-new-year-and-my-friends-paired-off-and-left-me-alone"
   ],
   [
     "york",
+    17,
+    "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+  ],
+  [
+    "eve",
     16,
-    "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html"
+    "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html"
   ],
   [
     "media",
     16,
-    "https://www.nytimes.com/2026/12/30/nyregion/the-wire-cast-harlem-photo-shoot-police.html"
+    "https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html"
+  ],
+  [
+    "air",
+    16,
+    "https://www.washingtonpost.com/nation/2026/12/29/why-an-air-force-officer-left-military-over-iran-war/"
+  ],
+  [
+    "past",
+    16,
+    "https://www.wsj.com/articles/u-n-and-congolese-troops-struggle-to-halt-lightning-rebel-attack-705b481c"
+  ],
+  [
+    "don",
+    16,
+    "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology"
+  ],
+  [
+    "young",
+    16,
+    "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch"
+  ],
+  [
+    "water",
+    16,
+    "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading"
   ],
   [
     "film",
     16,
-    "https://www.theguardian.com/uk-news/2026/dec/30/who-is-living-there-argentine-film-makers-passion-project-reveals-falkland-islanders-as-they-are"
+    "https://www.theguardian.com/culture/video/2026/dec/23/best-of-2026-the-year-in-film-tv-music-and-pop-culture-the-close-up"
   ],
   [
-    "political",
-    16,
-    "https://www.theguardian.com/artanddesign/2026/dec/30/guardian-us-best-photos"
+    "cuban",
+    15,
+    "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html"
   ],
   [
-    "game",
-    16,
-    "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report"
+    "power",
+    15,
+    "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html"
+  ],
+  [
+    "rain",
+    15,
+    "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html"
+  ],
+  [
+    "security",
+    15,
+    "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html"
   ],
   [
     "court",
     15,
-    "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html"
+    "https://www.washingtonpost.com/nation/2026/12/30/washington-supreme-court-upholds-pause-trans-sports-ban/"
   ],
   [
-    "military",
+    "health",
     15,
-    "https://www.washingtonpost.com/nation/2026/12/29/why-an-air-force-officer-left-military-over-iran-war/"
+    "https://www.washingtonpost.com/nation/2026/12/30/washington-supreme-court-upholds-pause-trans-sports-ban/"
   ],
   [
-    "water",
+    "fire",
     15,
-    "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second"
+    "https://www.wsj.com/articles/israel-hamas-four-hostages-release-gaza-3ffd66f6"
   ],
   [
-    "don",
+    "presidential",
     15,
-    "https://www.theguardian.com/thefilter-us/2025/nov/03/best-meditation-apps"
+    "https://www.theguardian.com/commentisfree/2026/dec/31/trump-cuba-iran-war-disaster-2027-democrats"
   ],
   [
-    "video",
+    "history",
     15,
-    "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court"
+    "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis"
+  ],
+  [
+    "season",
+    15,
+    "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report"
   ],
   [
     "america",
     14,
-    "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html"
+    "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html"
   ],
   [
-    "children",
+    "died",
     14,
-    "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html"
-  ],
-  [
-    "threat",
-    14,
-    "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html"
-  ],
-  [
-    "experts",
-    14,
-    "https://www.nytimes.com/2026/10/15/well/biological-age-tests.html"
-  ],
-  [
-    "season",
-    14,
-    "https://www.nytimes.com/2026/12/30/nyregion/the-wire-cast-harlem-photo-shoot-police.html"
-  ],
-  [
-    "park",
-    14,
-    "https://www.washingtonpost.com/nation/2026/12/30/georgia-gets-its-first-national-park/"
-  ],
-  [
-    "past",
-    14,
-    "https://www.wsj.com/articles/u-n-and-congolese-troops-struggle-to-halt-lightning-rebel-attack-705b481c"
-  ],
-  [
-    "music",
-    14,
-    "https://www.theguardian.com/culture/ng-interactive/2026/dec/31/the-best-of-the-best-2026s-most-unmissable-books-shows-films-music-and-games"
-  ],
-  [
-    "donald",
-    14,
-    "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument"
-  ],
-  [
-    "meeting",
-    14,
-    "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
-  ],
-  [
-    "something",
-    14,
-    "https://www.theguardian.com/food/2026/dec/30/comforting-winter-recipes-jose-andres"
-  ],
-  [
-    "air",
-    13,
-    "https://www.washingtonpost.com/nation/2026/12/29/why-an-air-force-officer-left-military-over-iran-war/"
-  ],
-  [
-    "states",
-    13,
-    "https://www.theguardian.com/books/2026/dec/30/occult-magic-new-age-spirituality-culture"
-  ],
-  [
-    "humans",
-    13,
-    "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026"
-  ],
-  [
-    "history",
-    13,
-    "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott"
-  ],
-  [
-    "holiday",
-    13,
-    "https://www.theguardian.com/commentisfree/2026/dec/30/the-guardian-view-on-loneliness-we-ignore-the-need-for-social-connection-at-our-peril"
-  ],
-  [
-    "actor",
-    13,
-    "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite"
-  ],
-  [
-    "culture",
-    13,
-    "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite"
-  ],
-  [
-    "party",
-    13,
-    "https://www.theguardian.com/culture/2026/dec/30/aaron-sorkin-the-newsroom-hbo-journalism-series-review"
-  ],
-  [
-    "code",
-    13,
-    "https://www.latimes.com/business/story/2026-12-30/ai-encryption-fears-grow-as-google-investigates-gemini-code-theft"
-  ],
-  [
-    "american",
-    12,
-    "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html"
-  ],
-  [
-    "government",
-    12,
-    "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html"
-  ],
-  [
-    "americans",
-    12,
-    "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html"
-  ],
-  [
-    "police",
-    12,
     "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html"
   ],
   [
     "series",
-    12,
-    "https://www.nytimes.com/2026/12/30/nyregion/the-wire-cast-harlem-photo-shoot-police.html"
-  ],
-  [
-    "war",
-    12,
-    "https://www.washingtonpost.com/nation/2026/12/29/why-an-air-force-officer-left-military-over-iran-war/"
-  ],
-  [
-    "medical",
-    12,
-    "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e"
-  ],
-  [
-    "million",
-    12,
-    "https://www.wsj.com/articles/rwanda-backed-rebels-enter-congo-safe-haven-city-aid-hub-09fdccb8"
-  ],
-  [
-    "started",
-    12,
-    "https://www.theguardian.com/food/2026/dec/30/foods-lucky-new-year"
-  ],
-  [
-    "hundreds",
-    12,
-    "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026"
-  ],
-  [
-    "cbs",
-    12,
-    "https://www.theguardian.com/commentisfree/2026/dec/30/60-minutes-viewership-cbs"
-  ],
-  [
-    "career",
-    12,
-    "https://www.theguardian.com/food/2026/dec/30/comforting-winter-recipes-jose-andres"
-  ],
-  [
-    "match",
-    12,
-    "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees"
-  ],
-  [
-    "presidential",
-    12,
-    "https://www.nbcnews.com/politics/politics-news/what-to-watch-for-2027-politics-desk-rcna615203"
-  ],
-  [
-    "democrats",
-    11,
-    "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html"
-  ],
-  [
-    "democratic",
-    11,
-    "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html"
-  ],
-  [
-    "rose",
-    11,
-    "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
-  ],
-  [
-    "held",
-    11,
-    "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
-  ],
-  [
-    "eve",
-    11,
-    "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html"
-  ],
-  [
-    "mystery",
-    11,
-    "https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html"
+    14,
+    "https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html"
   ],
   [
     "human",
-    11,
+    14,
     "https://www.washingtonpost.com/nation/2026/12/30/georgia-gets-its-first-national-park/"
   ],
   [
-    "wearing",
-    11,
-    "https://www.washingtonpost.com/nation/2026/12/29/woman-fatally-shot-by-oregon-police-was-unarmed-investigators-say/"
+    "mexico",
+    14,
+    "https://www.wsj.com/articles/canada-fentanyl-increase-organized-crime-00886863"
   ],
   [
-    "began",
-    11,
-    "https://www.washingtonpost.com/nation/2026/12/29/why-an-air-force-officer-left-military-over-iran-war/"
+    "night",
+    14,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/31/the-party-that-went-wrong-i-was-18-it-was-new-year-and-my-friends-paired-off-and-left-me-alone"
+  ],
+  [
+    "culture",
+    14,
+    "https://www.theguardian.com/culture/video/2026/dec/23/best-of-2026-the-year-in-film-tv-music-and-pop-culture-the-close-up"
+  ],
+  [
+    "video",
+    14,
+    "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video"
+  ],
+  [
+    "far",
+    13,
+    "https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html"
+  ],
+  [
+    "americans",
+    13,
+    "https://www.washingtonpost.com/business/2026/12/29/extra-bedrooms-are-all-time-high-houses-grow-families-shrink/"
+  ],
+  [
+    "released",
+    13,
+    "https://www.wsj.com/articles/israel-hamas-four-hostages-release-gaza-3ffd66f6"
+  ],
+  [
+    "living",
+    13,
+    "https://www.theguardian.com/news/2026/dec/31/the-bomb-maker-next-door"
+  ],
+  [
+    "hundreds",
+    13,
+    "https://www.theguardian.com/lifeandstyle/2026/dec/31/the-relationship-that-made-me-my-mother-who-almost-died-then-ran-54-marathons"
+  ],
+  [
+    "los",
+    13,
+    "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm"
+  ],
+  [
+    "meeting",
+    13,
+    "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+  ],
+  [
+    "american",
+    12,
+    "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html"
+  ],
+  [
+    "readers",
+    12,
+    "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html"
+  ],
+  [
+    "held",
+    12,
+    "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
+  ],
+  [
+    "havana",
+    12,
+    "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/"
+  ],
+  [
+    "inside",
+    12,
+    "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/"
+  ],
+  [
+    "friends",
+    12,
+    "https://www.washingtonpost.com/business/2026/12/29/extra-bedrooms-are-all-time-high-houses-grow-families-shrink/"
+  ],
+  [
+    "attacks",
+    12,
+    "https://www.wsj.com/articles/cocaine-funded-gangs-shake-colombia-years-after-peace-pact-a45a28da"
+  ],
+  [
+    "latest",
+    12,
+    "https://www.wsj.com/articles/the-next-hostages-to-be-freed-women-whose-hamas-warnings-were-ignored-f17682a0"
+  ],
+  [
+    "experts",
+    12,
+    "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine"
+  ],
+  [
+    "political",
+    12,
+    "https://www.theguardian.com/artanddesign/2026/dec/30/guardian-us-best-photos"
   ]
 ];

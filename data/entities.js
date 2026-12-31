@@ -2,33 +2,57 @@
 (window.newsData=window.newsData||{}).entities={
   "GPE": [
     {
-      "name": "Us",
-      "count": 48,
-      "url": "https://www.theguardian.com/books/2026/dec/30/occult-magic-new-age-spirituality-culture",
-      "source": "The Guardian"
-    },
-    {
       "name": "Cuba",
-      "count": 44,
-      "url": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
+      "count": 56,
+      "url": "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html",
       "source": "NY Times"
     },
     {
+      "name": "Us",
+      "count": 56,
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver",
+      "source": "The Guardian"
+    },
+    {
       "name": "U.S.",
-      "count": 26,
+      "count": 27,
       "url": "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/",
       "source": "Washington Post"
     },
     {
+      "name": "Iran",
+      "count": 22,
+      "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+      "source": "NY Times"
+    },
+    {
       "name": "California",
-      "count": 23,
-      "url": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html",
+      "count": 20,
+      "url": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
       "source": "NY Times"
     },
     {
       "name": "Uk",
+      "count": 13,
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver",
+      "source": "The Guardian"
+    },
+    {
+      "name": "L.A. County",
+      "count": 12,
+      "url": "https://www.latimes.com/california/story/2026-12-30/driver-charged-with-hit-and-run-felonies-in-two-deaths",
+      "source": "LA Times"
+    },
+    {
+      "name": "Havana",
       "count": 11,
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "source": "The Guardian"
+    },
+    {
+      "name": "New Mexico",
+      "count": 11,
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
       "source": "The Guardian"
     },
     {
@@ -36,37 +60,31 @@
       "count": 11,
       "url": "https://www.theguardian.com/environment/2026/dec/29/owls-latest-social-media-scandal",
       "source": "The Guardian"
-    },
-    {
-      "name": "Texas",
-      "count": 10,
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/30/guardian-us-best-photos",
-      "source": "The Guardian"
-    },
-    {
-      "name": "L.A. City",
-      "count": 10,
-      "url": "https://www.latimes.com/california/story/2026-12-30/l-a-s-film-permit-agency-comes-under-fire-as-location-shoots-decline",
-      "source": "LA Times"
-    },
-    {
-      "name": "America",
-      "count": 9,
-      "url": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Havana",
-      "count": 8,
-      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-      "source": "The Guardian"
     }
   ],
   "PERSON": [
     {
-      "name": "Donald Trump",
-      "count": 35,
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
+      "name": "Foolish Donald Trump",
+      "count": 39,
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/31/trump-cuba-iran-war-disaster-2027-democrats",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Jd Vance",
+      "count": 9,
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Harry Potter",
+      "count": 8,
+      "url": "https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Lindsay Clancy",
+      "count": 8,
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court",
       "source": "The Guardian"
     },
     {
@@ -76,27 +94,15 @@
       "source": "The Guardian"
     },
     {
-      "name": "Lindsay Clancy",
-      "count": 7,
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Jd Vance",
-      "count": 7,
-      "url": "https://www.politico.com/news/2026/12/24/poll-voter-splits-2028-electability-ideology-01227066",
-      "source": "Politico"
-    },
-    {
       "name": "Marco Rubio",
-      "count": 5,
+      "count": 6,
       "url": "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec",
       "source": "Wall St. Journal"
     },
     {
-      "name": "Federico Chiesa",
-      "count": 5,
-      "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+      "name": "Biden",
+      "count": 6,
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
       "source": "The Guardian"
     },
     {
@@ -112,81 +118,19 @@
       "source": "The Guardian"
     },
     {
-      "name": "Harry Potter",
-      "count": 5,
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
-      "source": "The Guardian"
-    },
-    {
       "name": "Lauren Boebert",
       "count": 5,
       "url": "https://thehill.com/newsletters/energy-environment/6309070-trump-vetoes-baaja-tweaks-boebert-water-bill/",
       "source": "The Hill"
     }
   ],
-  "ORG": [
-    {
-      "name": "Microsoft Ai",
-      "count": 50,
-      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Ap Photo/Alex Brandon Trump",
-      "count": 47,
-      "url": "https://thehill.com/newsletters/defense-national-security/6309047-trump-notified-congress-cuban-facilities/",
-      "source": "The Hill"
-    },
-    {
-      "name": "Guardian Australia’S",
-      "count": 21,
-      "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/30/revellers-guerillas-bathers-bobsleigh-the-guardian-best-photographs-2026",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Google",
-      "count": 9,
-      "url": "https://www.latimes.com/business/story/2026-12-30/ai-encryption-fears-grow-as-google-investigates-gemini-code-theft",
-      "source": "LA Times"
-    },
-    {
-      "name": "Senate",
-      "count": 8,
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/new-york-schumer-jeffries-trump-washington",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Nfl",
-      "count": 7,
-      "url": "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Meta",
-      "count": 7,
-      "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Cbs News",
-      "count": 6,
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/30/60-minutes-viewership-cbs",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Nba",
-      "count": 6,
-      "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Cbs News'",
-      "count": 6,
-      "url": "https://www.cbsnews.com/video/nyc-tightens-security-in-times-square-ahead-of-new-years-eve-celebrations/",
-      "source": "CBS News"
-    }
-  ],
   "EVENT": [
+    {
+      "name": "New Year’S Eve",
+      "count": 7,
+      "url": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
+      "source": "NY Times"
+    },
     {
       "name": "The World Cup",
       "count": 6,
@@ -195,58 +139,114 @@
     },
     {
       "name": "New Year'S Eve",
-      "count": 5,
+      "count": 6,
       "url": "https://www.latimes.com/california/story/2026-12-30/catastrophic-new-years-rain-california",
       "source": "LA Times"
     },
     {
-      "name": "New Year’S Eve",
+      "name": "The Iran War",
       "count": 3,
-      "url": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
+      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
       "source": "NY Times"
     },
     {
-      "name": "New Year'S Day",
-      "count": 2,
-      "url": "https://www.latimes.com/california/story/2026-12-30/catastrophic-new-years-rain-california",
-      "source": "LA Times"
-    },
-    {
       "name": "New Year’S Day",
-      "count": 1,
+      "count": 3,
       "url": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html",
       "source": "NY Times"
     },
     {
-      "name": "The Iran War",
-      "count": 1,
-      "url": "https://www.washingtonpost.com/nation/2026/12/29/why-an-air-force-officer-left-military-over-iran-war/",
-      "source": "Washington Post"
+      "name": "New Year'S Day",
+      "count": 3,
+      "url": "https://www.latimes.com/california/story/2026-12-30/catastrophic-new-years-rain-california",
+      "source": "LA Times"
     },
     {
-      "name": "World Blitz Championship",
-      "count": 1,
-      "url": "https://www.theguardian.com/sport/2026/dec/30/bodhana-sivanandan-british-chess-prodigy-world-blitz-final",
-      "source": "The Guardian"
+      "name": "The Pro Bowl",
+      "count": 2,
+      "url": "https://www.latimes.com/sports/rams/story/2026-12-30/trent-mcduffie-nate-landman-among-rams-pro-bowl-selections",
+      "source": "LA Times"
     },
     {
-      "name": "Easter Sunday",
-      "count": 1,
-      "url": "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos",
-      "source": "The Guardian"
+      "name": "The Vrbo Fiesta Bowl",
+      "count": 2,
+      "url": "https://www.foxnews.com/outkick-sports/utah-keeps-undefeated-season-alive-routs-miami-fiesta-bowl-reach-cfp-semifinals",
+      "source": "Fox News"
     },
     {
-      "name": "The Yakuza/Like",
-      "count": 1,
-      "url": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027",
-      "source": "The Guardian"
+      "name": "New Year",
+      "count": 2,
+      "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+      "source": "CBS News"
     },
     {
-      "name": "Black Friday     I Am",
+      "name": "The Super Bowl",
       "count": 1,
-      "url": "https://www.theguardian.com/thefilter-us/2025/oct/01/best-best-bath-towels-us",
+      "url": "https://www.theguardian.com/culture/video/2026/dec/23/best-of-2026-the-year-in-film-tv-music-and-pop-culture-the-close-up",
       "source": "The Guardian"
     }
   ],
-  "updated": "2026-12-30T23:58:22Z"
+  "ORG": [
+    {
+      "name": "Ap Photo/Alex Brandon Trump",
+      "count": 61,
+      "url": "https://thehill.com/newsletters/defense-national-security/6309047-trump-notified-congress-cuban-facilities/",
+      "source": "The Hill"
+    },
+    {
+      "name": "Microsoft Ai",
+      "count": 41,
+      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Guardian Australia’S",
+      "count": 22,
+      "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/30/revellers-guerillas-bathers-bobsleigh-the-guardian-best-photographs-2026",
+      "source": "The Guardian"
+    },
+    {
+      "name": "The Rose Parade",
+      "count": 13,
+      "url": "https://www.latimes.com/california/story/2026-12-30/rose-parade-postponed",
+      "source": "LA Times"
+    },
+    {
+      "name": "African National Congress",
+      "count": 7,
+      "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Liverpool",
+      "count": 6,
+      "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Senate",
+      "count": 6,
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/new-york-schumer-jeffries-trump-washington",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Medicaid Services",
+      "count": 6,
+      "url": "https://thehill.com/newsletters/healthcare/6308942-minnesota-appeals-medicaid-disallowance/",
+      "source": "The Hill"
+    },
+    {
+      "name": "Hbo",
+      "count": 5,
+      "url": "https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "The Dallas Cowboys",
+      "count": 5,
+      "url": "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott",
+      "source": "The Guardian"
+    }
+  ],
+  "updated": "2026-12-31T07:47:37Z"
 };
