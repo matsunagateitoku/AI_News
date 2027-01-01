@@ -3,200 +3,76 @@
   "GPE": [
     {
       "name": "California",
-      "count": 39,
-      "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
+      "count": 34,
+      "url": "https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html",
       "source": "NY Times"
     },
     {
       "name": "Us",
-      "count": 39,
-      "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+      "count": 33,
+      "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
       "source": "The Guardian"
     },
     {
       "name": "Cuba",
-      "count": 27,
-      "url": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
+      "count": 29,
+      "url": "https://www.theguardian.com/commentisfree/2027/jan/01/donald-trump-cuba-midterm-voters-world-stage",
       "source": "The Guardian"
     },
     {
       "name": "U.S.",
-      "count": 24,
-      "url": "https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Uk",
-      "count": 17,
-      "url": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Ukraine",
-      "count": 16,
-      "url": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
-      "source": "The Guardian"
+      "count": 20,
+      "url": "https://www.washingtonpost.com/nation/2027/01/01/ellis-island-white-europeans-enjoyed-virtual-open-door/",
+      "source": "Washington Post"
     },
     {
       "name": "Texas",
-      "count": 12,
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/30/guardian-us-best-photos",
+      "count": 13,
+      "url": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "China",
+      "count": 13,
+      "url": "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d",
+      "source": "Wall St. Journal"
+    },
+    {
+      "name": "Northern Gaza",
+      "count": 11,
+      "url": "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db",
+      "source": "Wall St. Journal"
+    },
+    {
+      "name": "Uk",
+      "count": 11,
+      "url": "https://www.theguardian.com/culture/2027/jan/01/the-musicians-you-need-to-know-in-2027-leeds-tronica-duo-kiosk-dance-with-the-ghosts-of-cabaret-voltaire",
       "source": "The Guardian"
     },
     {
-      "name": "Los Angeles",
+      "name": "L.A. County:",
       "count": 11,
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Washington Dc",
-      "count": 11,
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-golf-course-washington-dc-park-hearing",
-      "source": "The Guardian"
+      "url": "https://www.latimes.com/california/story/2026-12-31/la-county-sheriffs-department-restraining-order-data",
+      "source": "LA Times"
     },
     {
       "name": "Iran",
-      "count": 11,
-      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-      "source": "The Guardian"
-    }
-  ],
-  "PERSON": [
-    {
-      "name": "Donald Trump",
-      "count": 33,
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Lee Zeldin",
-      "count": 8,
-      "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+      "count": 10,
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
       "source": "NY Times"
-    },
-    {
-      "name": "Louie Pérez",
-      "count": 7,
-      "url": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "Gov Gavin Newsom",
-      "count": 7,
-      "url": "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program",
-      "source": "Fox News"
-    },
-    {
-      "name": "Sarah Greene",
-      "count": 5,
-      "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/sarah-greene-marian-keyes-adaptation-grown-ups-badass-bad-sisters",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Gucci Morty",
-      "count": 5,
-      "url": "https://www.theguardian.com/fashion/2027/jan/01/gucci-has-unlimited-aura-online-why-arent-people-buying",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Michèle Roberts",
-      "count": 5,
-      "url": "https://www.theguardian.com/books/2027/jan/01/fleeting-encounters-on-london-buses-by-michele-roberts-review-a-brilliant-portrait-of-connection",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Jessie",
-      "count": 4,
-      "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/sarah-greene-marian-keyes-adaptation-grown-ups-badass-bad-sisters",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Mike Waltz",
-      "count": 4,
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
-      "source": "The Guardian"
-    },
-    {
-      "name": "John Nelson",
-      "count": 4,
-      "url": "https://www.theguardian.com/news/2026/dec/31/the-bomb-maker-next-door",
-      "source": "The Guardian"
-    }
-  ],
-  "EVENT": [
-    {
-      "name": "No New Year'S Eve",
-      "count": 12,
-      "url": "https://www.cbsnews.com/video/the-new-years-song-auld-lang-syne/",
-      "source": "CBS News"
-    },
-    {
-      "name": "New Year’S Eve 2021",
-      "count": 9,
-      "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/experience-new-year-trapped-overnight-cable-car-albuquerque",
-      "source": "The Guardian"
-    },
-    {
-      "name": "New Year’S Day 2000",
-      "count": 7,
-      "url": "https://www.washingtonpost.com/nation/2026/12/31/why-y2k-bug-didnt-bite/",
-      "source": "Washington Post"
-    },
-    {
-      "name": "The World Cup",
-      "count": 6,
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/30/guardian-us-best-photos",
-      "source": "The Guardian"
-    },
-    {
-      "name": "New Year",
-      "count": 4,
-      "url": "https://www.washingtonpost.com/nation/2026/12/31/one-authors-advice-new-year-forget-becoming-your-best-self/",
-      "source": "Washington Post"
-    },
-    {
-      "name": "New Year'S Eve",
-      "count": 4,
-      "url": "https://www.latimes.com/entertainment-arts/story/2026-12-31/how-to-celebrate-new-years-eve-in-los-angeles-when-its-raining",
-      "source": "LA Times"
-    },
-    {
-      "name": "The Sun Bowl",
-      "count": 3,
-      "url": "https://www.latimes.com/sports/ucla/story/2026-12-31/ucla-dominates-smu-sun-bowl-school-record-wins",
-      "source": "LA Times"
-    },
-    {
-      "name": "The New Year'S",
-      "count": 3,
-      "url": "https://www.cbsnews.com/video/times-square-alliance-president-new-years-organization-festivities/",
-      "source": "CBS News"
-    },
-    {
-      "name": "World War Iii",
-      "count": 1,
-      "url": "https://www.nytimes.com/2027/01/01/opinion/war-peace-world-un.html",
-      "source": "NY Times"
-    },
-    {
-      "name": "The New Year’S Eve",
-      "count": 1,
-      "url": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
-      "source": "The Guardian"
     }
   ],
   "ORG": [
     {
-      "name": "Trump Weighs Escalation Against Iran",
-      "count": 57,
-      "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html",
+      "name": "Trump Escalates Trade War With Canada",
+      "count": 45,
+      "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
       "source": "NY Times"
     },
     {
       "name": "Ai",
-      "count": 28,
-      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "count": 23,
+      "url": "https://www.washingtonpost.com/nation/2027/01/01/new-year-new-laws-jan-1-brings-lower-drug-costs-higher-minimum-wage-ai-regulations/",
       "source": "Washington Post"
     },
     {
@@ -207,46 +83,170 @@
     },
     {
       "name": "The White House",
-      "count": 14,
-      "url": "https://www.nbcnews.com/politics/supreme-court/chief-justice-john-roberts-calls-mutual-respect-divided-washington-rcna617257",
-      "source": "NBC News"
+      "count": 9,
+      "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+      "source": "NY Times"
     },
     {
       "name": "Congress",
-      "count": 10,
-      "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+      "count": 9,
+      "url": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html",
       "source": "NY Times"
     },
     {
       "name": "Newsom",
-      "count": 8,
-      "url": "https://www.latimes.com/california/story/2026-12-31/california-supreme-court-newsom-death-penalty-commutations-ruling",
-      "source": "LA Times"
-    },
-    {
-      "name": "The Cincinnati Bengals",
-      "count": 6,
-      "url": "https://www.theguardian.com/sport/2026/dec/31/bengals-ravens-thursday-night-football-joe-burrow-fumble",
-      "source": "The Guardian"
-    },
-    {
-      "name": "Liverpool",
-      "count": 6,
-      "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
-      "source": "The Guardian"
+      "count": 7,
+      "url": "https://www.washingtonpost.com/nation/2027/01/01/california-supreme-court-rejects-newsoms-plans-empty-death-row/",
+      "source": "Washington Post"
     },
     {
       "name": "The Filter Us",
-      "count": 6,
+      "count": 7,
       "url": "https://www.theguardian.com/global/2025/sep/09/sign-up-to-the-filter-us-our-newsletter-guide-to-buying-fewer-better-products",
       "source": "The Guardian"
     },
     {
-      "name": "Nbc News",
+      "name": "Byu",
+      "count": 7,
+      "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-1000-fancash-available-new-years-day-byu-vs-georgia",
+      "source": "Fox News"
+    },
+    {
+      "name": "Wake Forest Demon Deacons",
+      "count": 7,
+      "url": "https://www.foxnews.com/outkick-betting/texas-longhorns-favored-wake-forest-demon-deacons-rose-bowl-serious-rain-concerns",
+      "source": "Fox News"
+    },
+    {
+      "name": "California Supreme Court",
       "count": 6,
-      "url": "https://www.nbcnews.com/nightly-news/video/monster-storm-hits-west-coast-276160069799",
-      "source": "NBC News"
+      "url": "https://www.washingtonpost.com/nation/2027/01/01/california-supreme-court-rejects-newsoms-plans-empty-death-row/",
+      "source": "Washington Post"
     }
   ],
-  "updated": "2027-01-01T07:58:20Z"
+  "PERSON": [
+    {
+      "name": "Donald Trump",
+      "count": 23,
+      "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Zohran Mamdani",
+      "count": 6,
+      "url": "https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "Gavin Newsom",
+      "count": 6,
+      "url": "https://www.washingtonpost.com/nation/2027/01/01/california-supreme-court-rejects-newsoms-plans-empty-death-row/",
+      "source": "Washington Post"
+    },
+    {
+      "name": "Louie Pérez",
+      "count": 6,
+      "url": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Gucci Morty",
+      "count": 6,
+      "url": "https://www.theguardian.com/fashion/2027/jan/01/gucci-has-unlimited-aura-online-why-arent-people-buying",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Jeff Bezos",
+      "count": 4,
+      "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/rise-of-ripped-older-man-get-fit-later-life",
+      "source": "The Guardian"
+    },
+    {
+      "name": "José Andrés",
+      "count": 4,
+      "url": "https://www.theguardian.com/food/2026/dec/30/comforting-winter-recipes-jose-andres",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Andy Cohen",
+      "count": 4,
+      "url": "https://www.latimes.com/entertainment-arts/story/2026-12-31/andy-cohen-engaged-to-new-york-finance-executive-kevin-sobieski",
+      "source": "LA Times"
+    },
+    {
+      "name": "Pope Leo Xiv",
+      "count": 4,
+      "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+      "source": "NPR"
+    },
+    {
+      "name": "Matt Wuerker",
+      "count": 4,
+      "url": "https://www.politico.com/gallery/2027/01/01/the-nations-cartoonists-on-the-week-in-politics-01231920",
+      "source": "Politico"
+    }
+  ],
+  "EVENT": [
+    {
+      "name": "New Year'S Day 2027",
+      "count": 11,
+      "url": "https://www.cbsnews.com/news/whats-open-closed-new-years-day-2027/",
+      "source": "CBS News"
+    },
+    {
+      "name": "The New Year",
+      "count": 6,
+      "url": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
+      "source": "NY Times"
+    },
+    {
+      "name": "New Year’S Day 2000",
+      "count": 6,
+      "url": "https://www.washingtonpost.com/nation/2026/12/31/why-y2k-bug-didnt-bite/",
+      "source": "Washington Post"
+    },
+    {
+      "name": "The Rose Bowl",
+      "count": 4,
+      "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
+      "source": "The Guardian"
+    },
+    {
+      "name": "New Year’S Eve 2021",
+      "count": 3,
+      "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/experience-new-year-trapped-overnight-cable-car-albuquerque",
+      "source": "The Guardian"
+    },
+    {
+      "name": "New Year'S Eve",
+      "count": 3,
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+      "source": "NPR"
+    },
+    {
+      "name": "The 2026 World Cup",
+      "count": 2,
+      "url": "https://www.theguardian.com/football/2027/jan/01/guardian-footballer-of-the-year-vozinha-cape-verde-colo-colo-interview",
+      "source": "The Guardian"
+    },
+    {
+      "name": "Fiesta Bowl",
+      "count": 2,
+      "url": "https://www.foxnews.com/outkick-sports/utah-jackson-bennee-shares-cool-moment-cop-winter-classic-whirlwind-fiesta-bowl",
+      "source": "Fox News"
+    },
+    {
+      "name": "The Peach Bowl",
+      "count": 2,
+      "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-1000-fancash-available-new-years-day-byu-vs-georgia",
+      "source": "Fox News"
+    },
+    {
+      "name": "The Iran War",
+      "count": 1,
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/lawmakers-prosecute-defend-trump-administration",
+      "source": "The Guardian"
+    }
+  ],
+  "updated": "2027-01-01T20:44:07Z"
 };

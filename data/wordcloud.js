@@ -2,377 +2,377 @@
 (window.newsData=window.newsData||{}).wordcloud=[
   [
     "trump",
-    87,
-    "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html"
+    67,
+    "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html"
   ],
   [
     "california",
-    51,
-    "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html"
-  ],
-  [
-    "president",
-    39,
-    "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html"
-  ],
-  [
-    "eve",
-    30,
-    "https://www.nytimes.com/2026/12/31/nyregion/times-square-new-years-crowds.html"
+    44,
+    "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html"
   ],
   [
     "cuba",
+    29,
+    "https://www.theguardian.com/commentisfree/2027/jan/01/donald-trump-cuba-midterm-voters-world-stage"
+  ],
+  [
+    "president",
     26,
-    "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates"
+    "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html"
   ],
   [
-    "war",
-    23,
-    "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html"
+    "bowl",
+    26,
+    "https://www.washingtonpost.com/nation/2026/12/31/severe-weather-prompts-first-ever-postponement-rose-bowl-parade/"
   ],
   [
-    "los",
-    23,
-    "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html"
+    "game",
+    24,
+    "https://www.theguardian.com/sport/2027/jan/01/womens-world-blitz-chess-organisers-admit-mistake-11-year-old-bodhana-sivanandan-groundbreaking-final"
   ],
   [
-    "early",
-    23,
-    "https://www.washingtonpost.com/nation/2026/12/31/new-mexico-commission-epstein-ranch-investigation-stymied-by-institutional-failures/"
-  ],
-  [
-    "country",
-    23,
-    "https://www.wsj.com/articles/germany-economic-model-broken-exports-095a488d"
+    "democrats",
+    22,
+    "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html"
   ],
   [
     "family",
     22,
-    "https://www.theguardian.com/us-news/2026/dec/29/woman-fatally-shot-oregon-police-unarmed"
+    "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
   ],
   [
     "readers",
     22,
-    "https://www.theguardian.com/travel/2027/jan/01/10-best-beach-holidays-europe-readers-travel-favourite"
+    "https://www.theguardian.com/thefilter-us/2026/jan/14/how-to-read-more-books"
   ],
   [
-    "american",
-    20,
-    "https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html"
+    "early",
+    21,
+    "https://www.washingtonpost.com/nation/2026/12/31/new-mexico-commission-epstein-ranch-investigation-stymied-by-institutional-failures/"
   ],
   [
-    "health",
-    20,
-    "https://www.washingtonpost.com/nation/2026/12/30/washington-supreme-court-upholds-pause-trans-sports-ban/"
+    "games",
+    21,
+    "https://www.theguardian.com/us-news/2027/jan/01/zohran-mamdani-first-year-mayor"
   ],
   [
-    "food",
+    "country",
     20,
-    "https://www.theguardian.com/food/2027/jan/01/citrus-granola-cookies-recipe-benjamina-ebuehi"
+    "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html"
   ],
   [
-    "year's",
+    "least",
     20,
-    "https://www.latimes.com/entertainment-arts/story/2026-12-31/how-to-celebrate-new-years-eve-in-los-angeles-when-its-raining"
+    "https://www.washingtonpost.com/nation/2026/12/31/new-mexico-commission-epstein-ranch-investigation-stymied-by-institutional-failures/"
+  ],
+  [
+    "rose",
+    20,
+    "https://www.washingtonpost.com/nation/2026/12/31/severe-weather-prompts-first-ever-postponement-rose-bowl-parade/"
+  ],
+  [
+    "york",
+    19,
+    "https://www.washingtonpost.com/nation/2027/01/01/box-truck-explosion-new-york-city-injures-several-people/"
+  ],
+  [
+    "court",
+    19,
+    "https://www.washingtonpost.com/nation/2027/01/01/california-supreme-court-rejects-newsoms-plans-empty-death-row/"
   ],
   [
     "political",
     19,
-    "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html"
+    "https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats"
   ],
   [
-    "games",
-    19,
-    "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott"
-  ],
-  [
-    "court",
+    "storm",
     18,
-    "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html"
+    "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html"
   ],
   [
     "death",
     18,
-    "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html"
+    "https://www.washingtonpost.com/nation/2027/01/01/california-supreme-court-rejects-newsoms-plans-empty-death-row/"
   ],
   [
-    "school",
+    "gaza",
     18,
-    "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html"
+    "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
   ],
   [
-    "storm",
+    "food",
+    18,
+    "https://www.theguardian.com/commentisfree/2026/dec/31/gaza-children-education-britain-sure-start-gordon-brown"
+  ],
+  [
+    "attacks",
     17,
-    "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html"
+    "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html"
   ],
   [
-    "night",
+    "music",
     17,
     "https://www.washingtonpost.com/nation/2026/12/31/city-that-never-sleeps-is-getting-69-hour-new-years-eve-party/"
   ],
   [
-    "ukraine",
+    "los",
     17,
-    "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates"
+    "https://www.theguardian.com/us-news/2027/jan/01/los-angeles-democratic-socialists-of-america"
+  ],
+  [
+    "democratic",
+    16,
+    "https://www.washingtonpost.com/education/2027/01/01/democratic-governors-sharply-split-federal-tax-credit-program-schools/"
   ],
   [
     "donald",
-    17,
-    "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
-  ],
-  [
-    "democrats",
     16,
-    "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
+    "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles"
   ],
   [
-    "chief",
-    16,
-    "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html"
-  ],
-  [
-    "military",
-    16,
-    "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
-  ],
-  [
-    "justice",
+    "war",
     15,
-    "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html"
+    "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
   ],
   [
-    "global",
+    "social",
     15,
-    "https://www.nytimes.com/2027/01/01/opinion/war-peace-world-un.html"
+    "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html"
   ],
   [
-    "don",
+    "american",
     15,
-    "https://www.washingtonpost.com/nation/2026/12/31/one-authors-advice-new-year-forget-becoming-your-best-self/"
-  ],
-  [
-    "released",
-    15,
-    "https://www.wsj.com/articles/israel-hamas-four-hostages-release-gaza-3ffd66f6"
-  ],
-  [
-    "past",
-    15,
-    "https://www.wsj.com/articles/u-n-and-congolese-troops-struggle-to-halt-lightning-rebel-attack-705b481c"
-  ],
-  [
-    "mother",
-    15,
-    "https://www.theguardian.com/tv-and-radio/2027/jan/01/sarah-greene-marian-keyes-adaptation-grown-ups-badass-bad-sisters"
-  ],
-  [
-    "something",
-    15,
-    "https://www.theguardian.com/commentisfree/2026/dec/31/gaza-children-education-britain-sure-start-gordon-brown"
-  ],
-  [
-    "america",
-    15,
-    "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott"
+    "https://www.theguardian.com/sport/2027/jan/01/bold-sports-predictions-2027"
   ],
   [
     "christmas",
     15,
-    "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report"
+    "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
   ],
   [
-    "newsom",
-    14,
-    "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html"
+    "year's",
+    15,
+    "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california"
   ],
   [
-    "row",
+    "board",
     14,
-    "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html"
+    "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html"
   ],
   [
-    "iran",
+    "health",
     14,
-    "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html"
+    "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html"
   ],
   [
-    "bowl",
+    "texas",
     14,
-    "https://www.washingtonpost.com/nation/2026/12/31/severe-weather-prompts-first-ever-postponement-rose-bowl-parade/"
-  ],
-  [
-    "trump's",
-    14,
-    "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec"
-  ],
-  [
-    "money",
-    14,
-    "https://www.theguardian.com/tv-and-radio/2027/jan/01/sarah-greene-marian-keyes-adaptation-grown-ups-badass-bad-sisters"
-  ],
-  [
-    "fashion",
-    14,
-    "https://www.theguardian.com/fashion/2027/jan/01/gucci-has-unlimited-aura-online-why-arent-people-buying"
-  ],
-  [
-    "officer",
-    14,
-    "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy"
-  ],
-  [
-    "angeles",
-    14,
-    "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year"
-  ],
-  [
-    "bengals",
-    14,
-    "https://www.theguardian.com/sport/2026/dec/31/bengals-ravens-thursday-night-football-joe-burrow-fumble"
+    "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html"
   ],
   [
     "strikes",
     14,
-    "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league"
+    "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html"
   ],
   [
-    "party",
-    13,
-    "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html"
+    "police",
+    14,
+    "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html"
   ],
   [
-    "plans",
-    13,
-    "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html"
+    "china",
+    14,
+    "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863"
   ],
   [
-    "planning",
-    13,
-    "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
-  ],
-  [
-    "board",
-    13,
-    "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
-  ],
-  [
-    "commission",
-    13,
-    "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
-  ],
-  [
-    "law",
-    13,
-    "https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html"
-  ],
-  [
-    "music",
-    13,
-    "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html"
-  ],
-  [
-    "spent",
-    13,
-    "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e"
-  ],
-  [
-    "whose",
-    13,
-    "https://www.wsj.com/articles/the-next-hostages-to-be-freed-women-whose-hamas-warnings-were-ignored-f17682a0"
-  ],
-  [
-    "experts",
-    13,
-    "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy"
-  ],
-  [
-    "children",
-    13,
-    "https://www.theguardian.com/books/2027/jan/01/germany-booming-audiobooks-horspiele"
+    "winter",
+    14,
+    "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain"
   ],
   [
     "books",
-    13,
+    14,
     "https://www.theguardian.com/thefilter-us/2026/jan/14/how-to-read-more-books"
   ],
   [
-    "ravens",
+    "powerful",
     13,
-    "https://www.theguardian.com/sport/2026/dec/31/bengals-ravens-thursday-night-football-joe-burrow-fumble"
+    "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html"
   ],
   [
-    "democratic",
-    12,
-    "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html"
+    "office",
+    13,
+    "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html"
   ],
   [
-    "course",
-    12,
-    "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
+    "money",
+    13,
+    "https://www.washingtonpost.com/nation/2027/01/01/new-year-new-laws-jan-1-brings-lower-drug-costs-higher-minimum-wage-ai-regulations/"
   ],
   [
-    "department",
+    "military",
+    13,
+    "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
+  ],
+  [
+    "past",
+    13,
+    "https://www.wsj.com/articles/u-n-and-congolese-troops-struggle-to-halt-lightning-rebel-attack-705b481c"
+  ],
+  [
+    "mother",
+    13,
+    "https://www.theguardian.com/lifeandstyle/2027/jan/01/rise-of-ripped-older-man-get-fit-later-life"
+  ],
+  [
+    "something",
+    13,
+    "https://www.theguardian.com/lifeandstyle/2027/jan/01/how-to-make-new-year-resolutions-that-stick-experts-scientists"
+  ],
+  [
+    "love",
+    13,
+    "https://www.theguardian.com/world/2027/jan/01/russia-dmitry-glukhovsky-registration-ukraine-war"
+  ],
+  [
+    "southern",
     12,
-    "https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html"
+    "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html"
+  ],
+  [
+    "killed",
+    12,
+    "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html"
   ],
   [
     "government",
     12,
-    "https://www.washingtonpost.com/investigations/2026/12/31/how-an-accused-cult-allegedly-used-gi-bill-bilk-government-out-millions/"
+    "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html"
   ],
   [
-    "sports",
+    "truck",
     12,
-    "https://www.washingtonpost.com/nation/2026/12/30/washington-supreme-court-upholds-pause-trans-sports-ban/"
+    "https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html"
   ],
   [
-    "gaza",
+    "newsom",
     12,
-    "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
+    "https://www.washingtonpost.com/nation/2027/01/01/california-supreme-court-rejects-newsoms-plans-empty-death-row/"
   ],
   [
-    "full",
+    "don",
     12,
-    "https://www.theguardian.com/tv-and-radio/2027/jan/01/sarah-greene-marian-keyes-adaptation-grown-ups-badass-bad-sisters"
+    "https://www.washingtonpost.com/nation/2026/12/31/one-authors-advice-new-year-forget-becoming-your-best-self/"
   ],
   [
-    "police",
+    "global",
     12,
-    "https://www.theguardian.com/us-news/2026/dec/29/woman-fatally-shot-oregon-police-unarmed"
+    "https://www.washingtonpost.com/nation/2026/12/31/why-y2k-bug-didnt-bite/"
   ],
   [
-    "game",
+    "georgia",
     12,
-    "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report"
+    "https://www.washingtonpost.com/nation/2026/12/30/georgia-gets-its-first-national-park/"
   ],
   [
-    "record",
+    "released",
     12,
-    "https://www.theguardian.com/us-news/2026/dec/31/california-insurance-commissioner-jane-kim"
+    "https://www.wsj.com/articles/israel-hamas-four-hostages-release-gaza-3ffd66f6"
   ],
   [
-    "texas",
+    "again",
     12,
-    "https://www.theguardian.com/artanddesign/2026/dec/30/guardian-us-best-photos"
+    "https://www.theguardian.com/commentisfree/2027/jan/01/man-made-viruses-wight-loss-jabs-ai-diagnostics-health-predictions-2027"
   ],
   [
-    "industry",
+    "experts",
+    12,
+    "https://www.theguardian.com/lifeandstyle/2027/jan/01/how-to-make-new-year-resolutions-that-stick-experts-scientists"
+  ],
+  [
+    "died",
+    12,
+    "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies"
+  ],
+  [
+    "book",
+    12,
+    "https://www.theguardian.com/thefilter-us/2027/jan/01/classpass-fitness-app-review"
+  ],
+  [
+    "actor",
+    12,
+    "https://www.theguardian.com/commentisfree/2026/dec/31/me-diagnosis-science-women-dismissed-medical-profession"
+  ],
+  [
+    "rain",
     11,
-    "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html"
+    "https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html"
   ],
   [
-    "ones",
+    "snow",
     11,
-    "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html"
+    "https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html"
   ],
   [
-    "golf",
+    "list",
     11,
-    "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
+    "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html"
   ],
   [
-    "social",
+    "iran",
     11,
-    "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html"
+    "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html"
+  ],
+  [
+    "eve",
+    11,
+    "https://www.washingtonpost.com/nation/2026/12/31/city-that-never-sleeps-is-getting-69-hour-new-years-eve-party/"
+  ],
+  [
+    "post",
+    11,
+    "https://www.washingtonpost.com/investigations/2026/12/31/how-trumps-golf-club-manager-guided-flawed-reflecting-pool-renovation/"
+  ],
+  [
+    "spent",
+    11,
+    "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e"
+  ],
+  [
+    "fire",
+    11,
+    "https://www.wsj.com/articles/israel-hamas-four-hostages-release-gaza-3ffd66f6"
+  ],
+  [
+    "whose",
+    11,
+    "https://www.wsj.com/articles/the-next-hostages-to-be-freed-women-whose-hamas-warnings-were-ignored-f17682a0"
+  ],
+  [
+    "wake",
+    11,
+    "https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats"
+  ],
+  [
+    "children",
+    11,
+    "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies"
+  ],
+  [
+    "postponed",
+    11,
+    "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding"
+  ],
+  [
+    "history",
+    11,
+    "https://www.theguardian.com/us-news/2026/dec/31/black-bear-california"
+  ],
+  [
+    "tornado",
+    10,
+    "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html"
   ]
 ];
